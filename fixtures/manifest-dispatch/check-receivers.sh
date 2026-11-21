@@ -296,6 +296,79 @@ check test "$code" = 0
 check test "$(cat "$regstate")" = 'HKLM\SOFTWARE\home-fixture|FixtureValue=1'
 printf 'PASS: registry:set pulls drifted value back to declared\n'
 
+# browser:extension 五路 fan-out、update_url 缺省、坏 id / 异 kind 校验，收敛语义经 PATH stub reg 实跑
+capture --dry manifest:browser:extension 'ITEM_JSON={"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh"}'
+check test "$code" = 0
+for _p in 'HKLM\SOFTWARE\Policies\Google\Chrome' 'HKLM\SOFTWARE\Policies\Microsoft\Edge' 'HKLM\SOFTWARE\Policies\BraveSoftware\Brave' 'HKLM\SOFTWARE\Policies\Chromium' 'HKLM\SOFTWARE\Policies\CatsxpSoftware\Catsxp'; do
+  _exp="reg add \"${_p}\\ExtensionInstallForcelist\" /v \"ddkjiahejlhfcafbddmgiahcphecmpfh\" /t REG_SZ /d \"ddkjiahejlhfcafbddmgiahcphecmpfh;https://clients2.google.com/service/update2/crx\" /f"
+  check test "${output#*"$_exp"}" != "$output"
+done
+printf 'PASS: browser:extension fans out default-url forcelist to five browsers\n'
+
+capture --dry manifest:browser:extension 'ITEM_JSON={"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh","update_url":"https://example.com/update.xml"}'
+check test "$code" = 0
+check test "${output#*'https://example.com/update.xml'}" != "$output"
+printf 'PASS: browser:extension honors declared update_url\n'
+
+for badid in 'ddkjiahejlhfcafbddmgiahcphecmpf' "$(printf %s ddkjiahejlhfcafbddmgiahcphecmpfh | tr a-p A-P)" 'qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq'; do
+  capture --dry manifest:browser:extension "ITEM_JSON={\"kind\":\"browser-extension\",\"id\":\"$badid\"}"
+  check test "$code" != 0
+  check test "${output#*"browser:extension: invalid id $badid"}" != "$output"
+done
+printf 'PASS: browser:extension rejects short, uppercase, out-of-alphabet ids\n'
+
+capture --dry manifest:browser:extension 'ITEM_JSON={"kind":"registry-value","path":"HKLM\\SOFTWARE\\fixture","name":"v","value":"1"}'
+check test "$code" != 0
+check test "${output#*'browser:extension: unknown kind registry-value'}" != "$output"
+printf 'PASS: browser:extension self-validates kind\n'
+
+capture --dry manifest:browser:extension 'ITEM_JSON={"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh","state":"skipped"}'
+check test "$code" = 0
+check test "${output#*reg add}" = "$output"
+capture --dry manifest:browser:extension 'ITEM_JSON={"kind":"browser-extension","id":"not-an-id","state":"skipped"}'
+check test "$code" = 0
+check test "${output#*reg add}" = "$output"
+printf 'PASS: browser:extension skips items before writing or validating ids\n'
+
+capture --dry manifest:browser:extension 'ITEM_JSON={"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh","state":"absent"}'
+check test "$code" != 0
+check test "${output#*'browser:extension: unsupported state absent'}" != "$output"
+printf 'PASS: browser:extension rejects absent and unknown states\n'
+
+regstate="${TMPDIR:-${TEMP:-/tmp}}/browser-receiver-state"
+export REG_STUB_STATE="$regstate"
+extitem='ITEM_JSON={"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh"}'
+: > "$regstate"
+PATH="$(pwd)/fixtures/manifest-runtimes/stubs:$PATH" capture manifest:browser:extension "$extitem"
+check test "$code" = 0
+check test "$(sort "$regstate" | uniq | wc -l)" = 5
+PATH="$(pwd)/fixtures/manifest-runtimes/stubs:$PATH" capture manifest:browser:extension "$extitem"
+check test "$code" = 0
+check test "$(sort "$regstate" | uniq | wc -l)" = 5
+printf 'PASS: browser:extension converges five forcelist entries, rerun idempotent\n'
+
+printf 'HKLM\\SOFTWARE\\Policies\\Google\\Chrome\\ExtensionInstallForcelist|manual=drift\n' >> "$regstate"
+PATH="$(pwd)/fixtures/manifest-runtimes/stubs:$PATH" capture manifest:browser:extension "$extitem"
+check test "$code" = 0
+check test "$(sort "$regstate" | uniq | wc -l)" = 6
+check grep -q 'manual=drift' "$regstate"
+printf 'PASS: browser:extension leaves out-of-manifest drift untouched\n'
+
+capture --dry manifest:browser:extension 'ITEM_JSON={"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh","elevated":true}'
+check test "$code" = 0
+check test "${output#*'sudo reg add "HKLM\SOFTWARE\Policies\Google\Chrome'}" != "$output"
+printf 'PASS: browser:extension elevates reg add when item declares elevated\n'
+
+capture --dry manifests:browser-extensions:set
+check test "$code" = 0
+_browser_items=$(grep -c '^  - kind: browser-extension' manifests/browser-extensions.yaml || true)
+_browser_skipped=$(grep -c '^    state: skipped' manifests/browser-extensions.yaml || true)
+check test "$(printf '%s' "$output" | grep -o 'reg add' | wc -l)" = "$(( (_browser_items - _browser_skipped) * 5 ))"
+for _p in 'HKLM\SOFTWARE\Policies\Google\Chrome' 'HKLM\SOFTWARE\Policies\Microsoft\Edge' 'HKLM\SOFTWARE\Policies\BraveSoftware\Brave' 'HKLM\SOFTWARE\Policies\Chromium' 'HKLM\SOFTWARE\Policies\CatsxpSoftware\Catsxp'; do
+  check test "${output#*"$_p\\ExtensionInstallForcelist"}" != "$output"
+done
+printf 'PASS: manifests:browser-extensions:set routes shared manifest through dispatch into five browsers\n'
+
 capture --dry manifest:winget:install 'ITEM_JSON={"kind":"winget-app","id":"fixture","scope":"machine"}'
 check test "$code" = 0
 check test "${output#*'--id fixture --scope machine'}" != "$output"
@@ -306,7 +379,7 @@ check test "$code" = 0
 check test "${output#*--scope}" = "$output"
 printf 'PASS: winget:install without scope adds no flag\n'
 
-for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock link:apply logon-task:register registry:set; do
+for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock link:apply logon-task:register registry:set browser:extension; do
   case "$receiver" in
     windows-feature:set) item='"kind":"windows-feature","feature":"fixture"' ;;
     acl:apply) item='"kind":"acl-path","path":"fixture-dir"' ;;
@@ -316,6 +389,7 @@ for receiver in windows-feature:set scoop:install winget:install apt:install yum
     scoop:install) item='"kind":"scoop-app","name":"fixture"' ;;
     winget:install) item='"kind":"winget-app","id":"fixture"' ;;
     registry:set) item='"kind":"registry-value","path":"HKLM\\SOFTWARE\\fixture","name":"v","value":"1"' ;;
+    browser:extension) item='"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh"' ;;
     *) item="\"kind\":\"$receiver-package\",\"name\":\"fixture\"" ;;
   esac
   capture --dry "manifest:$receiver" "ITEM_JSON={$item,\"continue_on_error\":false}" CONTINUE_ON_ERROR=true

@@ -90,6 +90,19 @@ tasks:
     cmds:
       - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: {{ ._CMD }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
 
+  browser:extension:
+    desc: "receive browser-extension items (fan out a Chrome Web Store id to ExtensionInstallForcelist of Chrome/Edge/Brave/Chromium/Catsxp)"
+    requires:
+      vars: [ITEM_JSON]
+    vars:
+      ITEM:
+        ref: 'fromJson .ITEM_JSON'
+      _CMD: '{{ if ne .ITEM.kind "browser-extension" }}{{ fail (printf "browser:extension: unknown kind %s" .ITEM.kind) }}{{ end }}{{ $s := .ITEM.state | default "present" }}{{ if eq $s "skipped" }}:{{ else if ne $s "present" }}{{ fail (printf "browser:extension: unsupported state %s" $s) }}{{ else }}{{ if not (regexMatch "^[a-p]{32}$" .ITEM.id) }}{{ fail (printf "browser:extension: invalid id %s (expect 32 chars a-p)" .ITEM.id) }}{{ end }}{{ $u := .ITEM.update_url | default "https://clients2.google.com/service/update2/crx" }}{{ $v := printf "%s;%s" .ITEM.id $u }}{{ $e := "" }}{{ if eq (.ITEM.elevated | default false) true }}{{ $e = "sudo " }}{{ end }}{{ $e }}reg add "HKLM\SOFTWARE\Policies\Google\Chrome\ExtensionInstallForcelist" /v "{{ .ITEM.id }}" /t REG_SZ /d "{{ $v }}" /f && {{ $e }}reg add "HKLM\SOFTWARE\Policies\Microsoft\Edge\ExtensionInstallForcelist" /v "{{ .ITEM.id }}" /t REG_SZ /d "{{ $v }}" /f && {{ $e }}reg add "HKLM\SOFTWARE\Policies\BraveSoftware\Brave\ExtensionInstallForcelist" /v "{{ .ITEM.id }}" /t REG_SZ /d "{{ $v }}" /f && {{ $e }}reg add "HKLM\SOFTWARE\Policies\Chromium\ExtensionInstallForcelist" /v "{{ .ITEM.id }}" /t REG_SZ /d "{{ $v }}" /f && {{ $e }}reg add "HKLM\SOFTWARE\Policies\CatsxpSoftware\Catsxp\ExtensionInstallForcelist" /v "{{ .ITEM.id }}" /t REG_SZ /d "{{ $v }}" /f{{ end }}'
+      _CONTINUE: '{{ if hasKey .ITEM "continue_on_error" }}{{ if eq .ITEM.continue_on_error true }}true{{ end }}{{ else if eq (.CONTINUE_ON_ERROR | default "") "true" }}true{{ end }}'
+      _FAIL_LOG: '{{ .FAIL_LOG | default "${TMPDIR:-${TEMP:-/tmp}}/manifest-dispatch-faillog" }}'
+    cmds:
+      - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: {{ ._CMD }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
+
   brew:install:
     desc: "receive brew items (app/tap by kind)"
     requires:

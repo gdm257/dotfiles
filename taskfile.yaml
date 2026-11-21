@@ -691,6 +691,15 @@ tasks:
           CALLS: "registry-value=registry:set"
           MANIFEST: "./manifests/registry.yaml"
 
+  manifests:browser-extensions:set:
+    desc: "fan out shared Chrome Web Store extension list to browser ExtensionInstallForcelist policies"
+    platforms: [windows]
+    cmds:
+      - task: manifest:dispatch
+        vars:
+          CALLS: "browser-extension=browser:extension"
+          MANIFEST: "./manifests/browser-extensions.yaml"
+
   manifests:rye:fetch:
     desc: "fetch rye toolchains"
     cmds:

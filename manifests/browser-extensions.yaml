@@ -1,0 +1,131 @@
+# chromium 系浏览器共享扩展清单（ID 取自 Chrome Web Store，chromium 系通用）；落地为各浏览器 ExtensionInstallForcelist 企业策略（静默安装 + 自动更新），配方固定于 browser:extension receiver；单向收敛：清单外的扩展与策略值不动
+# 条目来自 Catsxp（User Data/Default）已安装扩展；state: skipped 表示该扩展在 profile 中处于禁用状态，receiver 直接跳过（不写策略、不校验 id），不会隐式启用
+items:
+  - kind: browser-extension
+    id: fopaemeedckajflibkpifppcankfmbhk # Alpine.js devtools
+    state: skipped
+  - kind: browser-extension
+    id: hcpidejphgpcgfnpiehkcckkkemgneif # Awesome Cookie Manager
+    state: skipped
+  - kind: browser-extension
+    id: egehpkpgpgooebopjihjmnpejnjafefi # Better History | Manage, Export, and Delete History
+    state: skipped
+  - kind: browser-extension
+    id: nngceckbapebfimnlniiiahkandclblb # Bitwarden Password Manager
+  - kind: browser-extension
+    id: glkommiehgjnfidnifibaembchhcceap # Clear Cache Chrome
+    state: skipped
+  - kind: browser-extension
+    id: lcghoajegeldpfkfaejegfobkapnemjl # Content Farm Terminator
+    state: skipped
+  - kind: browser-extension
+    id: fhcgjolkccmbidfldomjliifgaodjagh # Cookie AutoDelete
+    state: skipped
+  - kind: browser-extension
+    id: lmgbdjfoaihhgdphombpgjpaohjfeapp # CopyTabTitleUrl
+    state: skipped
+  - kind: browser-extension
+    id: plnialnlnbaodbmoedcppffmgfmmghbj # CSSViewer
+    state: skipped
+  - kind: browser-extension
+    id: jlmpjdjjbgclbocgajdjefcidcncaied # daily.dev | Where developers discover what's next
+    state: skipped
+  - kind: browser-extension
+    id: eimadpbcbfnmbkopoojfekhnkhdbieeh # Dark Reader
+    state: skipped
+  - kind: browser-extension
+    id: klngijkfgagcnegkffeckmkdpnpmbdpm # Double Right Click - close tab & more
+    state: skipped
+  - kind: browser-extension
+    id: fnaicdffflnofjppbagibeoednhnbjhg # floccus bookmarks sync
+  - kind: browser-extension
+    id: fnldhkfidchnjiokpoemdhoejmaojkgp # FlowMouse - Mouse Gestures
+    state: skipped
+  - kind: browser-extension
+    id: djnlaiohfaaifbibleebjggkghlmcpcj # FluentRead
+  - kind: browser-extension
+    id: mcbpblocgmgfnpjjppndjkmgjaogfceg # Full Page Screenshot & PDF - Web Capture by FireShot
+    state: skipped
+  - kind: browser-extension
+    id: eningockdidmgiojffjmkdblpjocbhgh # Header Editor Lite
+    state: skipped
+  - kind: browser-extension
+    id: iadgopbmmkeapkliicjimaihhdanllfl # Keep Browser Alive
+  - kind: browser-extension
+    id: gblgaabfeickfogegnkagbehmbbnpbnp # Local Storage Manager
+    state: skipped
+  - kind: browser-extension
+    id: lbdjhikpmfggijmddllmekoepdkhfanl # Mieru-OCR Extension
+    update_url: https://edge.microsoft.com/extensionwebstorebase/v1/crx
+  - kind: browser-extension
+    id: fploionmjgeclbkemipmkogoaohcdbig # Page load time
+    state: skipped
+  - kind: browser-extension
+    id: kmmcnncdadfmbjkoloakclhfllocaeap # Saladict: Online Dictionary & Text Selection & Immersive Translation
+    state: skipped
+  - kind: browser-extension
+    id: jehmdpemhgfgjblpkilmeoafmkhbckhi # ScrollAnywhere
+  - kind: browser-extension
+    id: dkbihgadoohejmlhpffffbmbhmkhjbfi # Selective Bookmarks Export Tool
+    state: skipped
+  - kind: browser-extension
+    id: mpiodijhokgodhhofbcjdecpffjipkle # SingleFile
+    state: skipped
+  - kind: browser-extension
+    id: jogcnplbkgkfdakgdenhlpcfhjioidoj # SmartProxy
+    state: skipped
+  - kind: browser-extension
+    id: cagpdifljieeiajlhlcboelglkalofak # StackPrism
+    state: skipped
+  - kind: browser-extension
+    id: iogidnfllpdhagebkblkgbfijkbkjdmm # Stream Recorder - HLS & m3u8 Video Downloader
+    state: skipped
+  - kind: browser-extension
+    id: clngdbkpkpeebahjckkjfobafhncgmne # Stylus
+    state: skipped
+  - kind: browser-extension
+    id: gfbliohnnapiefjpjlpjnehglfpaknnc # Surfingkeys
+  - kind: browser-extension
+    id: giompennnhheakjcnobejbnjgbbkmdnd # Swoosh Cookie and Local Storage Specialist
+    state: skipped
+  - kind: browser-extension
+    id: gcalenpjmijncebpfijmoaglllgpjagf # Tampermonkey BETA
+    state: skipped
+  - kind: browser-extension
+    id: lbhjnhabgddabnagncmcgomggeadlbhh # TechStack: Show Github Repo Tech Stack
+    state: skipped
+  - kind: browser-extension
+    id: kfmlkgchpffnaphmlmjnimonlldbcpnh # TimeYourWeb Time Tracker
+    state: skipped
+  - kind: browser-extension
+    id: cjpalhdlnbpafiamejdnhcphjbkeiagm # uBlock Origin
+    state: skipped
+  - kind: browser-extension
+    id: bhchdcejhohfmigjafbampogmaanbfkg # User-Agent Switcher and Manager
+    state: skipped
+  - kind: browser-extension
+    id: bciglihaegkdhoogebcdblfhppoilclp # vCaptions – Video Caption List
+    state: skipped
+  - kind: browser-extension
+    id: cdockenadnadldjbbgcallicgledbeoc # VisBug
+    state: skipped
+  - kind: browser-extension
+    id: jnbbnacmeggbgdjgaoojpmhdlkkpblgi # WakaTime
+  - kind: browser-extension
+    id: gppongmhjkpfnbhagpmjfkannfbllamg # Wappalyzer - Technology profiler
+    state: skipped
+  - kind: browser-extension
+    id: hhfnghjdeddcfegfekjeihfmbjenlomm # Web Activity Time Tracker - Block Websites, Pomodoro & Web Analytics
+    state: skipped
+  - kind: browser-extension
+    id: hkligngkgcpcolhcnkgccglchdafcnao # Web Archives
+    state: skipped
+  - kind: browser-extension
+    id: kkjfobdnekhdpmgomkpeibhlnmcjgian # website broken link and 404 error checker
+    state: skipped
+  - kind: browser-extension
+    id: ppaojnbmmaigjmlpjaldnkgnklhicppk # Webtime Tracker
+    state: skipped
+  - kind: browser-extension
+    id: jabopobgcpjmedljpbcaablpmlmfcogm # WhatFont
+    state: skipped
