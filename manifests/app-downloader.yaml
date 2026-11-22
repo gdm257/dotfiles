@@ -62,7 +62,7 @@ groups:
   # - { kind: scoop-app, name: ss}
   - { kind: scoop-app, name: winget }
   # - { kind: scoop-app, name: winget-preview}
-  - { kind: scoop-app, name: wingetcreate }
+  # - { kind: scoop-app, name: wingetcreate}
   # - { kind: scoop-app, name: wingetui}
   - { kind: scoop-app, name: UniGetUI }
   - { kind: scoop-app, name: pkgx }
