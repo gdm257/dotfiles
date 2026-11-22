@@ -84,6 +84,7 @@ groups:
   - { kind: scoop-app, name: gdm257/wordcraft }
   - { kind: scoop-app, name: gdm257/gridcraft }
   - { kind: scoop-app, name: gdm257/deckcraft }
+  # - { kind: scoop-app, name: gdm257/yibiao }
 
   office-cli:
   - { kind: scoop-app, name: pandoc }

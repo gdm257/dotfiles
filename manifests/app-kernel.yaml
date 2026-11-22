@@ -22,6 +22,7 @@ groups:
   # - { kind: scoop-app, name: nvidia-geforce-experience }
   - { kind: scoop-app, name: gdm257/shortcut-aliworkbench }
   - { kind: scoop-app, name: gdm257/shortcut-cnprintclient }
+  - { kind: scoop-app, name: gdm257/shortcut-pddprintclient }
 
   envvars:
   - { kind: scoop-app, name: rapidee }
