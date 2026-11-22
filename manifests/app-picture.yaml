@@ -1,6 +1,6 @@
 groups:
   book:
-  # - { kind: scoop-app, name: kavita}
+  # - { kind: scoop-app, name: kavita }
 
   geo:
   - { kind: scoop-app, name: qgis }
@@ -8,26 +8,26 @@ groups:
   - { kind: scoop-app, name: stellarium }
   - { kind: scoop-app, name: umbrello }
   - { kind: scoop-app, name: CelestiaPortable }
-  # - { kind: scoop-app, name: StellariumPortable}
+  # - { kind: scoop-app, name: StellariumPortable }
 
   graph:
   - { kind: scoop-app, name: lunacy }
-  # - { kind: scoop-app, name: umlet}
-  # - { kind: scoop-app, name: staruml}
-  # - { kind: scoop-app, name: graphviz}
-  # - { kind: scoop-app, name: plantuml}
-  # - { kind: scoop-app, name: d2}
+  # - { kind: scoop-app, name: umlet }
+  # - { kind: scoop-app, name: staruml }
+  # - { kind: scoop-app, name: graphviz }
+  # - { kind: scoop-app, name: plantuml }
+  # - { kind: scoop-app, name: d2 }
   - { kind: scoop-app, name: project-graph }
-  # - { kind: scoop-app, name: xmind8}
-  # - { kind: scoop-app, name: freemind}
-  # - { kind: scoop-app, name: xmind_ScoopInstaller}
-  # - { kind: scoop-app, name: xmind}
-  # - { kind: scoop-app, name: revezone}
+  # - { kind: scoop-app, name: xmind8 }
+  # - { kind: scoop-app, name: freemind }
+  # - { kind: scoop-app, name: xmind_ScoopInstaller }
+  # - { kind: scoop-app, name: xmind }
+  # - { kind: scoop-app, name: revezone }
 
   image-explorer:
   - { kind: scoop-app, name: fsviewer }
-  # - { kind: scoop-app, name: shutter-image-browser}
-  # - { kind: scoop-app, name: darktable}
+  # - { kind: scoop-app, name: shutter-image-browser }
+  # - { kind: scoop-app, name: darktable }
   # - { kind: scoop-app, name: gdm257/lightcraft }
 
   image-hosting:
@@ -35,54 +35,54 @@ groups:
   - { kind: scoop-app, name: piclist }
 
   image-viewer:
-  # - { kind: scoop-app, name: jexiftoolgui}
-  # - { kind: scoop-app, name: honeyview}
+  # - { kind: scoop-app, name: jexiftoolgui }
+  # - { kind: scoop-app, name: honeyview }
   - { kind: scoop-app, name: gdm257/guoheview }
-  # - { kind: scoop-app, name: picview}
-  # - { kind: scoop-app, name: jarkviewer}
-  # - { kind: scoop-app, name: qimgv}
-  # - { kind: scoop-app, name: xnviewmp}
-  # - { kind: scoop-app, name: irfanview}
-  # - { kind: scoop-app, name: quicklook}
-  # - { kind: scoop-app, name: imageglass}
-  # - { kind: scoop-app, name: gdm257/aiviewer}
-  # - { kind: scoop-app, name: gdm257/cdrviewer}
+  # - { kind: scoop-app, name: picview }
+  # - { kind: scoop-app, name: jarkviewer }
+  # - { kind: scoop-app, name: qimgv }
+  # - { kind: scoop-app, name: xnviewmp }
+  # - { kind: scoop-app, name: irfanview }
+  # - { kind: scoop-app, name: quicklook }
+  # - { kind: scoop-app, name: imageglass }
+  # - { kind: scoop-app, name: gdm257/aiviewer }
+  # - { kind: scoop-app, name: gdm257/cdrviewer }
   - { kind: scoop-app, name: icat, state: absent }
 
   manga:
-  # - { kind: scoop-app, name: venera}
+  # - { kind: scoop-app, name: venera }
   - { kind: scoop-app, name: gdm257/venera-next }
-  # - { kind: scoop-app, name: tachidesk-server}
+  # - { kind: scoop-app, name: tachidesk-server }
   - { kind: scoop-app, name: tachidesk-jui }
-  # - { kind: scoop-app, name: suwayomi-jui}
+  # - { kind: scoop-app, name: suwayomi-jui }
   - { kind: scoop-app, name: tachidesk }
   - { kind: scoop-app, name: yacreader }
-  # - { kind: scoop-app, name: picacg-qt}
-  # - { kind: scoop-app, name: jmcomic-qt}
-  # - { kind: scoop-app, name: ehentai-qt}
-  # - { kind: scoop-app, name: JHenTai}
+  # - { kind: scoop-app, name: picacg-qt }
+  # - { kind: scoop-app, name: jmcomic-qt }
+  # - { kind: scoop-app, name: ehentai-qt }
+  # - { kind: scoop-app, name: JHenTai }
 
   monitor:
-  # - { kind: scoop-app, name: SetBrightness}
-  # - { kind: scoop-app, name: win10_brightnessslider}
-  # - { kind: scoop-app, name: lightbulb}
+  # - { kind: scoop-app, name: SetBrightness }
+  # - { kind: scoop-app, name: win10_brightnessslider }
+  # - { kind: scoop-app, name: lightbulb }
   - { kind: scoop-app, name: screenoff }
-  # - { kind: scoop-app, name: hiddex}
+  # - { kind: scoop-app, name: hiddex }
 
   ocr:
-  # - { kind: scoop-app, name: baimiao}
+  # - { kind: scoop-app, name: baimiao }
   - { kind: scoop-app, name: tesseract }
   - { kind: scoop-app, name: tesseract-languages }
-  # - { kind: scoop-app, name: translumo}
+  # - { kind: scoop-app, name: translumo }
   - { kind: scoop-app, name: LunaTranslator }
   - { kind: scoop-app, name: misakatranslator_ivaquero }
   - { kind: scoop-app, name: dango-translator }
-  # - { kind: scoop-app, name: capture2text}
+  # - { kind: scoop-app, name: capture2text }
   - { kind: scoop-app, name: pot-desktop }
 
   paint:
   - { kind: scoop-app, name: Krita-Portable }
-  # - { kind: scoop-app, name: StylePix}
+  # - { kind: scoop-app, name: StylePix }
   - { kind: scoop-app, name: paint.net }
   - { kind: scoop-app, name: gdm257/designcraft }
 
@@ -90,16 +90,16 @@ groups:
   - { kind: scoop-app, name: affinity }
   - { kind: scoop-app, name: gimp }
   - { kind: scoop-app, name: gdm257/photocraft }
-  # - { kind: scoop-app, name: Pinta_dodorz}
+  # - { kind: scoop-app, name: Pinta_dodorz }
   - { kind: scoop-app, name: gdm257/imbatch }
   - { kind: scoop-app, name: hugin }
-  # - { kind: scoop-app, name: kumoworks}
+  # - { kind: scoop-app, name: kumoworks }
   - { kind: scoop-app, name: snap2img }
   - { kind: scoop-app, name: exiftool }
   - { kind: scoop-app, name: imagemagick-lean }
-  # - { kind: scoop-app, name: caesium-image-compressor}
-  # - { kind: scoop-app, name: ascii-image-converter}
-  # - { kind: scoop-app, name: stegify}
+  # - { kind: scoop-app, name: caesium-image-compressor }
+  # - { kind: scoop-app, name: ascii-image-converter }
+  # - { kind: scoop-app, name: stegify }
 
   raw-editor:
   - { kind: scoop-app, name: gdm257/rapidraw }
@@ -107,21 +107,21 @@ groups:
   screenshot:
   - { kind: scoop-app, name: gdm257/snowshot }
   # - { kind: scoop-app, name: pixpin }
-  # - { kind: scoop-app, name: esearch}
-  # - { kind: scoop-app, name: flameshot}
-  # - { kind: scoop-app, name: Snipaste-Portable}
-  # - { kind: scoop-app, name: gdm257/kiri}
-  # - { kind: scoop-app, name: ScreenToGif}
+  # - { kind: scoop-app, name: esearch }
+  # - { kind: scoop-app, name: flameshot }
+  # - { kind: scoop-app, name: Snipaste-Portable }
+  # - { kind: scoop-app, name: gdm257/kiri }
+  # - { kind: scoop-app, name: ScreenToGif }
   # - { kind: scoop-app, name: clickshow, alternatives: [snowshot] }
-  # - { kind: scoop-app, name: gink}
+  # - { kind: scoop-app, name: gink }
   # - { kind: scoop-app, name: carnac, alternatives: [snowshot] }
-  # - { kind: scoop-app, name: keyviz}
-  # - { kind: scoop-app, name: keycastow}
-  # - { kind: scoop-app, name: nohboard}
+  # - { kind: scoop-app, name: keyviz }
+  # - { kind: scoop-app, name: keycastow }
+  # - { kind: scoop-app, name: nohboard }
   # - { kind: scoop-app, name: gdm257/livedraw, alternatives: [snowshot] }
   # - { kind: scoop-app, name: gdm257/inkeys, alternatives: [snowshot] }
-  # - { kind: scoop-app, name: drawpen}
-  # - { kind: scoop-app, name: greenshot}
+  # - { kind: scoop-app, name: drawpen }
+  # - { kind: scoop-app, name: greenshot }
   # - { kind: scoop-app, name: papertodo }
 
   svg:
@@ -133,8 +133,8 @@ groups:
   - { kind: scoop-app, name: upscayl }
 
   wallpaper:
-  # - { kind: scoop-app, name: Lively-Wallpaper}
-  # - { kind: scoop-app, name: roundedtb}
+  # - { kind: scoop-app, name: Lively-Wallpaper }
+  # - { kind: scoop-app, name: roundedtb }
 
 
 items:

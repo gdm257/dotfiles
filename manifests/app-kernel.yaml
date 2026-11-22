@@ -2,24 +2,24 @@ groups:
   activation:
   - { kind: scoop-app, name: microsoft-activation-scripts }
   - { kind: scoop-app, name: CMWTAT_Digital_Edition }
-  # - { kind: scoop-app, name: heu-kms-activator}
-  # - { kind: scoop-app, name: kms-heu}
-  # - { kind: scoop-app, name: KMS_VL_All_AiO-Portable}
-  # - { kind: scoop-app, name: kms-vl-all-aio}
+  # - { kind: scoop-app, name: heu-kms-activator }
+  # - { kind: scoop-app, name: kms-heu }
+  # - { kind: scoop-app, name: KMS_VL_All_AiO-Portable }
+  # - { kind: scoop-app, name: kms-vl-all-aio }
 
   boot:
   - { kind: scoop-app, name: Grub2 }
-  # - { kind: scoop-app, name: edgeless-hub}
+  # - { kind: scoop-app, name: edgeless-hub }
 
   driver:
-  # - { kind: scoop-app, name: itunes-portable}
+  # - { kind: scoop-app, name: itunes-portable }
   - { kind: scoop-app, name: i4 }
-  # - { kind: scoop-app, name: i4tool}
-  # - { kind: scoop-app, name: windows-application-driver}
+  # - { kind: scoop-app, name: i4tool }
+  # - { kind: scoop-app, name: windows-application-driver }
   - { kind: scoop-app, name: snappy-driver-installer-origin }
   - { kind: scoop-app, name: driverstoreexplorer }
   - { kind: scoop-app, name: ddu }
-  # - { kind: scoop-app, name: nvidia-geforce-experience}
+  # - { kind: scoop-app, name: nvidia-geforce-experience }
   - { kind: scoop-app, name: gdm257/shortcut-aliworkbench }
   - { kind: scoop-app, name: gdm257/shortcut-cnprintclient }
 
@@ -40,47 +40,47 @@ groups:
   - { kind: scoop-app, name: ssd-z }
 
   os-info:
-  # - { kind: scoop-app, name: osquery}
+  # - { kind: scoop-app, name: osquery }
   - { kind: scoop-app, name: fastfetch }
 
   oobe:
   - { kind: scoop-app, name: gdm257/flyoobe }
 
   registry:
-  # - { kind: scoop-app, name: registry-explorer}
+  # - { kind: scoop-app, name: registry-explorer }
   - { kind: scoop-app, name: registry-finder }
 
   settings:
-  # - { kind: scoop-app, name: WindowsUpdateBlocker}
+  # - { kind: scoop-app, name: WindowsUpdateBlocker }
   - { kind: scoop-app, name: context-menu-manager }
   - { kind: scoop-app, name: urlprotocolview }
   - { kind: scoop-app, name: shellexview }
   # - { kind: scoop-app, name: universal-watermark-disabler }
   - { kind: scoop-app, name: dismplusplus }
   - { kind: scoop-app, name: Bootice_kkzzhizhou }
-  # - { kind: scoop-app, name: optimizer}
-  # - { kind: scoop-app, name: sophiapp}
+  # - { kind: scoop-app, name: optimizer }
+  # - { kind: scoop-app, name: sophiapp }
   - { kind: scoop-app, name: wpd }
-  # - { kind: scoop-app, name: privatezilla}
-  # - { kind: scoop-app, name: Malware-Patch_Paxxs}
+  # - { kind: scoop-app, name: privatezilla }
+  # - { kind: scoop-app, name: Malware-Patch_Paxxs }
   - { kind: scoop-app, name: dismtools }
   - { kind: scoop-app, name: vivetool }
   - { kind: scoop-app, name: vivetool-gui }
   - { kind: scoop-app, name: openark }
-  # - { kind: scoop-app, name: powertool}
-  # - { kind: scoop-app, name: pchunter}
+  # - { kind: scoop-app, name: powertool }
+  # - { kind: scoop-app, name: pchunter }
 
   uninstaller:
   - { kind: scoop-app, name: hibit-uninstaller-portable}
-  # - { kind: scoop-app, name: BulkCrapUninstaller}
-  # - { kind: scoop-app, name: BulkCrapUninstaller-Portable}
-  # - { kind: scoop-app, name: bulk-crap-uninstaller}
-  # - { kind: scoop-app, name: RevoUninstaller-Portable}
-  # - { kind: scoop-app, name: geek-uninstaller}
-  # - { kind: scoop-app, name: adobe-creative-cloud-cleaner-tool}
+  # - { kind: scoop-app, name: BulkCrapUninstaller }
+  # - { kind: scoop-app, name: BulkCrapUninstaller-Portable }
+  # - { kind: scoop-app, name: bulk-crap-uninstaller }
+  # - { kind: scoop-app, name: RevoUninstaller-Portable }
+  # - { kind: scoop-app, name: geek-uninstaller }
+  # - { kind: scoop-app, name: adobe-creative-cloud-cleaner-tool }
 
   vcpp:
-  # - { kind: scoop-app, name: vcredist-aio}
+  # - { kind: scoop-app, name: vcredist-aio }
 
 
 items:

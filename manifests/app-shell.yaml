@@ -1,103 +1,103 @@
 groups:
   cheetsheet:
-  # - { kind: scoop-app, name: navi}
-  # - { kind: scoop-app, name: cheat}
-  # - { kind: scoop-app, name: tldr}
+  # - { kind: scoop-app, name: navi }
+  # - { kind: scoop-app, name: cheat }
+  # - { kind: scoop-app, name: tldr }
   - { kind: scoop-app, name: tealdeer }
-  # - { kind: scoop-app, name: cht.sh}
+  # - { kind: scoop-app, name: cht.sh }
 
   dotenv:
-  # - { kind: scoop-app, name: gdm257/dotenvx}
-  # - { kind: scoop-app, name: ps-dotenv}
-  # - { kind: scoop-app, name: direnv}
+  # - { kind: scoop-app, name: gdm257/dotenvx }
+  # - { kind: scoop-app, name: ps-dotenv }
+  # - { kind: scoop-app, name: direnv }
 
   keybinding:
-  # - { kind: scoop-app, name: spc/capslock-plus}
-  # - { kind: scoop-app, name: keymouse}
-  # - { kind: scoop-app, name: vim-ahk}
-  # - { kind: scoop-app, name: vimdesktop}
-  # - { kind: scoop-app, name: hunt-and-peck}
-  # - { kind: scoop-app, name: whkd}
-  # - { kind: scoop-app, name: Quicker_dodorz}
-  # - { kind: scoop-app, name: keymousego}
-  # - { kind: scoop-app, name: kanata}
-  # - { kind: scoop-app, name: kanata-tray}
+  # - { kind: scoop-app, name: spc/capslock-plus }
+  # - { kind: scoop-app, name: keymouse }
+  # - { kind: scoop-app, name: vim-ahk }
+  # - { kind: scoop-app, name: vimdesktop }
+  # - { kind: scoop-app, name: hunt-and-peck }
+  # - { kind: scoop-app, name: whkd }
+  # - { kind: scoop-app, name: Quicker_dodorz }
+  # - { kind: scoop-app, name: keymousego }
+  # - { kind: scoop-app, name: kanata }
+  # - { kind: scoop-app, name: kanata-tray }
   - { kind: scoop-app, name: gdm257/mykeymap }
   # - { kind: scoop-app, name: gdm257/mousemaster }
   - { kind: scoop-app, name: gdm257/keysteer }
   - { kind: scoop-app, name: gdm257/starpie, state: absent }
-  # - { kind: scoop-app, name: komokana}
+  # - { kind: scoop-app, name: komokana }
 
   launcher:
-  # - { kind: scoop-app, name: flow-launcher}
-  # - { kind: scoop-app, name: rubick}
-  # - { kind: scoop-app, name: maye}
-  # - { kind: scoop-app, name: SilentCMD-Portable}
+  # - { kind: scoop-app, name: flow-launcher }
+  # - { kind: scoop-app, name: rubick }
+  # - { kind: scoop-app, name: maye }
+  # - { kind: scoop-app, name: SilentCMD-Portable }
   - { kind: scoop-app, name: runasdate, state: absent }
   - { kind: scoop-app, name: locale-emulator }
-  # - { kind: scoop-app, name: locale-remulator}
+  # - { kind: scoop-app, name: locale-remulator }
   # - { kind: scoop-app, name: gdm257/onin }
   - { kind: scoop-app, name: ztools }
-  # - { kind: scoop-app, name: geekdesk}
+  # - { kind: scoop-app, name: geekdesk }
   - { kind: scoop-app, name: main/scoop-shim, state: absent }
   - { kind: scoop-app, name: gdm257/command-wrapper }
-  # - { kind: scoop-app, name: pueue}
-  # - { kind: scoop-app, name: nirsoft/nircmd}
-  # - { kind: scoop-app, name: nircmd-both}
-  # - { kind: scoop-app, name: hyperfine}
+  # - { kind: scoop-app, name: pueue }
+  # - { kind: scoop-app, name: nirsoft/nircmd }
+  # - { kind: scoop-app, name: nircmd-both }
+  # - { kind: scoop-app, name: hyperfine }
 
   shell:
   - { kind: scoop-app, name: powershell }
 
   sudo:
-  # - { kind: scoop-app, name: sudo}
+  # - { kind: scoop-app, name: sudo }
   - { kind: scoop-app, name: gsudo }
 
   ssh-client:
-  # - { kind: scoop-app, name: putty}
+  # - { kind: scoop-app, name: putty }
   - { kind: scoop-app, name: openssh }
   - { kind: scoop-app, name: opkssh }
-  # - { kind: scoop-app, name: mosh-client}
+  # - { kind: scoop-app, name: mosh-client }
   - { kind: scoop-app, name: main/charm-gum }
   - { kind: scoop-app, name: chafa }
   - { kind: scoop-app, name: resvg }
-  # - { kind: scoop-app, name: lrzsz}
-  # - { kind: scoop-app, name: tssh}
-  # - { kind: scoop-app, name: xpipe}
-  # - { kind: scoop-app, name: mobaxterm}
+  # - { kind: scoop-app, name: lrzsz }
+  # - { kind: scoop-app, name: tssh }
+  # - { kind: scoop-app, name: xpipe }
+  # - { kind: scoop-app, name: mobaxterm }
   # - { kind: scoop-app, name: gdm257/leepanel, alternatives: [voltius] }
   - { kind: scoop-app, name: gdm257/voltius }
 
   terminal-emulator:
   - { kind: scoop-app, name: windows-terminal }
-  # - { kind: scoop-app, name: rio}
-  # - { kind: scoop-app, name: wezterm}
-  # - { kind: scoop-app, name: ttyd}
-  # - { kind: scoop-app, name: olivetin}
-  # - { kind: scoop-app, name: cmder-full}
-  # - { kind: scoop-app, name: msys2}
-  # - { kind: scoop-app, name: oh-my-posh}
-  # - { kind: scoop-app, name: waveterm}
-  # - { kind: scoop-app, name: electerm}
-  # - { kind: scoop-app, name: alacritty}
-  # - { kind: scoop-app, name: rio}
-  # - { kind: scoop-app, name: hyper-beta}
-  # - { kind: scoop-app, name: tabby-portable}
-  # - { kind: scoop-app, name: tgpt}
-  # - { kind: scoop-app, name: sgpt}
-  # - { kind: scoop-app, name: psfzf}
+  # - { kind: scoop-app, name: rio }
+  # - { kind: scoop-app, name: wezterm }
+  # - { kind: scoop-app, name: ttyd }
+  # - { kind: scoop-app, name: olivetin }
+  # - { kind: scoop-app, name: cmder-full }
+  # - { kind: scoop-app, name: msys2 }
+  # - { kind: scoop-app, name: oh-my-posh }
+  # - { kind: scoop-app, name: waveterm }
+  # - { kind: scoop-app, name: electerm }
+  # - { kind: scoop-app, name: alacritty }
+  # - { kind: scoop-app, name: rio }
+  # - { kind: scoop-app, name: hyper-beta }
+  # - { kind: scoop-app, name: tabby-portable }
+  # - { kind: scoop-app, name: tgpt }
+  # - { kind: scoop-app, name: sgpt }
+  # - { kind: scoop-app, name: psfzf }
   - { kind: scoop-app, name: starship }
-  # - { kind: scoop-app, name: oh-my-posh}
-  # - { kind: scoop-app, name: clink}
-  # - { kind: scoop-app, name: clink-portable}
-  # - { kind: scoop-app, name: genact}
-  # - { kind: scoop-app, name: zellij}
+  # - { kind: scoop-app, name: oh-my-posh }
+  # - { kind: scoop-app, name: clink }
+  # - { kind: scoop-app, name: clink-portable }
+  # - { kind: scoop-app, name: genact }
+  # - { kind: scoop-app, name: zellij }
   - { kind: scoop-app, name: main/powershelleditorservices }
-  # - { kind: scoop-app, name: PSWinUtil}
+  # - { kind: scoop-app, name: PSWinUtil }
 
   x11:
-  # - { kind: scoop-app, name: ultravnc}
-  # - { kind: scoop-app, name: vcxsrv}
+  # - { kind: scoop-app, name: ultravnc }
+  # - { kind: scoop-app, name: vcxsrv }
 
 
 items:

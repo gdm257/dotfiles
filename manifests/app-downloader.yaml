@@ -1,97 +1,97 @@
 groups:
   bilibili:
-  # - { kind: scoop-app, name: annie}
-  # - { kind: scoop-app, name: lux}
-  # - { kind: scoop-app, name: bbdown-beta}
-  # - { kind: scoop-app, name: bbdown}
-  # - { kind: scoop-app, name: downkyi}
+  # - { kind: scoop-app, name: annie }
+  # - { kind: scoop-app, name: lux }
+  # - { kind: scoop-app, name: bbdown-beta }
+  # - { kind: scoop-app, name: bbdown }
+  # - { kind: scoop-app, name: downkyi }
   - { kind: scoop-app, name: gdm257/fav }
 
   bt:
   - { kind: scoop-app, name: qbittorrent-enhanced }
   - { kind: scoop-app, name: gdm257/qbbanhelper }
   - { kind: scoop-app, name: peerbanhelper }
-  # - { kind: scoop-app, name: qbittorrent-portable}
+  # - { kind: scoop-app, name: qbittorrent-portable }
 
   cloud-storage:
   - { kind: scoop-app, name: rclone }
   - { kind: scoop-app, name: rclone-browser }
-  # - { kind: scoop-app, name: rclone-ui}
+  # - { kind: scoop-app, name: rclone-ui }
   - { kind: scoop-app, name: gdm257/clouddrive2 }
   - { kind: scoop-app, name: gdm257/guangyapan }
-  # - { kind: scoop-app, name: winfsp-np-beta}
+  # - { kind: scoop-app, name: winfsp-np-beta }
   - { kind: scoop-app, name: winscp }
-  # - { kind: scoop-app, name: s3browser}
-  # - { kind: scoop-app, name: megasync}
-  # - { kind: scoop-app, name: 115}
+  # - { kind: scoop-app, name: s3browser }
+  # - { kind: scoop-app, name: megasync }
+  # - { kind: scoop-app, name: 115 }
   - { kind: scoop-app, name: gdm257/115chrome }
-  # - { kind: scoop-app, name: BaiduNetdisk}
-  # - { kind: scoop-app, name: openlist}
+  # - { kind: scoop-app, name: BaiduNetdisk }
+  # - { kind: scoop-app, name: openlist }
   - { kind: scoop-app, name: openlist-desktop }
-  # - { kind: scoop-app, name: alist-helper}
-  # - { kind: scoop-app, name: hfs}
-  # - { kind: scoop-app, name: sftpgo}
+  # - { kind: scoop-app, name: alist-helper }
+  # - { kind: scoop-app, name: hfs }
+  # - { kind: scoop-app, name: sftpgo }
   # - { kind: scoop-app, name: fake115uploader }
   # - { kind: scoop-app, name: fake115-go }
   # - { kind: scoop-app, name: BaiduPanFilesTransfers }
   # - { kind: scoop-app, name: baidupcs-go }
-  # - { kind: scoop-app, name: termscp}
+  # - { kind: scoop-app, name: termscp }
   - { kind: scoop-app, name: ente-photos }
 
   downloader:
-  # - { kind: scoop-app, name: FileCentipede}
+  # - { kind: scoop-app, name: FileCentipede }
   - { kind: scoop-app, name: gopeed }
-  # - { kind: scoop-app, name: ariang-native}
+  # - { kind: scoop-app, name: ariang-native }
 
   driver-downloader:
   - { kind: scoop-app, name: snappy-driver-installer-origin }
 
   file-transfer:
-  # - { kind: scoop-app, name: landrop}
-  # - { kind: scoop-app, name: dukto}
-  # - { kind: scoop-app, name: dufs}
+  # - { kind: scoop-app, name: landrop }
+  # - { kind: scoop-app, name: dukto }
+  # - { kind: scoop-app, name: dufs }
   - { kind: scoop-app, name: localsend }
 
   ipfs:
-  # - { kind: scoop-app, name: ipfs-desktop}
+  # - { kind: scoop-app, name: ipfs-desktop }
   - { kind: scoop-app, name: kubo }
 
   package-manager:
   - { kind: scoop-app, name: scoop-search }
   - { kind: scoop-app, name: gdm257/scoop-checkver }
-  # - { kind: scoop-app, name: ss}
+  # - { kind: scoop-app, name: ss }
   - { kind: scoop-app, name: winget }
-  # - { kind: scoop-app, name: winget-preview}
-  # - { kind: scoop-app, name: wingetcreate}
-  # - { kind: scoop-app, name: wingetui}
+  # - { kind: scoop-app, name: winget-preview }
+  # - { kind: scoop-app, name: wingetcreate }
+  # - { kind: scoop-app, name: wingetui }
   - { kind: scoop-app, name: UniGetUI }
   - { kind: scoop-app, name: pkgx }
-  # - { kind: scoop-app, name: eget}
+  # - { kind: scoop-app, name: eget }
   - { kind: scoop-app, name: bin-manager }
-  # - { kind: scoop-app, name: stew}
-  # - { kind: scoop-app, name: Baulk_dodorz}
-  # - { kind: scoop-app, name: shovel}
-  # - { kind: scoop-app, name: npackd}
+  # - { kind: scoop-app, name: stew }
+  # - { kind: scoop-app, name: Baulk_dodorz }
+  # - { kind: scoop-app, name: shovel }
+  # - { kind: scoop-app, name: npackd }
 
   pixiv:
   - { kind: scoop-app, name: pixivutil2 }
-  # - { kind: scoop-app, name: pixivbiu}
+  # - { kind: scoop-app, name: pixivbiu }
   - { kind: scoop-app, name: gallery-dl }
 
   sync:
   - { kind: scoop-app, name: croc }
-  # - { kind: scoop-app, name: cwRsync}
-  # - { kind: scoop-app, name: synctrayzor}
-  # - { kind: scoop-app, name: syncthing}
+  # - { kind: scoop-app, name: cwRsync }
+  # - { kind: scoop-app, name: synctrayzor }
+  # - { kind: scoop-app, name: syncthing }
 
   windows:
-  # - { kind: scoop-app, name: windows-iso-downloader}
+  # - { kind: scoop-app, name: windows-iso-downloader }
   - { kind: scoop-app, name: officetoolplus }
-  # - { kind: scoop-app, name: lky-officetools}
+  # - { kind: scoop-app, name: lky-officetools }
 
   youtube:
-  # - { kind: scoop-app, name: youtube-dl}
-  # - { kind: scoop-app, name: youtube-dl-gui}
+  # - { kind: scoop-app, name: youtube-dl }
+  # - { kind: scoop-app, name: youtube-dl-gui }
   - { kind: scoop-app, name: yt-dlp }
 
 items:

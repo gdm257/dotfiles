@@ -2,127 +2,127 @@ groups:
   archive:
   # - { kind: scoop-app, name: unar, alternatives: [winrar] }
   - { kind: scoop-app, name: lessmsi }
-  # - { kind: scoop-app, name: main/7zip}
+  # - { kind: scoop-app, name: main/7zip }
   - { kind: scoop-app, name: main/nanazip }
-  # - { kind: scoop-app, name: nanazip_DoveBoy}
-  # - { kind: scoop-app, name: bandizip6}
+  # - { kind: scoop-app, name: nanazip_DoveBoy }
+  # - { kind: scoop-app, name: bandizip6 }
   - { kind: scoop-app, name: winrar }
 
   diff:
-  # - { kind: scoop-app, name: winmerge}
+  # - { kind: scoop-app, name: winmerge }
   - { kind: scoop-app, name: meld }
 
   disk:
   # - { kind: scoop-app, name: file, alternatives: [git] }
-  # - { kind: scoop-app, name: code2prompt}
-  # - { kind: scoop-app, name: orange}
-  # - { kind: scoop-app, name: fluentcleaner_naderi}
-  # - { kind: scoop-app, name: alldup}
+  # - { kind: scoop-app, name: code2prompt }
+  # - { kind: scoop-app, name: orange }
+  # - { kind: scoop-app, name: fluentcleaner_naderi }
+  # - { kind: scoop-app, name: alldup }
   - { kind: scoop-app, name: diskgenius }
   - { kind: scoop-app, name: testdisk }
-  # - { kind: scoop-app, name: diskinfo}
+  # - { kind: scoop-app, name: diskinfo }
   - { kind: scoop-app, name: as-ssd }
   - { kind: scoop-app, name: crystaldiskmark }
   - { kind: scoop-app, name: crystaldiskmark-shizuku-edition }
   - { kind: scoop-app, name: crystaldiskmark-aoi-edition }
-  # - { kind: scoop-app, name: CrystalDiskMark-TsukumoTokka}
+  # - { kind: scoop-app, name: CrystalDiskMark-TsukumoTokka }
   - { kind: scoop-app, name: crystaldiskinfo-shizuku-edition }
-  # - { kind: scoop-app, name: hdtune}
-  # - { kind: scoop-app, name: ssdlife}
+  # - { kind: scoop-app, name: hdtune }
+  # - { kind: scoop-app, name: ssdlife }
   - { kind: scoop-app, name: smartmontools }
 
   dotfiles:
-  # - { kind: scoop-app, name: chezmoi}
+  # - { kind: scoop-app, name: chezmoi }
 
   encrypt:
-  # - { kind: scoop-app, name: gpg}
-  # - { kind: scoop-app, name: gpg4win}
+  # - { kind: scoop-app, name: gpg }
+  # - { kind: scoop-app, name: gpg4win }
   - { kind: scoop-app, name: age }
   - { kind: scoop-app, name: enc }
   # - { kind: scoop-app, name: vault }
   # - { kind: scoop-app, name: dirhash }
-  # - { kind: scoop-app, name: keeweb}
-  # - { kind: scoop-app, name: keepass}
-  # - { kind: scoop-app, name: keepass-plugin-kpenhentryview}
-  # - { kind: scoop-app, name: keepass-plugin-webautotype}
-  # - { kind: scoop-app, name: keepass-plugin-keeanywhere}
-  # - { kind: scoop-app, name: keepass-plugin-keepasshttp}
-  # - { kind: scoop-app, name: keepass-plugin-keepassnatmsg}
-  # - { kind: scoop-app, name: keepass-plugin-keeagent}
+  # - { kind: scoop-app, name: keeweb }
+  # - { kind: scoop-app, name: keepass }
+  # - { kind: scoop-app, name: keepass-plugin-kpenhentryview }
+  # - { kind: scoop-app, name: keepass-plugin-webautotype }
+  # - { kind: scoop-app, name: keepass-plugin-keeanywhere }
+  # - { kind: scoop-app, name: keepass-plugin-keepasshttp }
+  # - { kind: scoop-app, name: keepass-plugin-keepassnatmsg }
+  # - { kind: scoop-app, name: keepass-plugin-keeagent }
   - { kind: scoop-app, name: bitwarden }
   - { kind: scoop-app, name: bitwarden-cli }
-  # - { kind: scoop-app, name: authme}
-  # - { kind: scoop-app, name: infisical}
-  # - { kind: scoop-app, name: restic}
-  # - { kind: scoop-app, name: resticprofile}
-  # - { kind: scoop-app, name: restic-browser}
-  # - { kind: scoop-app, name: backrest}
-  # - { kind: scoop-app, name: redu}
-  # - { kind: scoop-app, name: duplicati}
+  # - { kind: scoop-app, name: authme }
+  # - { kind: scoop-app, name: infisical }
+  # - { kind: scoop-app, name: restic }
+  # - { kind: scoop-app, name: resticprofile }
+  # - { kind: scoop-app, name: restic-browser }
+  # - { kind: scoop-app, name: backrest }
+  # - { kind: scoop-app, name: redu }
+  # - { kind: scoop-app, name: duplicati }
   - { kind: scoop-app, name: kopiaui }
-  # - { kind: scoop-app, name: cryptomator}
-  # - { kind: scoop-app, name: VeraCrypt-Portable}
+  # - { kind: scoop-app, name: cryptomator }
+  # - { kind: scoop-app, name: VeraCrypt-Portable }
   - { kind: scoop-app, name: VeraCryptPortable }
-  # - { kind: scoop-app, name: DriveSnapShot}
+  # - { kind: scoop-app, name: DriveSnapShot }
 
   file-manager:
   - { kind: scoop-app, name: eza }
   - { kind: scoop-app, name: gdm257/shim-ll }
-  # - { kind: scoop-app, name: lsd}
+  # - { kind: scoop-app, name: lsd }
   - { kind: scoop-app, name: gdu }
   - { kind: scoop-app, name: dust }
   # - { kind: scoop-app, name: duf }
-  # - { kind: scoop-app, name: tre-command}
+  # - { kind: scoop-app, name: tre-command }
   - { kind: scoop-app, name: zoxide }
   - { kind: scoop-app, name: yazi }
-  # - { kind: scoop-app, name: superfile}
-  # - { kind: scoop-app, name: broot}
-  # - { kind: scoop-app, name: lf}
-  # - { kind: scoop-app, name: spacesniffer}
+  # - { kind: scoop-app, name: superfile }
+  # - { kind: scoop-app, name: broot }
+  # - { kind: scoop-app, name: lf }
+  # - { kind: scoop-app, name: spacesniffer }
   - { kind: scoop-app, name: wiztree }
-  # - { kind: scoop-app, name: squirreldisk}
-  # - { kind: scoop-app, name: tagspaces}
-  # - { kind: scoop-app, name: gdm257/tagstudio}
+  # - { kind: scoop-app, name: squirreldisk }
+  # - { kind: scoop-app, name: tagspaces }
+  # - { kind: scoop-app, name: gdm257/tagstudio }
   - { kind: scoop-app, name: doublecmd }
-  # - { kind: scoop-app, name: freecommander}
-  # - { kind: scoop-app, name: xplorer}
-  # - { kind: scoop-app, name: onecommander}
-  # - { kind: scoop-app, name: mucommander}
-  # - { kind: scoop-app, name: mc}
+  # - { kind: scoop-app, name: freecommander }
+  # - { kind: scoop-app, name: xplorer }
+  # - { kind: scoop-app, name: onecommander }
+  # - { kind: scoop-app, name: mucommander }
+  # - { kind: scoop-app, name: mc }
   # - { kind: scoop-app, name: SymlinkCreator }
   - { kind: scoop-app, name: Snap2HTML }
-  # - { kind: scoop-app, name: HashTools}
+  # - { kind: scoop-app, name: HashTools }
 
   fs:
-  # - { kind: scoop-app, name: ntfs2btrfs}
+  # - { kind: scoop-app, name: ntfs2btrfs }
   - { kind: scoop-app, name: winnfsd }
 
   image:
   - { kind: scoop-app, name: anyburn }
   - { kind: scoop-app, name: ultraiso }
   - { kind: scoop-app, name: wincdemu }
-  # - { kind: scoop-app, name: ntlite}
-  # - { kind: scoop-app, name: ntlite-portable}
-  # - { kind: scoop-app, name: ntlite_FlawlessCasual17}
+  # - { kind: scoop-app, name: ntlite }
+  # - { kind: scoop-app, name: ntlite-portable }
+  # - { kind: scoop-app, name: ntlite_FlawlessCasual17 }
 
   renamer:
-  # - { kind: scoop-app, name: AntRenamer}
-  # - { kind: scoop-app, name: ReNamerLite}
-  # - { kind: scoop-app, name: Bulk-Rename-Utility_dodorz}
+  # - { kind: scoop-app, name: AntRenamer }
+  # - { kind: scoop-app, name: ReNamerLite }
+  # - { kind: scoop-app, name: Bulk-Rename-Utility_dodorz }
   - { kind: scoop-app, name: renamer_fixed }
-  # - { kind: scoop-app, name: flut-renamer}
-  # - { kind: scoop-app, name: advancedrenamer}
+  # - { kind: scoop-app, name: flut-renamer }
+  # - { kind: scoop-app, name: advancedrenamer }
 
   search:
   - { kind: scoop-app, name: fd }
-  # - { kind: scoop-app, name: fselect}
+  # - { kind: scoop-app, name: fselect }
   - { kind: scoop-app, name: fzf }
   - { kind: scoop-app, name: everything }
-  # - { kind: scoop-app, name: gdm257/listary5}
-  # - { kind: scoop-app, name: listary}
+  # - { kind: scoop-app, name: gdm257/listary5 }
+  # - { kind: scoop-app, name: listary }
 
   watch:
-  # - { kind: scoop-app, name: watchexec}
+  # - { kind: scoop-app, name: watchexec }
   - { kind: scoop-app, name: watchman }
 
 

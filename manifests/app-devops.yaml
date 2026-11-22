@@ -1,11 +1,11 @@
 groups:
   ai-gateway:
-  # - { kind: scoop-app, name: gdm257/octopus}
+  # - { kind: scoop-app, name: gdm257/octopus }
   - { kind: scoop-app, name: gdm257/octopus-257 }
-  # - { kind: scoop-app, name: main/cliproxyapi}
-  # - { kind: scoop-app, name: gdm257/cpa-manager-plus}
-  # - { kind: scoop-app, name: cc-switch}
-  # - { kind: scoop-app, name: gdm257/omniroute}
+  # - { kind: scoop-app, name: main/cliproxyapi }
+  # - { kind: scoop-app, name: gdm257/cpa-manager-plus }
+  # - { kind: scoop-app, name: cc-switch }
+  # - { kind: scoop-app, name: gdm257/omniroute }
   - { kind: scoop-app, name: lmstudio }
   - { kind: scoop-app, name: llmfit }
 
@@ -21,12 +21,12 @@ groups:
   - { kind: scoop-app, name: shfmt }
 
   ci-cd:
-  # - { kind: scoop-app, name: teleport}
-  # - { kind: scoop-app, name: jenkins-lts}
-  # - { kind: scoop-app, name: nomad}
-  # - { kind: scoop-app, name: semaphore}
-  # - { kind: scoop-app, name: prometheus}
-  # - { kind: scoop-app, name: openobserve}
+  # - { kind: scoop-app, name: teleport }
+  # - { kind: scoop-app, name: jenkins-lts }
+  # - { kind: scoop-app, name: nomad }
+  # - { kind: scoop-app, name: semaphore }
+  # - { kind: scoop-app, name: prometheus }
+  # - { kind: scoop-app, name: openobserve }
 
   cpp:
   # - { kind: scoop-app, name: qt-creator }
@@ -38,19 +38,19 @@ groups:
   exe:
   - { kind: scoop-app, name: upx }
   - { kind: scoop-app, name: encrypto }
-  # - { kind: scoop-app, name: nfpm}
+  # - { kind: scoop-app, name: nfpm }
 
   git-stats:
   - { kind: scoop-app, name: onefetch }
   - { kind: scoop-app, name: scc }
-  # - { kind: scoop-app, name: tokei}
-  # - { kind: scoop-app, name: cloc}
-  # - { kind: scoop-app, name: git-sizer}
-  # - { kind: scoop-app, name: git-quick-stats}
+  # - { kind: scoop-app, name: tokei }
+  # - { kind: scoop-app, name: cloc }
+  # - { kind: scoop-app, name: git-sizer }
+  # - { kind: scoop-app, name: git-quick-stats }
 
   haskell:
   - { kind: scoop-app, name: haskell }
-  # - { kind: scoop-app, name: stack}
+  # - { kind: scoop-app, name: stack }
   - { kind: scoop-app, name: gdm257/stack }
 
   macro:
@@ -60,13 +60,13 @@ groups:
   mongodb:
   - { kind: scoop-app, name: mongodb }
   - { kind: scoop-app, name: mongodb-compass }
-  # - { kind: scoop-app, name: mongodb-compass-isolated}
+  # - { kind: scoop-app, name: mongodb-compass-isolated }
 
   mysql:
-  # - { kind: scoop-app, name: mariadb103}
-  # - { kind: scoop-app, name: mysql57}
+  # - { kind: scoop-app, name: mariadb103 }
+  # - { kind: scoop-app, name: mysql57 }
   - { kind: scoop-app, name: mysql8 }
-  # - { kind: scoop-app, name: dolt}
+  # - { kind: scoop-app, name: dolt }
 
   postgreql:
   - { kind: scoop-app, name: postgresql14 }
@@ -75,66 +75,66 @@ groups:
   - { kind: scoop-app, name: unityhub}
 
   coding-agent:
-  # - { kind: scoop-app, name: main/zeroclaw}
-  # - { kind: scoop-app, name: main/ironclaw}
-  # - { kind: scoop-app, name: picoclaw}
+  # - { kind: scoop-app, name: main/zeroclaw }
+  # - { kind: scoop-app, name: main/ironclaw }
+  # - { kind: scoop-app, name: picoclaw }
   # - { kind: scoop-app, name: gdm257/open-pencil }
-  # - { kind: scoop-app, name: gdm257/open-codesign}
+  # - { kind: scoop-app, name: gdm257/open-codesign }
   # - { kind: scoop-app, name: gdm257/codeg }
   - { kind: scoop-app, name: gdm257/codeg-257 }
-  # - { kind: scoop-app, name: gdm257/mindfs}
-  # - { kind: scoop-app, name: gdm257/aionui}
-  # - { kind: scoop-app, name: gdm257/paseo}
-  # - { kind: scoop-app, name: gdm257/nezha}
-  # - { kind: scoop-app, name: gdm257/ccgui}
-  # - { kind: scoop-app, name: gdm257/vibe-around}
-  # - { kind: scoop-app, name: gdm257/deepchat}
-  # - { kind: scoop-app, name: gdm257/harnss}
+  # - { kind: scoop-app, name: gdm257/mindfs }
+  # - { kind: scoop-app, name: gdm257/aionui }
+  # - { kind: scoop-app, name: gdm257/paseo }
+  # - { kind: scoop-app, name: gdm257/nezha }
+  # - { kind: scoop-app, name: gdm257/ccgui }
+  # - { kind: scoop-app, name: gdm257/vibe-around }
+  # - { kind: scoop-app, name: gdm257/deepchat }
+  # - { kind: scoop-app, name: gdm257/harnss }
   - { kind: scoop-app, name: deepseek-harness }
-  # - { kind: scoop-app, name: opencode-desktop}
-  # - { kind: scoop-app, name: gdm257/claude-code-haha}
-  # - { kind: scoop-app, name: gdm257/opencode-worktree}
-  # - { kind: scoop-app, name: gdm257/ocx}
-  # - { kind: scoop-app, name: gdm257/memorph}
+  # - { kind: scoop-app, name: opencode-desktop }
+  # - { kind: scoop-app, name: gdm257/claude-code-haha }
+  # - { kind: scoop-app, name: gdm257/opencode-worktree }
+  # - { kind: scoop-app, name: gdm257/ocx }
+  # - { kind: scoop-app, name: gdm257/memorph }
   - { kind: scoop-app, name: gdm257/skillshare }
-  # - { kind: scoop-app, name: gdm257/rulesync}
+  # - { kind: scoop-app, name: gdm257/rulesync }
   - { kind: scoop-app, name: gdm257/rulesync-257 }
-  # - { kind: scoop-app, name: gdm257/iii}
-  # - { kind: scoop-app, name: idea-portable}
-  # - { kind: scoop-app, name: imhex}
-  # - { kind: scoop-app, name: vscode}
-  # - { kind: scoop-app, name: vscodium}
-  # - { kind: scoop-app, name: void}
-  # - { kind: scoop-app, name: trae-cn}
-  # - { kind: scoop-app, name: trae}
-  # - { kind: scoop-app, name: cursor}
-  # - { kind: scoop-app, name: gdm257/goose-desktop}
-  # - { kind: scoop-app, name: zcode}
-  # - { kind: scoop-app, name: herdr}
-  # - { kind: scoop-app, name: gdm257/claude-squad}
-  # - { kind: scoop-app, name: gdm257/sudocode}
-  # - { kind: scoop-app, name: gdm257/auto-claude}
-  # - { kind: scoop-app, name: beads}
-  # - { kind: scoop-app, name: beads-viewer}
-  # - { kind: scoop-app, name: gdm257/beads-plan}
+  # - { kind: scoop-app, name: gdm257/iii }
+  # - { kind: scoop-app, name: idea-portable }
+  # - { kind: scoop-app, name: imhex }
+  # - { kind: scoop-app, name: vscode }
+  # - { kind: scoop-app, name: vscodium }
+  # - { kind: scoop-app, name: void }
+  # - { kind: scoop-app, name: trae-cn }
+  # - { kind: scoop-app, name: trae }
+  # - { kind: scoop-app, name: cursor }
+  # - { kind: scoop-app, name: gdm257/goose-desktop }
+  # - { kind: scoop-app, name: zcode }
+  # - { kind: scoop-app, name: herdr }
+  # - { kind: scoop-app, name: gdm257/claude-squad }
+  # - { kind: scoop-app, name: gdm257/sudocode }
+  # - { kind: scoop-app, name: gdm257/auto-claude }
+  # - { kind: scoop-app, name: beads }
+  # - { kind: scoop-app, name: beads-viewer }
+  # - { kind: scoop-app, name: gdm257/beads-plan }
   # - { kind: scoop-app, name: gdm257/open-code-review }
   # - { kind: scoop-app, name: gdm257/archon }
   # - { kind: scoop-app, name: gdm257/codebase-memory-mcp }
   # - { kind: scoop-app, name: gdm257/codebase-memory-mcp-ui }
-  # - { kind: scoop-app, name: deja-vu}
+  # - { kind: scoop-app, name: deja-vu }
 
   coding-agent-tui:
   - { kind: scoop-app, name: oh-my-pi }
-  # - { kind: scoop-app, name: main/claude-code}
-  # - { kind: scoop-app, name: gdm257/shim-claude}
-  # - { kind: scoop-app, name: claurst}
-  # - { kind: scoop-app, name: crush}
-  # - { kind: scoop-app, name: codex}
-  # - { kind: scoop-app, name: opencode}
-  # - { kind: scoop-app, name: gdm257/peri}
-  # - { kind: scoop-app, name: gdm257/pi}
-  # - { kind: scoop-app, name: main/goose-cli}
-  # - { kind: scoop-app, name: gdm257/goose}
+  # - { kind: scoop-app, name: main/claude-code }
+  # - { kind: scoop-app, name: gdm257/shim-claude }
+  # - { kind: scoop-app, name: claurst }
+  # - { kind: scoop-app, name: crush }
+  # - { kind: scoop-app, name: codex }
+  # - { kind: scoop-app, name: opencode }
+  # - { kind: scoop-app, name: gdm257/peri }
+  # - { kind: scoop-app, name: gdm257/pi }
+  # - { kind: scoop-app, name: main/goose-cli }
+  # - { kind: scoop-app, name: gdm257/goose }
 
   csharp:
   - { kind: scoop-app, name: nuget }
@@ -146,51 +146,51 @@ groups:
   git:
   - { kind: scoop-app, name: jj }
   - { kind: scoop-app, name: jjui }
-  # - { kind: scoop-app, name: vizjj}
+  # - { kind: scoop-app, name: vizjj }
   - { kind: scoop-app, name: gdm257/gg }
-  # - { kind: scoop-app, name: lazyjj}
+  # - { kind: scoop-app, name: lazyjj }
   - { kind: scoop-app, name: git }
   - { kind: scoop-app, name: gdm257/path-git }
-  # - { kind: scoop-app, name: bit}
+  # - { kind: scoop-app, name: bit }
   - { kind: scoop-app, name: main/worktrunk }
   - { kind: scoop-app, name: gitui }
-  # - { kind: scoop-app, name: gitu}
-  # - { kind: scoop-app, name: lazygit}
-  # - { kind: scoop-app, name: froggit}
-  # - { kind: scoop-app, name: legit}
-  # - { kind: scoop-app, name: git-branchless}
-  # - { kind: scoop-app, name: gitbutler}
-  # - { kind: scoop-app, name: git-town}
+  # - { kind: scoop-app, name: gitu }
+  # - { kind: scoop-app, name: lazygit }
+  # - { kind: scoop-app, name: froggit }
+  # - { kind: scoop-app, name: legit }
+  # - { kind: scoop-app, name: git-branchless }
+  # - { kind: scoop-app, name: gitbutler }
+  # - { kind: scoop-app, name: git-town }
   - { kind: scoop-app, name: git-lfs }
   - { kind: scoop-app, name: lfs-dal }
   - { kind: scoop-app, name: git-credential-manager }
-  # - { kind: scoop-app, name: git-credential-oauth}
+  # - { kind: scoop-app, name: git-credential-oauth }
   - { kind: scoop-app, name: gdm257/git-ssh-sign }
-  # - { kind: scoop-app, name: gitleaks}
-  # - { kind: scoop-app, name: gptcommit}
-  # - { kind: scoop-app, name: gitql}
-  # - { kind: scoop-app, name: ungit}
-  # - { kind: scoop-app, name: gitleaks}
-  # - { kind: scoop-app, name: delta}
-  # - { kind: scoop-app, name: gix}
-  # - { kind: scoop-app, name: gitea}
+  # - { kind: scoop-app, name: gitleaks }
+  # - { kind: scoop-app, name: gptcommit }
+  # - { kind: scoop-app, name: gitql }
+  # - { kind: scoop-app, name: ungit }
+  # - { kind: scoop-app, name: gitleaks }
+  # - { kind: scoop-app, name: delta }
+  # - { kind: scoop-app, name: gix }
+  # - { kind: scoop-app, name: gitea }
   - { kind: scoop-app, name: act }
-  # - { kind: scoop-app, name: hub}
+  # - { kind: scoop-app, name: hub }
   - { kind: scoop-app, name: gh }
-  # - { kind: scoop-app, name: ghq}
-  # - { kind: scoop-app, name: lepton}
-  # - { kind: scoop-app, name: glab}
-  # - { kind: scoop-app, name: sourcetree}
-  # - { kind: scoop-app, name: sourcetree_ScoopInstaller}
-  # - { kind: scoop-app, name: gisto}
+  # - { kind: scoop-app, name: ghq }
+  # - { kind: scoop-app, name: lepton }
+  # - { kind: scoop-app, name: glab }
+  # - { kind: scoop-app, name: sourcetree }
+  # - { kind: scoop-app, name: sourcetree_ScoopInstaller }
+  # - { kind: scoop-app, name: gisto }
 
   git-changelog:
-  # - { kind: scoop-app, name: git-chglog}
+  # - { kind: scoop-app, name: git-chglog }
   - { kind: scoop-app, name: git-cliff }
 
   git-mirror:
-  # - { kind: scoop-app, name: git-sync}
-  # - { kind: scoop-app, name: gdm257/gitea-mirror}
+  # - { kind: scoop-app, name: git-sync }
+  # - { kind: scoop-app, name: gdm257/gitea-mirror }
   - { kind: scoop-app, name: gickup }
 
   go:
@@ -198,38 +198,38 @@ groups:
   - { kind: scoop-app, name: golangci-lint }
   - { kind: scoop-app, name: goreleaser }
   # - { kind: scoop-app, name: gopls  }
-  # - { kind: scoop-app, name: gf}
-  # - { kind: scoop-app, name: gdm257/protoc-gen-go}
+  # - { kind: scoop-app, name: gf }
+  # - { kind: scoop-app, name: gdm257/protoc-gen-go }
 
   ide:
-  # - { kind: scoop-app, name: jupyterlab-desktop}
-  # - { kind: scoop-app, name: android-studio}
-  # - { kind: scoop-app, name: recaf}
-  # - { kind: scoop-app, name: rstudio}
-  # - { kind: scoop-app, name: serial-studio}
-  # - { kind: scoop-app, name: spyder}
-  # - { kind: scoop-app, name: sourcetrail}
-  # - { kind: scoop-app, name: masscode}
-  # - { kind: scoop-app, name: texstudio}
+  # - { kind: scoop-app, name: jupyterlab-desktop }
+  # - { kind: scoop-app, name: android-studio }
+  # - { kind: scoop-app, name: recaf }
+  # - { kind: scoop-app, name: rstudio }
+  # - { kind: scoop-app, name: serial-studio }
+  # - { kind: scoop-app, name: spyder }
+  # - { kind: scoop-app, name: sourcetrail }
+  # - { kind: scoop-app, name: masscode }
+  # - { kind: scoop-app, name: texstudio }
 
   java:
   - { kind: scoop-app, name: jbang }
   - { kind: scoop-app, name: zulu21-jdk }
-  # - { kind: scoop-app, name: "openjdk9 openjdk8-redhat openjdk11 openjdk17"}
+  # - { kind: scoop-app, name: "openjdk9 openjdk8-redhat openjdk11 openjdk17" }
   - { kind: scoop-app, name: maven }
   - { kind: scoop-app, name: gradle }
   - { kind: scoop-app, name: main/jdtls }
-  # - { kind: scoop-app, name: netbeans-portable}
+  # - { kind: scoop-app, name: netbeans-portable }
 
   js:
-  # - { kind: scoop-app, name: volta}
+  # - { kind: scoop-app, name: volta }
   - { kind: scoop-app, name: nodejs-lts }
   - { kind: scoop-app, name: bun }
   - { kind: scoop-app, name: pnpm_DoveBoy }
-  # - { kind: scoop-app, name: tailwindcss}
-  # - { kind: scoop-app, name: fnm}
-  # - { kind: scoop-app, name: nvm}
-  # - { kind: scoop-app, name: "yarn pnpm"}
+  # - { kind: scoop-app, name: tailwindcss }
+  # - { kind: scoop-app, name: fnm }
+  # - { kind: scoop-app, name: nvm }
+  # - { kind: scoop-app, name: "yarn pnpm" }
 
   json:
   - { kind: scoop-app, name: protobuf }
@@ -238,10 +238,10 @@ groups:
   - { kind: scoop-app, name: main/android-cli }
   - { kind: scoop-app, name: main/android-clt }
   - { kind: scoop-app, name: adb }
-  # - { kind: scoop-app, name: kotlin}
+  # - { kind: scoop-app, name: kotlin }
   # - { kind: scoop-app, name: gdm257/kotlin-lsp }
   - { kind: scoop-app, name: main/dart }
-  # - { kind: scoop-app, name: flutter}
+  # - { kind: scoop-app, name: flutter }
   - { kind: scoop-app, name: flutter-cn }
 
   lua:
@@ -254,28 +254,28 @@ groups:
   - { kind: scoop-app, name: chsrc }
 
   package-manager:
-  # - { kind: scoop-app, name: vfox}
+  # - { kind: scoop-app, name: vfox }
   - { kind: scoop-app, name: main/mise }
   - { kind: scoop-app, name: gdm257/path-user-mise }
-  # - { kind: scoop-app, name: main/pixi}
+  # - { kind: scoop-app, name: main/pixi }
 
   php:
   - { kind: scoop-app, name: php74 }
-  # - { kind: scoop-app, name: php74-xdebug}
+  # - { kind: scoop-app, name: php74-xdebug }
   - { kind: scoop-app, name: composer }
 
   python:
-  # - { kind: scoop-app, name: "python27 python37 python38 python39 python310 python311 micromamba_ShuguangSun micromamba"}
+  # - { kind: scoop-app, name: "python27 python37 python38 python39 python310 python311 micromamba_ShuguangSun micromamba" }
   - { kind: scoop-app, name: gdm257/shim-python }
   - { kind: scoop-app, name: gdm257/shim-python3 }
-  # - { kind: scoop-app, name: rye}
-  # - { kind: scoop-app, name: uv}
+  # - { kind: scoop-app, name: rye }
+  # - { kind: scoop-app, name: uv }
   - { kind: scoop-app, name: gdm257/uv }
-  # - { kind: scoop-app, name: gdm257/micromamba}
-  # - { kind: scoop-app, name: gdm257/shim-mamba}
-  # - { kind: scoop-app, name: gdm257/shim-conda}
+  # - { kind: scoop-app, name: gdm257/micromamba }
+  # - { kind: scoop-app, name: gdm257/shim-mamba }
+  # - { kind: scoop-app, name: gdm257/shim-conda }
   - { kind: scoop-app, name: ruff }
-  # - { kind: scoop-app, name: hatch}
+  # - { kind: scoop-app, name: hatch }
 
   re:
   - { kind: scoop-app, name: x64dbg }
@@ -284,54 +284,54 @@ groups:
   - { kind: scoop-app, name: die }
   - { kind: scoop-app, name: apktool }
   - { kind: scoop-app, name: ilspy }
-  # - { kind: scoop-app, name: dnspy}
+  # - { kind: scoop-app, name: dnspy }
 
   redis:
   - { kind: scoop-app, name: redis }
   - { kind: scoop-app, name: another-redis-desktop-manager }
-  # - { kind: scoop-app, name: tiny-rdm}
+  # - { kind: scoop-app, name: tiny-rdm }
 
   ruby:
   - { kind: scoop-app, name: main/ruby }
 
   rust:
-  # - { kind: scoop-app, name: rustup-gnu}
+  # - { kind: scoop-app, name: rustup-gnu }
   - { kind: scoop-app, name: rustup-msvc }
   # - { kind: scoop-app, name: rust-analyzer }
   - { kind: scoop-app, name: main/cargo-binstall }
   - { kind: scoop-app, name: cargo-update }
 
   scoop:
-  # - { kind: scoop-app, name: dark}
+  # - { kind: scoop-app, name: dark }
   - { kind: scoop-app, name: wixtoolset }
   - { kind: scoop-app, name: innoextract }
   - { kind: scoop-app, name: innounp }
   - { kind: scoop-app, name: innosetup-portapps }
-  # - { kind: scoop-app, name: InnoExtractor}
+  # - { kind: scoop-app, name: InnoExtractor }
   - { kind: scoop-app, name: nsis }
   - { kind: scoop-app, name: msix }
 
   sql-client:
   - { kind: scoop-app, name: gdm257/dbgate }
-  # - { kind: scoop-app, name: chat2db}
-  # - { kind: scoop-app, name: jailer}
-  # - { kind: scoop-app, name: dbeaver}
-  # - { kind: scoop-app, name: dblab}
-  # - { kind: scoop-app, name: usql}
-  # - { kind: scoop-app, name: dbmate}
-  # - { kind: scoop-app, name: goose}
-  # - { kind: scoop-app, name: datax}
-  # - { kind: scoop-app, name: zincsearch}
-  # - { kind: scoop-app, name: heidisql}
-  # - { kind: scoop-app, name: sqlyog-community}
-  # - { kind: scoop-app, name: falcon-sql-client}
-  # - { kind: scoop-app, name: beekeeper-studio}
+  # - { kind: scoop-app, name: chat2db }
+  # - { kind: scoop-app, name: jailer }
+  # - { kind: scoop-app, name: dbeaver }
+  # - { kind: scoop-app, name: dblab }
+  # - { kind: scoop-app, name: usql }
+  # - { kind: scoop-app, name: dbmate }
+  # - { kind: scoop-app, name: goose }
+  # - { kind: scoop-app, name: datax }
+  # - { kind: scoop-app, name: zincsearch }
+  # - { kind: scoop-app, name: heidisql }
+  # - { kind: scoop-app, name: sqlyog-community }
+  # - { kind: scoop-app, name: falcon-sql-client }
+  # - { kind: scoop-app, name: beekeeper-studio }
   - { kind: scoop-app, name: sqlitebrowser }
-  # - { kind: scoop-app, name: sqlitestudio}
+  # - { kind: scoop-app, name: sqlitestudio }
   - { kind: scoop-app, name: sqlite }
-  # - { kind: scoop-app, name: studio-3t}
-  # - { kind: scoop-app, name: robo3t}
-  # - { kind: scoop-app, name: NoSQLBooster-for-MongoDB}
+  # - { kind: scoop-app, name: studio-3t }
+  # - { kind: scoop-app, name: robo3t }
+  # - { kind: scoop-app, name: NoSQLBooster-for-MongoDB }
 
   sql-dump:
   - { kind: scoop-app, name: gdm257/onedump }
@@ -339,7 +339,7 @@ groups:
 
   sql-migrations:
   - { kind: scoop-app, name: atlas }
-  # - { kind: scoop-app, name: migrate}
+  # - { kind: scoop-app, name: migrate }
 
   task-runner:
   - { kind: scoop-app, name: cmake }

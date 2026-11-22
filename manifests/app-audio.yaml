@@ -19,59 +19,59 @@ groups:
 
   music-player:
   - { kind: scoop-app, name: aimp }
-  # - { kind: scoop-app, name: "foobar2000 foobar2000-encoders foobar2000-foobox-en-pack"}
-  # - { kind: scoop-app, name: foobar2000-asion-cn-plus}
-  # - { kind: scoop-app, name: musicbee}
-  # - { kind: scoop-app, name: ampcast}
+  # - { kind: scoop-app, name: "foobar2000 foobar2000-encoders foobar2000-foobox-en-pack" }
+  # - { kind: scoop-app, name: foobar2000-asion-cn-plus }
+  # - { kind: scoop-app, name: musicbee }
+  # - { kind: scoop-app, name: ampcast }
   - { kind: scoop-app, name: yesplaymusic }
-  # - { kind: scoop-app, name: feeluown}
+  # - { kind: scoop-app, name: feeluown }
   - { kind: scoop-app, name: feishin }
-  # - { kind: scoop-app, name: supersonic}
-  # - { kind: scoop-app, name: gdm257/nsmusics}
-  # - { kind: scoop-app, name: mp3tag-portable}
+  # - { kind: scoop-app, name: supersonic }
+  # - { kind: scoop-app, name: gdm257/nsmusics }
+  # - { kind: scoop-app, name: mp3tag-portable }
   - { kind: scoop-app, name: cuetools }
-  # - { kind: scoop-app, name: eac}
-  # - { kind: scoop-app, name: picard}
-  # - { kind: scoop-app, name: balabolka}
+  # - { kind: scoop-app, name: eac }
+  # - { kind: scoop-app, name: picard }
+  # - { kind: scoop-app, name: balabolka }
   - { kind: scoop-app, name: lfs/awesome-sf }
-  # - { kind: scoop-app, name: fluidsynth}
+  # - { kind: scoop-app, name: fluidsynth }
   - { kind: scoop-app, name: gdm257/kiva }
   - { kind: scoop-app, name: gdm257/zenith }
   - { kind: scoop-app, name: gdm257/tmidi }
-  # - { kind: scoop-app, name: plmidi}
+  # - { kind: scoop-app, name: plmidi }
   - { kind: scoop-app, name: gdm257/keppy-midi-converter }
-  # - { kind: scoop-app, name: miditrail}
+  # - { kind: scoop-app, name: miditrail }
   - { kind: scoop-app, name: 163MusicLyrics }
 
   music-sheet:
   - { kind: scoop-app, name: gdm257/awesome-scores }
   - { kind: scoop-app, name: musescore }
   # - { kind: scoop-app, name: helio }
-  # - { kind: scoop-app, name: lilypond}
-  # - { kind: scoop-app, name: everyone-piano}
-  # - { kind: scoop-app, name: freepiano}
-  # - { kind: scoop-app, name: vgm2mid}
-  # - { kind: scoop-app, name: midnote}
-  # - { kind: scoop-app, name: smf-dsp}
-  # - { kind: scoop-app, name: infrarecorder}
-  # - { kind: scoop-app, name: InfrarecorderPortable}
-  # - { kind: scoop-app, name: strawberry}
-  # - { kind: scoop-app, name: clementine}
-  # - { kind: scoop-app, name: spleeter-gui}
-  # - { kind: scoop-app, name: polyglot}
-  # - { kind: scoop-app, name: keyfinder}
-  # - { kind: scoop-app, name: navidrome}
+  # - { kind: scoop-app, name: lilypond }
+  # - { kind: scoop-app, name: everyone-piano }
+  # - { kind: scoop-app, name: freepiano }
+  # - { kind: scoop-app, name: vgm2mid }
+  # - { kind: scoop-app, name: midnote }
+  # - { kind: scoop-app, name: smf-dsp }
+  # - { kind: scoop-app, name: infrarecorder }
+  # - { kind: scoop-app, name: InfrarecorderPortable }
+  # - { kind: scoop-app, name: strawberry }
+  # - { kind: scoop-app, name: clementine }
+  # - { kind: scoop-app, name: spleeter-gui }
+  # - { kind: scoop-app, name: polyglot }
+  # - { kind: scoop-app, name: keyfinder }
+  # - { kind: scoop-app, name: navidrome }
 
   osu:
   - { kind: scoop-app, name: osulazer }
   - { kind: scoop-app, name: collection-manager }
-  # - { kind: scoop-app, name: osuplayer}
-  # - { kind: scoop-app, name: danser-go}
-  # - { kind: scoop-app, name: rewind}
-  # - { kind: scoop-app, name: storybrew}
+  # - { kind: scoop-app, name: osuplayer }
+  # - { kind: scoop-app, name: danser-go }
+  # - { kind: scoop-app, name: rewind }
+  # - { kind: scoop-app, name: storybrew }
   # - { kind: scoop-app, name: OsuBeatmapDownloader }
-  # - { kind: scoop-app, name: gdm257/oszsave}
-  # - { kind: scoop-app, name: OsuRankedBeatmapDownloader}
+  # - { kind: scoop-app, name: gdm257/oszsave }
+  # - { kind: scoop-app, name: OsuRankedBeatmapDownloader }
 
   recording:
   - { kind: scoop-app, name: gdm257/micyou }
@@ -86,7 +86,7 @@ groups:
 
   voice-converter:
   - { kind: scoop-app, name: retrieval-based-voice-conversion-webui }
-  # - { kind: scoop-app, name: Buzz_dodorz}
+  # - { kind: scoop-app, name: Buzz_dodorz }
 
   vocaloid:
   - { kind: scoop-app, name: openutau }

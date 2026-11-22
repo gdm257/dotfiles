@@ -3,16 +3,16 @@ groups:
   - { kind: scoop-app, name: LXGWWenKai }
   - { kind: scoop-app, name: LXGWWenKaiMono }
   - { kind: scoop-app, name: LXGWWenKaiScreenR }
-  # - { kind: scoop-app, name: MicrosoftYaHeiMono}
+  # - { kind: scoop-app, name: MicrosoftYaHeiMono }
   - { kind: scoop-app, name: SarasaGothic-ttc }
-  # - { kind: scoop-app, name: SarasaGothic-SC}
+  # - { kind: scoop-app, name: SarasaGothic-SC }
   - { kind: scoop-app, name: NerdFontsSymbolsOnly }
   - { kind: scoop-app, name: DejaVuSansMono-NF-Mono }
   - { kind: scoop-app, name: Hack-NF-Mono }
   - { kind: scoop-app, name: JetBrainsMono-NF }
   - { kind: scoop-app, name: CascadiaCode-NF-Mono }
-  # - { kind: scoop-app, name: SourceCodePro-NF-Mono}
-  # - { kind: scoop-app, name: MPlus-NF-Mono}
+  # - { kind: scoop-app, name: SourceCodePro-NF-Mono }
+  # - { kind: scoop-app, name: MPlus-NF-Mono }
 
   path:
   - { kind: scoop-app, name: gdm257/path-user-local }
