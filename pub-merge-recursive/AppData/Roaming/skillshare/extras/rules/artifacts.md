@@ -27,6 +27,7 @@ outputs:
 
 - **必须使用 LF 换行符、UTF-8 编码**
 - **书写 artifacts 之前，必须先阅读相关 instructions，了解其结构与规则**。例如通过 skills、rules、specs。否则：产生 drift，artifacts 无法使用。
+- **OpenSpec change 必须通过对应 skills 创建与修改**：创建用 `openspec-new-change` 或 `openspec-ff-change`，更新或修改用 `openspec-update-change`。禁止参照已有 changes 猜测创建方式。否则：产生 drift，change 无法使用。
 - **禁止引用绝对路径**。尤其是只适用于本机器的绝对路径。只有 `~/.config` 之类的硬编码在应用功能里的绝对路径才可使用。否则：会误导其他开发者。
 - **禁止引用 git 不追踪的文件**。确信文件已追踪或者即将提交，才允许引用该文件。否则：其他开发者只看到无效路径。
 - **书写正文时以中文为主**
