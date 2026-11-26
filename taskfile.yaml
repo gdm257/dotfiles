@@ -663,7 +663,7 @@ tasks:
       - task: manifest:dispatch
         vars:
           CALLS: "acl-lock=acl:lock"
-          MANIFEST: "./manifests/lockdown.yaml"
+          MANIFEST: "./manifests/windows-lockdown.yaml"
 
   manifests:permissions:apply:
     desc: "apply acl-path grants"
