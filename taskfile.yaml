@@ -571,7 +571,7 @@ tasks:
       - task: manifest:dispatch
         vars:
           CALLS: "env-var=env:apply"
-          MANIFEST: "./manifests/env.yaml"
+          MANIFEST: "./manifests/windows-env.yaml"
 
   manifests:go:install:
     desc: "install go packages"
@@ -767,7 +767,7 @@ tasks:
       - task: manifest:dispatch
         vars:
           CALLS: "startup-shortcut=startup:apply, startup-run=startup:apply"
-          MANIFEST: "./manifests/startup.yaml"
+          MANIFEST: "./manifests/windows-startup.yaml"
 
   manifests:vfox-globalize:use:
     desc: "use vfox sdks globally"
