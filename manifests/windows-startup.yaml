@@ -1,23 +1,23 @@
 # shell 登录启动入口清单：Startup 文件夹快捷方式（startup-shortcut）与 Run/RunOnce 注册表值（startup-run）；scope 缺省 user，system 需管理员；配方固定于 startup:apply receiver（幂等收敛，重跑拉回声明值）
 items:
   - kind: startup-run
-    name: mihomo-party
-    value: '"C:\Users\demo\scoop\apps\clash-party\current\Clash Party.exe"'
+    name: Ditto
+    value: 'C:\Users\demo\scoop\apps\ditto\current\Ditto.exe'
   - kind: startup-run
     name: KeySteer
     value: '"C:\Users\demo\scoop\apps\keysteer\current\KeySteer.exe"'
   - kind: startup-run
-    name: top.z-tools
-    value: '"C:\Users\demo\scoop\apps\ztools\current\ZTools.exe"'
+    name: mihomo-party
+    value: '"C:\Users\demo\scoop\apps\clash-party\current\Clash Party.exe"'
   - kind: startup-run
-    name: Ditto
-    value: 'C:\Users\demo\scoop\apps\ditto\current\Ditto.exe'
-  - kind: startup-run
-    name: WindInput
-    value: '"C:\Users\demo\scoop\apps\windinput\current\wind_input.exe"'
+    name: Patina
+    value: 'C:\Users\demo\scoop\apps\patina\current\Patina.exe --autostart'
   - kind: startup-run
     name: SnowShot
     value: '"C:\Users\demo\scoop\apps\snowshot\current\snow_shot.exe" --autostart'
   - kind: startup-run
-    name: Patina
-    value: 'C:\Users\demo\scoop\apps\patina\current\Patina.exe --autostart'
+    name: top.z-tools
+    value: '"C:\Users\demo\scoop\apps\ztools\current\ZTools.exe"'
+  - kind: startup-run
+    name: WindInput
+    value: '"C:\Users\demo\scoop\apps\windinput\current\wind_input.exe"'

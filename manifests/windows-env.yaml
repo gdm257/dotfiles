@@ -5,20 +5,20 @@ items:
   - { kind: env-var, name: 'BUN_INSTALL', value: 'C:\Users\demo\scoop\persist\bun' }
   - { kind: env-var, name: 'BUN_INSTALL_BIN', value: 'C:\Users\demo\scoop\persist\bun\bin' }
   - { kind: env-var, name: 'BUN_INSTALL_GLOBAL_DIR', value: 'C:\Users\demo\scoop\persist\bun\install\global' }
+  - { kind: env-var, name: 'CARGO_HOME', value: 'C:\Users\demo\scoop\persist\rustup-msvc\.cargo' }
   - { kind: env-var, name: 'COMPOSER_HOME', value: 'C:\Users\demo\scoop\persist\composer\home' }
+  - { kind: env-var, name: 'GEM_HOME', value: 'C:\Users\demo\scoop\apps\ruby\current\gems' }
+  - { kind: env-var, name: 'GIT_INSTALL_ROOT', value: 'C:\Users\demo\scoop\apps\git\current' }
+  - { kind: env-var, name: 'JAVA_HOME', value: 'C:\Users\demo\scoop\apps\zulu21-jdk\current' }
   - { kind: env-var, name: 'LIBCLANG_PATH', value: 'C:\Users\demo\scoop\apps\llvm\current\bin' }
   - { kind: env-var, name: 'LLVM_LIB_DIR', value: 'C:\Users\demo\scoop\apps\llvm\current\lib' }
-  - { kind: env-var, name: 'LUA_EXE_PATH', value: 'C:\Users\demo\scoop\apps\lua\current\bin' }
   - { kind: env-var, name: 'LUA_CPATH', value: 'C:\Users\demo\scoop\apps\lua51\current' }
+  - { kind: env-var, name: 'LUA_EXE_PATH', value: 'C:\Users\demo\scoop\apps\lua\current\bin' }
   - { kind: env-var, name: 'LUA_PATH', value: 'C:\Users\demo\scoop\apps\lua51\current' }
   - { kind: env-var, name: 'LUAROCKS_CONFIG', value: 'C:\Users\demo\scoop\apps\luarocks\current\config.lua' }
   - { kind: env-var, name: 'NSISDIR', value: 'C:\Users\demo\scoop\apps\nsis\current' }
-  - { kind: env-var, name: 'PHP_INI_SCAN_DIR', value: 'C:\Users\demo\scoop\apps\php74\current\cli;C:\Users\demo\scoop\apps\php74\current\cli\conf.d;' }
   - { kind: env-var, name: 'PGDATA', value: 'C:\Users\demo\scoop\apps\postgresql14\current\data' }
-  - { kind: env-var, name: 'GEM_HOME', value: 'C:\Users\demo\scoop\apps\ruby\current\gems' }
-  - { kind: env-var, name: 'CARGO_HOME', value: 'C:\Users\demo\scoop\persist\rustup-msvc\.cargo' }
+  - { kind: env-var, name: 'PHP_INI_SCAN_DIR', value: 'C:\Users\demo\scoop\apps\php74\current\cli;C:\Users\demo\scoop\apps\php74\current\cli\conf.d;' }
   - { kind: env-var, name: 'RUSTUP_HOME', value: 'C:\Users\demo\scoop\persist\rustup-msvc\.rustup' }
   - { kind: env-var, name: 'WIRESHARK_CONFIG_DIR', value: 'C:\Users\demo\scoop\apps\wireshark\current\Data' }
   - { kind: env-var, name: 'WIRESHARK_DATA_DIR', value: 'C:\Users\demo\scoop\apps\wireshark\current\Data' }
-  - { kind: env-var, name: 'GIT_INSTALL_ROOT', value: 'C:\Users\demo\scoop\apps\git\current' }
-  - { kind: env-var, name: 'JAVA_HOME', value: 'C:\Users\demo\scoop\apps\zulu21-jdk\current' }
