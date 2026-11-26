@@ -672,7 +672,7 @@ tasks:
       - task: manifest:dispatch
         vars:
           CALLS: "acl-path=acl:apply"
-          MANIFEST: "./manifests/permissions.yaml"
+          MANIFEST: "./manifests/windows-acl.yaml"
 
   manifests:playnite:start:
     desc: "install playnite addons via uris"
