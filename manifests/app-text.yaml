@@ -94,7 +94,8 @@ groups:
   # - { kind: scoop-app, name: openapi-tui }
 
   pdf-cli:
-  - { kind: scoop-app, name: pdftk }
+  - { kind: scoop-app, name: pdftk, alternatives: [pdfcpu], state: absent }
+  - { kind: scoop-app, name: main/pdfcpu }
   - { kind: scoop-app, name: poppler }
 
   pdf-editor:

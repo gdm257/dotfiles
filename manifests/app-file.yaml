@@ -1,12 +1,20 @@
 groups:
   archive:
   # - { kind: scoop-app, name: unar, alternatives: [winrar] }
-  - { kind: scoop-app, name: lessmsi }
   # - { kind: scoop-app, name: main/7zip }
   - { kind: scoop-app, name: main/nanazip }
   # - { kind: scoop-app, name: nanazip_DoveBoy }
   # - { kind: scoop-app, name: bandizip6 }
   - { kind: scoop-app, name: winrar }
+  # - { kind: scoop-app, name: dark }
+  - { kind: scoop-app, name: lessmsi }
+  - { kind: scoop-app, name: wixtoolset }
+  - { kind: scoop-app, name: innoextract }
+  - { kind: scoop-app, name: innounp }
+  - { kind: scoop-app, name: innosetup-portapps }
+  # - { kind: scoop-app, name: InnoExtractor }
+  - { kind: scoop-app, name: nsis }
+  - { kind: scoop-app, name: msix }
 
   diff:
   # - { kind: scoop-app, name: winmerge }

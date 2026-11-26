@@ -80,8 +80,8 @@ groups:
   # - { kind: scoop-app, name: picoclaw }
   # - { kind: scoop-app, name: gdm257/open-pencil }
   # - { kind: scoop-app, name: gdm257/open-codesign }
-  # - { kind: scoop-app, name: gdm257/codeg }
-  - { kind: scoop-app, name: gdm257/codeg-257 }
+  - { kind: scoop-app, name: gdm257/codeg, alternatives: [deepseek-harness], state: absent }
+  # - { kind: scoop-app, name: gdm257/codeg-257 }
   # - { kind: scoop-app, name: gdm257/mindfs }
   # - { kind: scoop-app, name: gdm257/aionui }
   # - { kind: scoop-app, name: gdm257/paseo }
@@ -301,16 +301,6 @@ groups:
   - { kind: scoop-app, name: main/cargo-binstall }
   - { kind: scoop-app, name: cargo-update }
 
-  scoop:
-  # - { kind: scoop-app, name: dark }
-  - { kind: scoop-app, name: wixtoolset }
-  - { kind: scoop-app, name: innoextract }
-  - { kind: scoop-app, name: innounp }
-  - { kind: scoop-app, name: innosetup-portapps }
-  # - { kind: scoop-app, name: InnoExtractor }
-  - { kind: scoop-app, name: nsis }
-  - { kind: scoop-app, name: msix }
-
   sql-client:
   - { kind: scoop-app, name: gdm257/dbgate }
   # - { kind: scoop-app, name: chat2db }
@@ -349,6 +339,7 @@ groups:
   - { kind: scoop-app, name: main/ytt }
 
 items:
+  - { state: absent, group: ai-gateway }
   - { state: absent, group: algorithm }
   - { state: absent, group: auth }
   - { state: absent, group: bash }
@@ -368,7 +359,6 @@ items:
   - { state: absent, group: re }
   - { state: absent, group: sql-dump }
   - { state: absent, group: unity }
-  - { group: ai-gateway }
   - { group: coding-agent }
   - { group: csharp }
   - { group: gcc }
@@ -384,7 +374,6 @@ items:
   - { group: redis }
   - { group: ruby }
   - { group: rust }
-  # - { group: scoop }
   - { group: sql-client }
   - { group: sql-migrations }
   - { group: mysql }
