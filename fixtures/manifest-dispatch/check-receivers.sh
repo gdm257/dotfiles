@@ -379,9 +379,84 @@ check test "$code" = 0
 check test "${output#*--scope}" = "$output"
 printf 'PASS: winget:install without scope adds no flag\n'
 
-for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock link:apply logon-task:register registry:set browser:extension; do
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"LANG","value":"en_US.UTF-8"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" = "$output"
+check test "${output#*powershell -NoProfile -Command}" != "$output"
+check test "${output#*'$root=[Microsoft.Win32.Registry]::CurrentUser'}" != "$output"
+check test "${output#*'$name="LANG"'}" != "$output"
+check test "${output#*'$mode="set"'}" != "$output"
+check test "${output#*'$state="present"'}" != "$output"
+check test "${output#*'OpenSubKey($sub,$true)'}" != "$output"
+check test "${output#*DoNotExpandEnvironmentNames}" != "$output"
+check test "${output#*SendMessageTimeout}" != "$output"
+printf 'PASS: env:apply user scope set defaults to HKCU raw-read converge with broadcast\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X","value":"x","scope":"system"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" != "$output"
+check test "${output#*'env:apply: administrator required, rerun from an elevated terminal'}" != "$output"
+check test "${output#*'$root=[Microsoft.Win32.Registry]::LocalMachine'}" != "$output"
+check test "${output#*'Session Manager\Environment'}" != "$output"
+printf 'PASS: env:apply system scope guards admin and targets HKLM\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X","value":"%USERPROFILE%\\bin"}'
+check test "$code" = 0
+check test "${output#*RegistryValueKind]::ExpandString}" != "$output"
+printf 'PASS: env:apply percent value infers REG_EXPAND_SZ\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"Path","value":"D:\\bin","mode":"prepend"}'
+check test "$code" = 0
+check test "${output#*RegistryValueKind]::ExpandString}" != "$output"
+check test "${output#*'$mode="prepend"'}" != "$output"
+check test "${output#*'(@($val)+$segs)'}" != "$output"
+printf 'PASS: env:apply Path prepend infers ExpandString and inserts at head\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"PATH_APPEND_TEST","value":"D:\\bin","mode":"append"}'
+check test "$code" = 0
+check test "${output#*RegistryValueKind]::ExpandString}" = "$output"
+check test "${output#*'$mode="append"'}" != "$output"
+check test "${output#*'($segs+@($val))'}" != "$output"
+printf 'PASS: env:append appends segment at tail\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"Path","value":"D:\\bin","state":"absent","mode":"prepend"}'
+check test "$code" = 0
+check test "${output#*'$state="absent"'}" != "$output"
+check test "${output#*'DeleteValue($name,$false)'}" != "$output"
+printf 'PASS: env:absent segment removal keeps DeleteValue path\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X","state":"absent"}'
+check test "$code" = 0
+printf 'PASS: env:absent set mode needs no value\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X"}'
+check test "$code" != 0
+check test "${output#*"env:apply: value required for present/set"}" != "$output"
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X","state":"absent","mode":"prepend"}'
+check test "$code" != 0
+check test "${output#*"env:apply: value required for absent/prepend"}" != "$output"
+printf 'PASS: env:apply enforces value presence per state and mode\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X","value":"x","scope":"machine"}'
+check test "$code" != 0
+check test "${output#*"env:apply: unknown scope machine"}" != "$output"
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X","value":"x","mode":"merge"}'
+check test "$code" != 0
+check test "${output#*"env:apply: unknown mode merge"}" != "$output"
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"env-var","name":"X","value":"x","state":"removed"}'
+check test "$code" != 0
+check test "${output#*"env:apply: unknown state removed"}" != "$output"
+printf 'PASS: env:apply rejects unknown scope mode state\n'
+
+capture --dry manifest:env:apply 'ITEM_JSON={"kind":"scoop-app","name":"fixture"}'
+check test "$code" != 0
+check test "${output#*'env: unknown kind scoop-app'}" != "$output"
+printf 'PASS: env:apply self-validates kind\n'
+
+for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock env:apply link:apply logon-task:register registry:set browser:extension; do
   case "$receiver" in
     windows-feature:set) item='"kind":"windows-feature","feature":"fixture"' ;;
+    env:apply) item='"kind":"env-var","name":"LANG","value":"en_US.UTF-8"' ;;
     acl:apply) item='"kind":"acl-path","path":"fixture-dir"' ;;
     acl:lock) item='"kind":"acl-lock","path":"fixture-dir"' ;;
     link:apply) item='"kind":"sym-link","src":"fixture/*"' ;;

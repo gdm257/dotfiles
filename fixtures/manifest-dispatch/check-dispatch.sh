@@ -150,6 +150,11 @@ check test "$code" = 0
 expected='item= kind=acl-path flag=false json={"grants":["S-1-5-32-545:(OI)(CI)RX"],"kind":"acl-path","path":".scratch"}
 item=plain kind=echo flag=false json={"kind":"echo","name":"plain"}'
 check test "$output" = "$expected"
+capture routing-env-var false 'env-var=echo:replay, echo=echo:replay'
+check test "$code" = 0
+expected='item=LANG kind=env-var flag=false json={"kind":"env-var","name":"LANG","value":"en_US.UTF-8"}
+item=plain kind=echo flag=false json={"kind":"echo","name":"plain"}'
+check test "$output" = "$expected"
 
 capture routing-duplicate false 'echo=echo:replay, echo=echo:replay'
 check test "$code" = 0
@@ -177,4 +182,4 @@ if [ "$failures" != 0 ]; then
   printf 'FAIL: %s dispatch assertions\n' "$failures" >&2
   exit 1
 fi
-printf 'PASS: 30 dispatch CLI scenarios including all fixtures, state and neutral field propagation, group precedence/isolation, acl-path routing, locations and empty arch\n'
+printf 'PASS: 31 dispatch CLI scenarios including all fixtures, state and neutral field propagation, group precedence/isolation, acl-path/env-var routing, locations and empty arch\n'

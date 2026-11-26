@@ -564,6 +564,15 @@ tasks:
           CALLS: "dsh-plugin=dsh:add"
           MANIFEST: "./manifests/dsh.yaml"
 
+  manifests:env:apply:
+    desc: "receive env-var items"
+    platforms: [windows]
+    cmds:
+      - task: manifest:dispatch
+        vars:
+          CALLS: "env-var=env:apply"
+          MANIFEST: "./manifests/env.yaml"
+
   manifests:go:install:
     desc: "install go packages"
     cmds:
