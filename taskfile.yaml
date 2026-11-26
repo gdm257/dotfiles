@@ -698,7 +698,7 @@ tasks:
       - task: manifest:dispatch
         vars:
           CALLS: "registry-value=registry:set"
-          MANIFEST: "./manifests/registry.yaml"
+          MANIFEST: "./manifests/windows-registry.yaml"
 
   manifests:browser-extensions:set:
     desc: "fan out shared Chrome Web Store extension list to browser ExtensionInstallForcelist policies"
