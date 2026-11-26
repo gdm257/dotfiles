@@ -465,6 +465,10 @@ check test "${output#*'$state="present"'}" != "$output"
 check test "${output#*'OpenSubKey($sub,$true)'}" != "$output"
 check test "${output#*DoNotExpandEnvironmentNames}" != "$output"
 printf 'PASS: startup:apply startup-run defaults to HKCU Run raw-read converge\n'
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"\"C:\\Program Files\\Clash Party.exe\""}'
+check test "$code" = 0
+check test "${output#*ConvertFrom-Json}" != "$output"
+printf 'PASS: startup:apply free-form fields ride env JSON, quoted values survive\n'
 
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"%SystemRoot%\\notepad.exe","once":true}'
 check test "$code" = 0
