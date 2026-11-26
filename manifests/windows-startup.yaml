@@ -1,6 +1,9 @@
 # shell 登录启动入口清单：Startup 文件夹快捷方式（startup-shortcut）与 Run/RunOnce 注册表值（startup-run）；scope 缺省 user，system 需管理员；配方固定于 startup:apply receiver（幂等收敛，重跑拉回声明值）
 items:
   - kind: startup-run
+    name: Cherry Studio
+    value: '"C:\Users\demo\scoop\apps\cherry-studio-v1\current\Cherry Studio.exe"'
+  - kind: startup-run
     name: Ditto
     value: 'C:\Users\demo\scoop\apps\ditto\current\Ditto.exe'
   - kind: startup-run
