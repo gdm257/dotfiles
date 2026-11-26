@@ -1,0 +1,5 @@
+# startup 双 kind 按 CALLS 声明路由，混合 echo kind 互不影响
+items:
+  - {kind: echo, name: plain}
+  - {kind: startup-shortcut, name: fixture, target: C:/Windows/System32/notepad.exe}
+  - {kind: startup-run, name: FixtureRun, value: notepad.exe}

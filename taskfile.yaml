@@ -760,6 +760,15 @@ tasks:
           CALLS: "stack-package=stack:install"
           MANIFEST: "./manifests/stack.yaml"
 
+  manifests:startup:apply:
+    desc: "receive startup items"
+    platforms: [windows]
+    cmds:
+      - task: manifest:dispatch
+        vars:
+          CALLS: "startup-shortcut=startup:apply, startup-run=startup:apply"
+          MANIFEST: "./manifests/startup.yaml"
+
   manifests:vfox-globalize:use:
     desc: "use vfox sdks globally"
     cmds:

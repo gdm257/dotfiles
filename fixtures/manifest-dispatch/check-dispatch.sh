@@ -155,6 +155,12 @@ check test "$code" = 0
 expected='item=LANG kind=env-var flag=false json={"kind":"env-var","name":"LANG","value":"en_US.UTF-8"}
 item=plain kind=echo flag=false json={"kind":"echo","name":"plain"}'
 check test "$output" = "$expected"
+capture routing-startup false 'startup-shortcut=echo:replay, startup-run=echo:replay, echo=echo:replay'
+check test "$code" = 0
+expected='item=fixture kind=startup-shortcut flag=false json={"kind":"startup-shortcut","name":"fixture","target":"C:/Windows/System32/notepad.exe"}
+item=FixtureRun kind=startup-run flag=false json={"kind":"startup-run","name":"FixtureRun","value":"notepad.exe"}
+item=plain kind=echo flag=false json={"kind":"echo","name":"plain"}'
+check test "$output" = "$expected"
 
 capture routing-duplicate false 'echo=echo:replay, echo=echo:replay'
 check test "$code" = 0
@@ -182,4 +188,4 @@ if [ "$failures" != 0 ]; then
   printf 'FAIL: %s dispatch assertions\n' "$failures" >&2
   exit 1
 fi
-printf 'PASS: 31 dispatch CLI scenarios including all fixtures, state and neutral field propagation, group precedence/isolation, acl-path/env-var routing, locations and empty arch\n'
+printf 'PASS: 32 dispatch CLI scenarios including all fixtures, state and neutral field propagation, group precedence/isolation, acl-path/env-var/startup routing, locations and empty arch\n'

@@ -453,7 +453,79 @@ check test "$code" != 0
 check test "${output#*'env: unknown kind scoop-app'}" != "$output"
 printf 'PASS: env:apply self-validates kind\n'
 
-for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock env:apply link:apply logon-task:register registry:set browser:extension; do
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"LANG","value":"notepad.exe"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" = "$output"
+check test "${output#*powershell -NoProfile -Command}" != "$output"
+check test "${output#*'$root=[Microsoft.Win32.Registry]::CurrentUser'}" != "$output"
+check test "${output#*'CurrentVersion\Run"'}" != "$output"
+check test "${output#*RunOnce}" = "$output"
+check test "${output#*'$name="LANG"'}" != "$output"
+check test "${output#*'$state="present"'}" != "$output"
+check test "${output#*'OpenSubKey($sub,$true)'}" != "$output"
+check test "${output#*DoNotExpandEnvironmentNames}" != "$output"
+printf 'PASS: startup:apply startup-run defaults to HKCU Run raw-read converge\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"%SystemRoot%\\notepad.exe","once":true}'
+check test "$code" = 0
+check test "${output#*RunOnce}" != "$output"
+check test "${output#*RegistryValueKind]::ExpandString}" != "$output"
+printf 'PASS: startup:apply once selects RunOnce and percent infers REG_EXPAND_SZ\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"x","scope":"system"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" != "$output"
+check test "${output#*'startup:apply: administrator required, rerun from an elevated terminal'}" != "$output"
+check test "${output#*'$root=[Microsoft.Win32.Registry]::LocalMachine'}" != "$output"
+printf 'PASS: startup:apply system scope guards admin and targets HKLM\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-shortcut","name":"fixture","target":"C:/Windows/System32/notepad.exe","args":"-v","workdir":"C:/"}'
+check test "$code" = 0
+check test "${output#*WScript.Shell}" != "$output"
+check test "${output#*'GetFolderPath("Startup")'}" != "$output"
+check test "${output#*'GetFolderPath("CommonStartup")'}" = "$output"
+check test "${output#*'$name="fixture"'}" != "$output"
+check test "${output#*'$name+".lnk"'}" != "$output"
+check test "${output#*'ExpandEnvironmentVariables($target)'}" != "$output"
+check test "${output#*'target not found'}" != "$output"
+check test "${output#*'$s.TargetPath=$target'}" != "$output"
+check test "${output#*'$s.Arguments=$arg'}" != "$output"
+check test "${output#*'$s.WorkingDirectory=$wd'}" != "$output"
+printf 'PASS: startup:apply startup-shortcut converges lnk via WScript.Shell with target check\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-shortcut","name":"X","state":"absent"}'
+check test "$code" = 0
+check test "${output#*'$state="absent"'}" != "$output"
+check test "${output#*'Remove-Item -LiteralPath $lnk -Force'}" != "$output"
+printf 'PASS: startup:apply shortcut absent removes lnk\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","state":"absent"}'
+check test "$code" = 0
+check test "${output#*'DeleteValue($name,$false)'}" != "$output"
+printf 'PASS: startup:apply run absent deletes value\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X"}'
+check test "$code" != 0
+check test "${output#*"startup:apply: value required for present startup-run"}" != "$output"
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-shortcut","name":"X"}'
+check test "$code" != 0
+check test "${output#*"startup:apply: target required for present startup-shortcut"}" != "$output"
+printf 'PASS: startup:apply enforces value and target presence\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"x","scope":"machine"}'
+check test "$code" != 0
+check test "${output#*"startup:apply: unknown scope machine"}" != "$output"
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"x","state":"removed"}'
+check test "$code" != 0
+check test "${output#*"startup:apply: unknown state removed"}" != "$output"
+printf 'PASS: startup:apply rejects unknown scope and state\n'
+
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"scoop-app","name":"fixture"}'
+check test "$code" != 0
+check test "${output#*'startup: unknown kind scoop-app'}" != "$output"
+printf 'PASS: startup:apply self-validates kind\n'
+
+for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock env:apply link:apply logon-task:register registry:set startup:apply browser:extension; do
   case "$receiver" in
     windows-feature:set) item='"kind":"windows-feature","feature":"fixture"' ;;
     env:apply) item='"kind":"env-var","name":"LANG","value":"en_US.UTF-8"' ;;
@@ -464,6 +536,7 @@ for receiver in windows-feature:set scoop:install winget:install apt:install yum
     scoop:install) item='"kind":"scoop-app","name":"fixture"' ;;
     winget:install) item='"kind":"winget-app","id":"fixture"' ;;
     registry:set) item='"kind":"registry-value","path":"HKLM\\SOFTWARE\\fixture","name":"v","value":"1"' ;;
+    startup:apply) item='"kind":"startup-run","name":"fixture","value":"fixture-cmd"' ;;
     browser:extension) item='"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh"' ;;
     *) item="\"kind\":\"$receiver-package\",\"name\":\"fixture\"" ;;
   esac
