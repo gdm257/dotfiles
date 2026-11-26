@@ -469,6 +469,20 @@ capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X"
 check test "$code" = 0
 check test "${output#*ConvertFrom-Json}" != "$output"
 printf 'PASS: startup:apply free-form fields ride env JSON, quoted values survive\n'
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"x","state":"disabled"}'
+check test "$code" = 0
+check test "${output#*'StartupApproved\Run'}" != "$output"
+check test "${output#*'[byte[]](3,0,0,0,0,0,0,0,0,0,0,0)'}" != "$output"
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-shortcut","name":"X","target":"C:\\t.exe","state":"disabled"}'
+check test "$code" = 0
+check test "${output#*'StartupApproved\StartupFolder'}" != "$output"
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"x","state":"disabled","scope":"system"}'
+check test "$code" != 0
+check test "${output#*'startup:apply: disabled requires user scope'}" != "$output"
+capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","state":"disabled"}'
+check test "$code" != 0
+check test "${output#*'startup:apply: value required'}" != "$output"
+printf 'PASS: startup:apply disabled writes StartupApproved marker, user scope only, value still required\n'
 
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"%SystemRoot%\\notepad.exe","once":true}'
 check test "$code" = 0
