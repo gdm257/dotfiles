@@ -21,6 +21,7 @@ description: 维护 Windows 环境变量（用户级/系统级）：新增、修
 - `scope`：`user`（默认）/ `system`（需管理员）
 - `state`：`present`（默认）/ `absent`（删值，墓碑）
 - value 含 `%` 自动写 REG_EXPAND_SZ，无需声明类型；PATH 始终 ExpandString
+- `items` 按 name 字母序排列
 
 ## 自动找 items
 
@@ -33,6 +34,8 @@ $k=[Microsoft.Win32.Registry]::CurrentUser.OpenSubKey('Environment'); $k.GetValu
 ```
 
 system 级把 `CurrentUser` 换 `LocalMachine`，子键 `SYSTEM\CurrentControlSet\Control\Session Manager\Environment`（读不需管理员）。
+
+导出为空时先用 `reg query HKCU\Environment` 交叉验证再下结论：注册表 API 在受限终端会静默返回空。
 
 过滤与转换：
 

@@ -21,6 +21,7 @@ description: 维护 Windows 登录启动项：把程序加开机自启（Startup
 
 - `scope`：`user`（默认）/ `system`（需管理员，Startup 换 Common Startup、Run 换 HKLM）
 - `state`：`present`（默认）/ `absent`（删 .lnk 或删值，墓碑）
+- `items` 按 name 字母序排列
 
 ## 自动找 items
 
@@ -39,6 +40,8 @@ foreach($p in 'Run','RunOnce'){ $k=[Microsoft.Win32.Registry]::CurrentUser.OpenS
 ```
 
 system 级分别换 `GetFolderPath('CommonStartup')` 与 `LocalMachine`（读不需管理员）。
+
+导出为空时先用 `reg query` 交叉验证对应键再下结论：注册表 API 在受限终端会静默返回空。
 
 过滤与转换：
 
