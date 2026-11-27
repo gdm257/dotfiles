@@ -460,7 +460,7 @@ check test "${output#*powershell -NoProfile -Command}" != "$output"
 check test "${output#*'$root=[Microsoft.Win32.Registry]::CurrentUser'}" != "$output"
 check test "${output#*'CurrentVersion\Run"'}" != "$output"
 check test "${output#*RunOnce}" = "$output"
-check test "${output#*'$name="LANG"'}" != "$output"
+check test "${output#*'$name=[string]$j.name'}" != "$output"
 check test "${output#*'$state="present"'}" != "$output"
 check test "${output#*'OpenSubKey($sub,$true)'}" != "$output"
 check test "${output#*DoNotExpandEnvironmentNames}" != "$output"
@@ -502,7 +502,7 @@ check test "$code" = 0
 check test "${output#*WScript.Shell}" != "$output"
 check test "${output#*'GetFolderPath("Startup")'}" != "$output"
 check test "${output#*'GetFolderPath("CommonStartup")'}" = "$output"
-check test "${output#*'$name="fixture"'}" != "$output"
+check test "${output#*'$name=[string]$j.name'}" != "$output"
 check test "${output#*'$name+".lnk"'}" != "$output"
 check test "${output#*'ExpandEnvironmentVariables($target)'}" != "$output"
 check test "${output#*'target not found'}" != "$output"
@@ -524,10 +524,10 @@ printf 'PASS: startup:apply run absent deletes value\n'
 
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X"}'
 check test "$code" != 0
-check test "${output#*"startup:apply: value required for present startup-run"}" != "$output"
+check test "${output#*"startup:apply: value required for present or disabled startup-run"}" != "$output"
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-shortcut","name":"X"}'
 check test "$code" != 0
-check test "${output#*"startup:apply: target required for present startup-shortcut"}" != "$output"
+check test "${output#*"startup:apply: target required for present or disabled startup-shortcut"}" != "$output"
 printf 'PASS: startup:apply enforces value and target presence\n'
 
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"x","scope":"machine"}'
