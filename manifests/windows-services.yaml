@@ -4,6 +4,9 @@ items:
     name: ClickToRunSvc
     state: manual
   - kind: windows-service
+    name: edgeupdate
+    state: manual
+  - kind: windows-service
     name: DiagTrack
     state: disabled
   - kind: windows-service
@@ -12,3 +15,6 @@ items:
   - kind: windows-service
     name: PddCoreService
     state: manual
+  - kind: windows-service
+    name: ssh-agent
+    state: automatic
