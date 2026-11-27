@@ -904,6 +904,19 @@
         "SKILL.md": "sha256:ace4b675999bb504593d572e0f73f3d7e803ad6fddf318445598c82c11939db2"
       }
     },
+    "interview-with-docs": {
+      "source": "https://github.com/gdm257/cc-plugins.git/plugins/agent-skills/skills/interview-with-docs",
+      "type": "github-subdir",
+      "installed_at": "2026-11-28T00:46:54.5756833+08:00",
+      "repo_url": "https://github.com/gdm257/cc-plugins.git",
+      "subdir": "plugins/agent-skills/skills/interview-with-docs",
+      "version": "bdf8914",
+      "tree_hash": "85ced953859cd6b30fba5eff24c6b22e7710c467",
+      "commit": "bdf8914530d924bba318bab77c932bd6d02624e2",
+      "file_hashes": {
+        "SKILL.md": "sha256:6cb7af81ab44fd7d24a5344c6dda5e2d1f6d50f02aaeb3b38c43afe1d792d245"
+      }
+    },
     "kiro-debug": {
       "source": "https://github.com/gdm257/cc-plugins.git/plugins/cc-sdd-skills/skills/kiro-debug",
       "type": "github-subdir",
