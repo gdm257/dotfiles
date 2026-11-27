@@ -769,6 +769,15 @@ tasks:
           CALLS: "stack-package=stack:install"
           MANIFEST: "./manifests/stack.yaml"
 
+  manifests:shortcut:apply:
+    desc: "receive menu-shortcut items"
+    platforms: [windows]
+    cmds:
+      - task: manifest:dispatch
+        vars:
+          CALLS: "menu-shortcut=shortcut:apply"
+          MANIFEST: "./manifests/windows-shortcuts.yaml"
+
   manifests:startup:apply:
     desc: "receive startup items"
     platforms: [windows]

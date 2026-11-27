@@ -1,0 +1,4 @@
+# menu-shortcut 按 CALLS 声明路由，混合 echo kind 互不影响
+items:
+  - {kind: echo, name: plain}
+  - {kind: menu-shortcut, path: Utilities/fixture, target: C:/Windows/System32/notepad.exe}

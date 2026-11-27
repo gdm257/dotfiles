@@ -543,6 +543,49 @@ capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"scoop-app","name":"fixt
 check test "$code" != 0
 check test "${output#*'startup: unknown kind scoop-app'}" != "$output"
 printf 'PASS: startup:apply self-validates kind\n'
+capture --dry manifest:shortcut:apply 'ITEM_JSON={"kind":"menu-shortcut","path":"Utilities/fixture","target":"C:/Windows/System32/notepad.exe","args":"-v","workdir":"C:/"}'
+check test "$code" = 0
+check test "${output#*WScript.Shell}" != "$output"
+check test "${output#*'GetFolderPath("Programs")'}" != "$output"
+check test "${output#*'GetFolderPath("CommonPrograms")'}" = "$output"
+check test "${output#*'$path+".lnk"'}" != "$output"
+check test "${output#*'ExpandEnvironmentVariables($target)'}" != "$output"
+check test "${output#*'target not found'}" != "$output"
+check test "${output#*'New-Item -ItemType Directory -Path $dir -Force'}" != "$output"
+check test "${output#*'$s.TargetPath=$target'}" != "$output"
+check test "${output#*'$s.Arguments=$arg'}" != "$output"
+check test "${output#*'$s.WorkingDirectory=$wd'}" != "$output"
+printf 'PASS: shortcut:apply converges Programs lnk via WScript.Shell with dir creation\n'
+
+capture --dry manifest:shortcut:apply 'ITEM_JSON={"kind":"menu-shortcut","path":"X","target":"C:/t.exe","scope":"system"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" != "$output"
+check test "${output#*'shortcut:apply: administrator required, rerun from an elevated terminal'}" != "$output"
+check test "${output#*'GetFolderPath("CommonPrograms")'}" != "$output"
+printf 'PASS: shortcut:apply system scope guards admin and targets CommonPrograms\n'
+
+capture --dry manifest:shortcut:apply 'ITEM_JSON={"kind":"menu-shortcut","path":"X","state":"absent"}'
+check test "$code" = 0
+check test "${output#*'$state="absent"'}" != "$output"
+check test "${output#*'Remove-Item -LiteralPath $lnk -Force'}" != "$output"
+printf 'PASS: shortcut:apply absent removes lnk\n'
+
+capture --dry manifest:shortcut:apply 'ITEM_JSON={"kind":"menu-shortcut","path":"X"}'
+check test "$code" != 0
+check test "${output#*"shortcut:apply: target required for present"}" != "$output"
+capture --dry manifest:shortcut:apply 'ITEM_JSON={"kind":"menu-shortcut","path":"X","target":"C:/t.exe","state":"removed"}'
+check test "$code" != 0
+check test "${output#*"shortcut:apply: unknown state removed"}" != "$output"
+capture --dry manifest:shortcut:apply 'ITEM_JSON={"kind":"menu-shortcut","path":"X","target":"C:/t.exe","scope":"machine"}'
+check test "$code" != 0
+check test "${output#*"shortcut:apply: unknown scope machine"}" != "$output"
+printf 'PASS: shortcut:apply rejects missing target, unknown state and scope\n'
+
+capture --dry manifest:shortcut:apply 'ITEM_JSON={"kind":"scoop-app","name":"fixture"}'
+check test "$code" != 0
+check test "${output#*'shortcut: unknown kind scoop-app'}" != "$output"
+printf 'PASS: shortcut:apply self-validates kind\n'
+
 capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"wuauserv","state":"disabled"}'
 check test "$code" = 0
 check test "${output#*'if ! net session'}" != "$output"
@@ -607,7 +650,7 @@ check test "$code" != 0
 check test "${output#*'task: unknown kind scoop-app'}" != "$output"
 printf 'PASS: task:apply rejects unknown state scope and kind\n'
 
-for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock env:apply link:apply logon-task:register registry:set service:apply startup:apply task:apply browser:extension; do
+for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock env:apply link:apply logon-task:register registry:set service:apply shortcut:apply startup:apply task:apply browser:extension; do
   case "$receiver" in
     windows-feature:set) item='"kind":"windows-feature","feature":"fixture"' ;;
     env:apply) item='"kind":"env-var","name":"LANG","value":"en_US.UTF-8"' ;;
@@ -620,6 +663,7 @@ for receiver in windows-feature:set scoop:install winget:install apt:install yum
     registry:set) item='"kind":"registry-value","path":"HKLM\\SOFTWARE\\fixture","name":"v","value":"1"' ;;
     service:apply) item='"kind":"windows-service","name":"fixture","state":"manual"' ;;
     startup:apply) item='"kind":"startup-run","name":"fixture","value":"fixture-cmd"' ;;
+    shortcut:apply) item='"kind":"menu-shortcut","path":"fixture-dir","target":"C:/fixture.exe"' ;;
     task:apply) item='"kind":"windows-task","name":"fixture","state":"disabled"' ;;
     browser:extension) item='"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh"' ;;
     *) item="\"kind\":\"$receiver-package\",\"name\":\"fixture\"" ;;

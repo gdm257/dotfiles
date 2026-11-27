@@ -488,6 +488,23 @@ tasks:
       # faillog 不内嵌全量 _CMD：嵌套引用错位会破坏 mvdan/sh 解析（同 env:apply）
       - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: service:apply {{ .ITEM.name }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
 
+  shortcut:apply:
+    desc: "receive menu-shortcut items (Start Menu Programs .lnk via WScript.Shell converge: relative path under Programs/CommonPrograms with ancestor dirs auto-created, target/args/workdir drift rewrites, scope user/system with admin guard, absent delete, %VAR% target existence check)"
+    requires:
+      vars: [ITEM_JSON]
+    vars:
+      ITEM:
+        ref: 'fromJson .ITEM_JSON'
+      _CMD: '{{ if ne .ITEM.kind "menu-shortcut" }}{{ fail (printf "shortcut: unknown kind %s" .ITEM.kind) }}{{ end }}{{ if not (hasKey .ITEM "path") }}{{ fail "shortcut:apply: path required" }}{{ end }}{{ $scope := .ITEM.scope | default "user" }}{{ if and (ne $scope "user") (ne $scope "system") }}{{ fail (printf "shortcut:apply: unknown scope %s" $scope) }}{{ end }}{{ $state := .ITEM.state | default "present" }}{{ if and (ne $state "present") (ne $state "absent") }}{{ fail (printf "shortcut:apply: unknown state %s" $state) }}{{ end }}{{ if and (eq $state "present") (not (hasKey .ITEM "target")) }}{{ fail "shortcut:apply: target required for present" }}{{ end }}{{ if eq $scope "system" }}if ! net session >/dev/null 2>&1; then echo "shortcut:apply: administrator required, rerun from an elevated terminal" >&2; false; else {{ end }}powershell -NoProfile -Command ''$ErrorActionPreference="Stop"; $j=$env:SHORTCUT_ITEM_JSON|ConvertFrom-Json; $path=[string]$j.path; $state="{{ $state }}"; $target=[string]$j.target; $arg=""; if ($null -ne $j.args) { $arg=[string]$j.args }; $wd=""; if ($null -ne $j.workdir) { $wd=[string]$j.workdir }; $root=[Environment]::GetFolderPath("Programs"); {{ if eq $scope "system" }}$root=[Environment]::GetFolderPath("CommonPrograms"); {{ end }}if (-not $path.EndsWith(".lnk")) { $path=$path+".lnk" }; $lnk=Join-Path $root $path; if ($state -ne "absent") { $exp=[Environment]::ExpandEnvironmentVariables($target); if (-not (Test-Path -LiteralPath $exp)) { Write-Error "shortcut:apply: target not found: $target"; exit 201 }; $ex=Get-Item -LiteralPath $lnk -Force -ErrorAction SilentlyContinue; if ($ex -and $ex.Extension -ine ".lnk") { Write-Error "shortcut:apply: exists and is not a shortcut: $lnk"; exit 201 }; $dir=Split-Path -Parent $lnk; if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }; $sh=New-Object -ComObject WScript.Shell; $need=$true; if ($ex) { $cur=$sh.CreateShortcut($lnk); if (($cur.TargetPath -ieq $target) -and ($cur.Arguments -ieq $arg) -and ($cur.WorkingDirectory -ieq $wd)) { $need=$false } }; if ($need) { $s=$sh.CreateShortcut($lnk); $s.TargetPath=$target; if ($arg -ne "") { $s.Arguments=$arg }; if ($wd -ne "") { $s.WorkingDirectory=$wd }; $s.Save() } } else { if (Test-Path -LiteralPath $lnk) { Remove-Item -LiteralPath $lnk -Force } }''{{ if eq $scope "system" }}; fi{{ end }}'
+      _CONTINUE: '{{ if hasKey .ITEM "continue_on_error" }}{{ if eq .ITEM.continue_on_error true }}true{{ end }}{{ else if eq (.CONTINUE_ON_ERROR | default "") "true" }}true{{ end }}'
+      _FAIL_LOG: '{{ .FAIL_LOG | default "${TMPDIR:-${TEMP:-/tmp}}/manifest-dispatch-faillog" }}'
+    env:
+      # 自由文本字段含引号/反斜杠时经命令行内插会被双层引号吞掉，改走环境变量
+      SHORTCUT_ITEM_JSON: '{{ .ITEM_JSON }}'
+    cmds:
+      # faillog 不内嵌全量 _CMD：嵌套引用错位会破坏 mvdan/sh 解析（同 env:apply）
+      - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: shortcut:apply {{ .ITEM.path }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
+
   stack:install:
     requires:
       vars: [ITEM_JSON]

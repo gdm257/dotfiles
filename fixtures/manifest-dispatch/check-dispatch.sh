@@ -162,6 +162,11 @@ item=FixtureRun kind=startup-run flag=false json={"kind":"startup-run","name":"F
 item=plain kind=echo flag=false json={"kind":"echo","name":"plain"}'
 check test "$output" = "$expected"
 
+capture routing-menu-shortcut false 'menu-shortcut=echo:replay, echo=echo:replay'
+check test "$code" = 0
+expected='item= kind=menu-shortcut flag=false json={"kind":"menu-shortcut","path":"Utilities/fixture","target":"C:/Windows/System32/notepad.exe"}
+item=plain kind=echo flag=false json={"kind":"echo","name":"plain"}'
+check test "$output" = "$expected"
 capture routing-duplicate false 'echo=echo:replay, echo=echo:replay'
 check test "$code" = 0
 check test "${output#*item=dup-1 }" != "$output"
@@ -188,4 +193,4 @@ if [ "$failures" != 0 ]; then
   printf 'FAIL: %s dispatch assertions\n' "$failures" >&2
   exit 1
 fi
-printf 'PASS: 32 dispatch CLI scenarios including all fixtures, state and neutral field propagation, group precedence/isolation, acl-path/env-var/startup routing, locations and empty arch\n'
+printf 'PASS: 33 dispatch CLI scenarios including all fixtures, state and neutral field propagation, group precedence/isolation, acl-path/env-var/startup/menu-shortcut routing, locations and empty arch\n'
