@@ -752,6 +752,15 @@ tasks:
           CALLS: "openskills-skill=skills:install"
           MANIFEST: "./manifests/skills.yaml"
 
+  manifests:service:apply:
+    desc: "receive windows-service items"
+    platforms: [windows]
+    cmds:
+      - task: manifest:dispatch
+        vars:
+          CALLS: "windows-service=service:apply"
+          MANIFEST: "./manifests/windows-services.yaml"
+
   manifests:stack:install:
     desc: "install stack packages"
     cmds:
@@ -768,6 +777,15 @@ tasks:
         vars:
           CALLS: "startup-shortcut=startup:apply, startup-run=startup:apply"
           MANIFEST: "./manifests/windows-startup.yaml"
+
+  manifests:task:apply:
+    desc: "receive windows-task items"
+    platforms: [windows]
+    cmds:
+      - task: manifest:dispatch
+        vars:
+          CALLS: "windows-task=task:apply"
+          MANIFEST: "./manifests/windows-tasks.yaml"
 
   manifests:vfox-globalize:use:
     desc: "use vfox sdks globally"

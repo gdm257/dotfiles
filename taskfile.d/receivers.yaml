@@ -471,6 +471,23 @@ tasks:
     cmds:
       - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: {{ ._CMD }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
 
+  service:apply:
+    desc: "receive windows-service items (Start/DelayedAutoStart registry converge by state disabled/manual/automatic/automatic-delayed, existence check, admin guard)"
+    requires:
+      vars: [ITEM_JSON]
+    vars:
+      ITEM:
+        ref: 'fromJson .ITEM_JSON'
+      _CMD: '{{ if ne .ITEM.kind "windows-service" }}{{ fail (printf "service: unknown kind %s" .ITEM.kind) }}{{ end }}{{ if not (hasKey .ITEM "name") }}{{ fail "service:apply: name required" }}{{ end }}{{ if hasKey .ITEM "scope" }}{{ fail "service:apply: scope not supported" }}{{ end }}{{ if not (hasKey .ITEM "state") }}{{ fail "service:apply: state required" }}{{ end }}{{ $state := .ITEM.state }}{{ if and (ne $state "disabled") (ne $state "manual") (ne $state "automatic") (ne $state "automatic-delayed") }}{{ fail (printf "service:apply: unknown state %s" $state) }}{{ end }}{{ $start := 3 }}{{ if eq $state "disabled" }}{{ $start = 4 }}{{ else if eq $state "automatic" }}{{ $start = 2 }}{{ else if eq $state "automatic-delayed" }}{{ $start = 2 }}{{ end }}if ! net session >/dev/null 2>&1; then echo "service:apply: administrator required, rerun from an elevated terminal" >&2; false; else powershell -NoProfile -Command ''$ErrorActionPreference="Stop"; $j=$env:SERVICE_ITEM_JSON|ConvertFrom-Json; $name=[string]$j.name; $key=[Microsoft.Win32.Registry]::LocalMachine.OpenSubKey("SYSTEM\CurrentControlSet\Services\"+$name,$true); if ($null -eq $key) { Write-Error "service:apply: service not found: $name"; exit 201 }; $want={{ $start }}; $delayed={{ if eq $state "automatic-delayed" }}1{{ else }}0{{ end }}; if ($key.GetValue("Start") -ne $want) { $key.SetValue("Start",$want,[Microsoft.Win32.RegistryValueKind]::DWord) }; $cur=$key.GetValue("DelayedAutoStart"); $have=0; if ($null -ne $cur -and [int]$cur -eq 1) { $have=1 }; if ($have -ne $delayed) { $key.SetValue("DelayedAutoStart",$delayed,[Microsoft.Win32.RegistryValueKind]::DWord) }; $key.Close()''; fi'
+      _CONTINUE: '{{ if hasKey .ITEM "continue_on_error" }}{{ if eq .ITEM.continue_on_error true }}true{{ end }}{{ else if eq (.CONTINUE_ON_ERROR | default "") "true" }}true{{ end }}'
+      _FAIL_LOG: '{{ .FAIL_LOG | default "${TMPDIR:-${TEMP:-/tmp}}/manifest-dispatch-faillog" }}'
+    env:
+      # 自由文本字段含引号/反斜杠时经命令行内插会被双层引号吞掉，改走环境变量
+      SERVICE_ITEM_JSON: '{{ .ITEM_JSON }}'
+    cmds:
+      # faillog 不内嵌全量 _CMD：嵌套引用错位会破坏 mvdan/sh 解析（同 env:apply）
+      - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: service:apply {{ .ITEM.name }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
+
   stack:install:
     requires:
       vars: [ITEM_JSON]
@@ -499,6 +516,23 @@ tasks:
     cmds:
       # faillog 不内嵌全量 _CMD：嵌套引用错位会破坏 mvdan/sh 解析（同 env:apply）
       - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: startup:apply {{ .ITEM.name }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
+
+  task:apply:
+    desc: "receive windows-task items (locate by full path name, Enable/Disable-ScheduledTask converge: state disabled/enabled, scope user skips admin guard, system default)"
+    requires:
+      vars: [ITEM_JSON]
+    vars:
+      ITEM:
+        ref: 'fromJson .ITEM_JSON'
+      _CMD: '{{ if ne .ITEM.kind "windows-task" }}{{ fail (printf "task: unknown kind %s" .ITEM.kind) }}{{ end }}{{ if not (hasKey .ITEM "name") }}{{ fail "task:apply: name required" }}{{ end }}{{ if not (hasKey .ITEM "state") }}{{ fail "task:apply: state required" }}{{ end }}{{ $state := .ITEM.state }}{{ if and (ne $state "disabled") (ne $state "enabled") }}{{ fail (printf "task:apply: unknown state %s" $state) }}{{ end }}{{ $scope := .ITEM.scope | default "system" }}{{ if and (ne $scope "user") (ne $scope "system") }}{{ fail (printf "task:apply: unknown scope %s" $scope) }}{{ end }}{{ if eq $scope "system" }}if ! net session >/dev/null 2>&1; then echo "task:apply: administrator required, rerun from an elevated terminal" >&2; false; else {{ end }}powershell -NoProfile -Command ''$ErrorActionPreference="Stop"; $j=$env:TASK_ITEM_JSON|ConvertFrom-Json; $name=[string]$j.name; $i=$name.LastIndexOf("\"); if ($i -lt 0) { $p="\"; $tn=$name } else { $p=$name.Substring(0,$i+1); $tn=$name.Substring($i+1) }; $want="{{ $state }}"; try { $task=Get-ScheduledTask -TaskPath $p -TaskName $tn -ErrorAction Stop } catch { Write-Error "task:apply: task not found: $name"; exit 201 }; if ($want -eq "disabled") { if ($task.State -ne "Disabled") { $task|Disable-ScheduledTask|Out-Null } } else { if ($task.State -eq "Disabled") { $task|Enable-ScheduledTask|Out-Null } }''{{ if eq $scope "system" }}; fi{{ end }}'
+      _CONTINUE: '{{ if hasKey .ITEM "continue_on_error" }}{{ if eq .ITEM.continue_on_error true }}true{{ end }}{{ else if eq (.CONTINUE_ON_ERROR | default "") "true" }}true{{ end }}'
+      _FAIL_LOG: '{{ .FAIL_LOG | default "${TMPDIR:-${TEMP:-/tmp}}/manifest-dispatch-faillog" }}'
+    env:
+      # 自由文本字段含引号/反斜杠时经命令行内插会被双层引号吞掉，改走环境变量
+      TASK_ITEM_JSON: '{{ .ITEM_JSON }}'
+    cmds:
+      # faillog 不内嵌全量 _CMD：嵌套引用错位会破坏 mvdan/sh 解析（同 env:apply）
+      - cmd: '{{ if eq ._CONTINUE "true" }}{{ ._CMD }} || { echo "failed: task:apply {{ .ITEM.name }}" >> "{{ ._FAIL_LOG }}"; }{{ else }}{{ ._CMD }}{{ end }}'
 
   vfox-globalize:use:
     requires:

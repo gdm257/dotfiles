@@ -543,8 +543,71 @@ capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"scoop-app","name":"fixt
 check test "$code" != 0
 check test "${output#*'startup: unknown kind scoop-app'}" != "$output"
 printf 'PASS: startup:apply self-validates kind\n'
+capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"wuauserv","state":"disabled"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" != "$output"
+check test "${output#*'service:apply: administrator required, rerun from an elevated terminal'}" != "$output"
+check test "${output#*'SYSTEM\CurrentControlSet\Services'}" != "$output"
+check test "${output#*'$want=4'}" != "$output"
+check test "${output#*'service:apply: service not found: $name'}" != "$output"
+printf 'PASS: service:apply disabled converges Start=4 with admin guard\n'
 
-for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock env:apply link:apply logon-task:register registry:set startup:apply browser:extension; do
+capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"wuauserv","state":"automatic-delayed"}'
+check test "$code" = 0
+check test "${output#*'$want=2'}" != "$output"
+check test "${output#*'$delayed=1'}" != "$output"
+check test "${output#*'SetValue("DelayedAutoStart",$delayed'}" != "$output"
+printf 'PASS: service:apply automatic-delayed sets Start=2 plus DelayedAutoStart=1\n'
+
+capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"wuauserv","state":"manual"}'
+check test "$code" = 0
+check test "${output#*'$want=3'}" != "$output"
+check test "${output#*'$delayed=0'}" != "$output"
+printf 'PASS: service:apply manual maps Start=3 and clears delayed\n'
+
+capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"X","state":"disabled","scope":"user"}'
+check test "$code" != 0
+check test "${output#*"service:apply: scope not supported"}" != "$output"
+capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"X"}'
+check test "$code" != 0
+check test "${output#*"service:apply: state required"}" != "$output"
+capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"X","state":"absent"}'
+check test "$code" != 0
+check test "${output#*"service:apply: unknown state absent"}" != "$output"
+printf 'PASS: service:apply rejects scope, missing state, absent\n'
+
+capture --dry manifest:service:apply 'ITEM_JSON={"kind":"scoop-app","name":"fixture"}'
+check test "$code" != 0
+check test "${output#*'service: unknown kind scoop-app'}" != "$output"
+printf 'PASS: service:apply self-validates kind\n'
+
+capture --dry manifest:task:apply 'ITEM_JSON={"kind":"windows-task","name":"\\Foo\\Bar","state":"disabled"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" != "$output"
+check test "${output#*'task:apply: administrator required, rerun from an elevated terminal'}" != "$output"
+check test "${output#*'Disable-ScheduledTask'}" != "$output"
+check test "${output#*'task:apply: task not found: $name'}" != "$output"
+check test "${output#*'$tn=$name.Substring($i+1)'}" != "$output"
+printf 'PASS: task:apply disabled disables machine task with admin guard\n'
+
+capture --dry manifest:task:apply 'ITEM_JSON={"kind":"windows-task","name":"Bar","state":"enabled","scope":"user"}'
+check test "$code" = 0
+check test "${output#*'if ! net session'}" = "$output"
+check test "${output#*'Enable-ScheduledTask'}" != "$output"
+printf 'PASS: task:apply user scope skips admin guard\n'
+
+capture --dry manifest:task:apply 'ITEM_JSON={"kind":"windows-task","name":"X","state":"absent"}'
+check test "$code" != 0
+check test "${output#*"task:apply: unknown state absent"}" != "$output"
+capture --dry manifest:task:apply 'ITEM_JSON={"kind":"windows-task","name":"X","state":"disabled","scope":"machine"}'
+check test "$code" != 0
+check test "${output#*"task:apply: unknown scope machine"}" != "$output"
+capture --dry manifest:task:apply 'ITEM_JSON={"kind":"scoop-app","name":"fixture"}'
+check test "$code" != 0
+check test "${output#*'task: unknown kind scoop-app'}" != "$output"
+printf 'PASS: task:apply rejects unknown state scope and kind\n'
+
+for receiver in windows-feature:set scoop:install winget:install apt:install yum:install choco:install acl:apply acl:lock env:apply link:apply logon-task:register registry:set service:apply startup:apply task:apply browser:extension; do
   case "$receiver" in
     windows-feature:set) item='"kind":"windows-feature","feature":"fixture"' ;;
     env:apply) item='"kind":"env-var","name":"LANG","value":"en_US.UTF-8"' ;;
@@ -555,7 +618,9 @@ for receiver in windows-feature:set scoop:install winget:install apt:install yum
     scoop:install) item='"kind":"scoop-app","name":"fixture"' ;;
     winget:install) item='"kind":"winget-app","id":"fixture"' ;;
     registry:set) item='"kind":"registry-value","path":"HKLM\\SOFTWARE\\fixture","name":"v","value":"1"' ;;
+    service:apply) item='"kind":"windows-service","name":"fixture","state":"manual"' ;;
     startup:apply) item='"kind":"startup-run","name":"fixture","value":"fixture-cmd"' ;;
+    task:apply) item='"kind":"windows-task","name":"fixture","state":"disabled"' ;;
     browser:extension) item='"kind":"browser-extension","id":"ddkjiahejlhfcafbddmgiahcphecmpfh"' ;;
     *) item="\"kind\":\"$receiver-package\",\"name\":\"fixture\"" ;;
   esac

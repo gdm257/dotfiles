@@ -1,0 +1,2 @@
+# Windows 服务档位清单：windows-service item 声明服务名（非 DisplayName）与 Start 档位（disabled/manual/automatic/automatic-delayed）；白名单收敛，未声明服务不碰；配方固定于 service:apply receiver（需管理员，幂等拉回，不创建不删除服务本体）
+items: []
