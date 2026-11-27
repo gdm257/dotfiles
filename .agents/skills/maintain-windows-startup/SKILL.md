@@ -20,7 +20,7 @@ description: 维护 Windows 登录启动项：把程序加开机自启（Startup
 - 注册表值 `{ kind: startup-run, name, value, once, scope, state }`：写 Run（默认）或 RunOnce（`once: true`，下次登录跑一次后由系统清除）的完整命令行
 
 - `state`：`present`（默认）/ `disabled`（条目保留不自启，写 `StartupApproved` 禁用标记，Windows 设置里显示已禁用；不声明 value/target 则只管标记不动 Run 值/.lnk，适用于收编系统或第三方启动项的禁用态；仅 user scope）/ `absent`（删 .lnk 或删值，墓碑）
-- `state`：`present`（默认）/ `disabled`（条目保留不自启，写 `StartupApproved` 禁用标记，Windows 设置里显示已禁用；仅 user scope）/ `absent`（删 .lnk 或删值，墓碑）
+- `scope`：`user`（默认）/ `system`（需管理员，Startup 换 Common Startup、Run 换 HKLM）
 - `items` 按 name 字母序排列
 
 ## 自动找 items

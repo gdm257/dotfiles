@@ -23,7 +23,6 @@ items:
     state: disabled
   - kind: startup-run
     name: SnowShot
-    name: SnowShot
     value: '"C:\Users\demo\scoop\apps\snowshot\current\snow_shot.exe" --autostart'
   - kind: startup-run
     name: top.z-tools
