@@ -16,6 +16,13 @@ items:
     name: Patina
     value: 'C:\Users\demo\scoop\apps\patina\current\Patina.exe --autostart'
   - kind: startup-run
+    name: PDDPrintClient
+    state: disabled
+  - kind: startup-run
+    name: SecurityHealth
+    state: disabled
+  - kind: startup-run
+    name: SnowShot
     name: SnowShot
     value: '"C:\Users\demo\scoop\apps\snowshot\current\snow_shot.exe" --autostart'
   - kind: startup-run
