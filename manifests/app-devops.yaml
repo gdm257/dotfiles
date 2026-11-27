@@ -229,7 +229,8 @@ groups:
   # - { kind: scoop-app, name: tailwindcss }
   # - { kind: scoop-app, name: fnm }
   # - { kind: scoop-app, name: nvm }
-  # - { kind: scoop-app, name: "yarn pnpm" }
+  # - { kind: scoop-app, name: yarn }
+  # - { kind: scoop-app, name: pnpm, alternatives: [pnpm_DoveBoy] }
 
   json:
   - { kind: scoop-app, name: protobuf }
@@ -269,8 +270,8 @@ groups:
   - { kind: scoop-app, name: gdm257/shim-python }
   - { kind: scoop-app, name: gdm257/shim-python3 }
   # - { kind: scoop-app, name: rye }
-  # - { kind: scoop-app, name: uv }
-  - { kind: scoop-app, name: gdm257/uv }
+  - { kind: scoop-app, name: uv }
+  # - { kind: scoop-app, name: gdm257/uv, alternatives: [main/uv] }
   # - { kind: scoop-app, name: gdm257/micromamba }
   # - { kind: scoop-app, name: gdm257/shim-mamba }
   # - { kind: scoop-app, name: gdm257/shim-conda }
