@@ -1,2 +1,16 @@
 # Windows 计划任务档位清单：windows-task item 声明完整路径名与档位（disabled/enabled），scope 缺省 system，user 定位当前用户的每用户任务；白名单收敛，未声明任务不碰；配方固定于 task:apply receiver（幂等拉回，不创建不删除任务本体）
-items: []
+items:
+  - kind: windows-task
+    name: \CorelUpdateHelperTaskCore
+    state: disabled
+  - kind: windows-task
+    name: \OneDrive Per-Machine Standalone Update Task
+    state: disabled
+  - kind: windows-task
+    name: \OneDrive Reporting Task-S-1-5-21-2143451287-2766299312-1929673715-1001
+    state: disabled
+    scope: user
+  - kind: windows-task
+    name: \OneDrive Startup Task-S-1-5-21-2143451287-2766299312-1929673715-1001
+    state: disabled
+    scope: user
