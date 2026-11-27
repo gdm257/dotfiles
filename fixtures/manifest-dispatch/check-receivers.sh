@@ -480,9 +480,10 @@ capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X"
 check test "$code" != 0
 check test "${output#*'startup:apply: disabled requires user scope'}" != "$output"
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","state":"disabled"}'
-check test "$code" != 0
-check test "${output#*'startup:apply: value required'}" != "$output"
-printf 'PASS: startup:apply disabled writes StartupApproved marker, user scope only, value still required\n'
+check test "$code" = 0
+check test "${output#*'StartupApproved\Run'}" != "$output"
+check test "${output#*'$key.SetValue($name,$val,$wantKind)'}" = "$output"
+printf 'PASS: startup:apply disabled writes StartupApproved marker, user scope only, marker-only without declared value\n'
 
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"%SystemRoot%\\notepad.exe","once":true}'
 check test "$code" = 0
@@ -524,10 +525,10 @@ printf 'PASS: startup:apply run absent deletes value\n'
 
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X"}'
 check test "$code" != 0
-check test "${output#*"startup:apply: value required for present or disabled startup-run"}" != "$output"
+check test "${output#*"startup:apply: value required for present startup-run"}" != "$output"
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-shortcut","name":"X"}'
 check test "$code" != 0
-check test "${output#*"startup:apply: target required for present or disabled startup-shortcut"}" != "$output"
+check test "${output#*"startup:apply: target required for present startup-shortcut"}" != "$output"
 printf 'PASS: startup:apply enforces value and target presence\n'
 
 capture --dry manifest:startup:apply 'ITEM_JSON={"kind":"startup-run","name":"X","value":"x","scope":"machine"}'
