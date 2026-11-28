@@ -22,8 +22,8 @@ endif
 
 " Font
 if has("gui_running")
-  set guifont=Consolas:h18
-  set guifontwide=NSimSun:h18
+  set guifont=Maple\ Mono\ NF\ CN:h16,Consolas:h18
+  set guifontwide=Maple\ Mono\ NF\ CN:h16,NSimSun:h18
 endif
 
 set guicursor=a:blinkon0 " 光标不闪烁
