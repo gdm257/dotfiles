@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doublecmd>
+  <DirectoryHotList>
+    <HotDir Name="C:DRIVE" Path="C:\"/>
+    <HotDir Name="D:DRIVE" Path="D:\"/>
+    <HotDir Name="E:DRIVE" Path="E:\"/>
+    <HotDir Name="F:DRIVE" Path="F:\"/>
+    <HotDir Name="G:DRIVE" Path="G:\"/>
+    <HotDir Name="H:DRIVE" Path="H:\"/>
+    <HotDir Name="I:DRIVE" Path="I:\"/>
+    <HotDir Name="S:DRIVE" Path="S:\"/>
+    <HotDir Name="WSL" Path="\\wsl.localhost"/>
+    <HotDir Name="This PC" Path="\\\This PC"/>
+    <HotDir Name="Network" Path="D:\home\apps\scoop\apps\doublecmd\1.1.24\vfs:\"/>
+    <HotDir Name="-LocalAppData" Path=""/>
+    <HotDir Name="常用文件夹名称" Path="常用文件夹路径"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-AppData" Path=""/>
+    <HotDir Name="Documents" Path="C:\Users\demo\Documents"/>
+    <HotDir Name="bin" Path="C:\Users\demo\.local\bin"/>
+    <HotDir Name="lib" Path="C:\Users\demo\.local\lib"/>
+    <HotDir Name="XDG Data" Path="C:\Users\demo\.local\share"/>
+    <HotDir Name="-Game" Path=""/>
+    <HotDir Name="EmuDeck" Path="C:\Emulation"/>
+    <HotDir Name="Enter the Gungeon" Path="C:\Users\demo\AppData\LocalLow\Dodge Roll\Enter the Gungeon"/>
+    <HotDir Name="Genshin" Path="C:\Users\demo\AppData\LocalLow\miHoYo\原神"/>
+    <HotDir Name="itch" Path="C:\Users\demo\AppData\Roaming\itch\apps"/>
+    <HotDir Name="ludusavi-backup" Path="C:\Users\demo\ludusavi-backup"/>
+    <HotDir Name="osu lazer" Path="C:\Users\demo\AppData\Roaming\osu"/>
+    <HotDir Name="osu! stable" Path="C:\Users\demo\AppData\Local\osu!"/>
+    <HotDir Name="DARK SOULS REMASTERED" Path="C:\Users\demo\Documents\NBGI\DARK SOULS REMASTERED"/>
+    <HotDir Name="DARK SOULS REMASTERED Account" Path="C:\Users\demo\Documents\FromSoftware\DARK SOULS REMASTERED"/>
+    <HotDir Name="Golly" Path="C:\Users\demo\AppData\Roaming\Golly"/>
+    <HotDir Name="Sabaki" Path="C:\Users\demo\AppData\Roaming\Sabaki"/>
+    <HotDir Name="孤独に効く百合" Path="C:\Users\demo\Documents\夜のひつじ\孤独に効く百合"/>
+    <HotDir Name="俺の妹がこんなに乱れるわけがない" Path="C:\Users\demo\Documents\俺の妹がこんなに乱れるわけがない SaveData"/>
+    <HotDir Name="彼女と俺と恋人と。" Path="C:\Users\demo\Saved Games\WillPlus\彼女と俺と恋人と。"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-DevOps" Path=""/>
+    <HotDir Name="archon" Path="C:\Users\demo\.archon"/>
+    <HotDir Name="bun" Path="C:\Users\demo\.bun"/>
+    <HotDir Name="chat2db" Path="C:\Users\demo\AppData\Roaming\chat2db"/>
+    <HotDir Name="chat2db" Path="C:\Users\demo\.chat2db"/>
+    <HotDir Name="cline" Path="C:\Users\demo\.cline"/>
+    <HotDir Name="cli-proxy-api" Path="C:\Users\demo\.cli-proxy-api"/>
+    <HotDir Name="continue" Path="C:\Users\demo\.continue"/>
+    <HotDir Name="conda" Path="C:\Users\demo\.conda"/>
+    <HotDir Name="conda" Path="C:\Users\demo\AppData\Local\conda\conda"/>
+    <HotDir Name="codebase" Path="C:\Users\demo\codebase"/>
+    <HotDir Name="crawl4ai" Path="C:\Users\demo\.crawl4ai"/>
+    <HotDir Name="Git Credential Manager" Path="C:\Users\demo\AppData\Local\Microsoft\Credentials"/>
+    <HotDir Name="git-sync" Path="C:\Users\demo\git-backups"/>
+    <HotDir Name="goose" Path="C:\Users\demo\AppData\Roaming\Block\goose"/>
+    <HotDir Name="hatch" Path="C:\Users\demo\AppData\Local\hatch"/>
+    <HotDir Name="home" Path="C:\Users\demo"/>
+    <HotDir Name="jj" Path="C:\Users\demo\AppData\Roaming\jj"/>
+    <HotDir Name="Jupyter" Path="C:\Users\demo\.jupyter"/>
+    <HotDir Name="jupyterlab-desktop" Path="C:\Users\demo\AppData\Roaming\jupyterlab-desktop\envs"/>
+    <HotDir Name="k8s-kubectl" Path="C:\Users\demo\.kube"/>
+    <HotDir Name="k8slens" Path="C:\Users\demo\.k8slens"/>
+    <HotDir Name="LM Studio" Path="C:\Users\demo\AppData\Roaming\LM Studio"/>
+    <HotDir Name="LM Studio Models" Path="C:\Users\demo\.lmstudio"/>
+    <HotDir Name="mise" Path="C:\Users\demo\.config\mise"/>
+    <HotDir Name="mise shims" Path="C:\Users\demo\AppData\Local\mise\shims"/>
+    <HotDir Name="mambaforge" Path="C:\Users\demo\mambaforge\envs"/>
+    <HotDir Name="micromamba" Path="C:\Users\demo\micromamba\envs"/>
+    <HotDir Name="miniconda" Path="C:\Users\demo\miniconda3\envs"/>
+    <HotDir Name="openspec schemas" Path="C:\Users\demo\AppData\Local\openspec"/>
+    <HotDir Name="openclaw" Path="C:\Users\demo\.openclaw"/>
+    <HotDir Name="opencodereview" Path="C:\Users\demo\.opencodereview"/>
+    <HotDir Name="OpenPackage" Path="C:\Users\demo\.openpackage"/>
+    <HotDir Name="agents skills" Path="C:\Users\demo\.agents"/>
+    <HotDir Name="skillshare" Path="C:\Users\demo\AppData\Roaming\skillshare"/>
+    <HotDir Name="openskills" Path="C:\Users\demo\.agent\skills"/>
+    <HotDir Name="openspec" Path="C:\Users\demo\AppData\Roaming\openspec"/>
+    <HotDir Name="openacp-workspace" Path="C:\Users\demo\openacp-workspace"/>
+    <HotDir Name="pencil" Path="C:\Users\demo\.pencil"/>
+    <HotDir Name="pdm" Path="C:\Users\demo\AppData\Local\pdm\pdm"/>
+    <HotDir Name="pipx" Path="C:\Users\demo\.local\pipx"/>
+    <HotDir Name="pyapp" Path="C:\Users\demo\AppData\Local\pyapp"/>
+    <HotDir Name="ptpython" Path="C:\Users\demo\AppData\Local\prompt_toolkit\ptpython"/>
+    <HotDir Name="pnpm" Path="C:\Users\demo\AppData\Local\pnpm"/>
+    <HotDir Name="Qt Designer" Path="C:\Users\demo\.designer"/>
+    <HotDir Name="rancher-desktop" Path="C:\Users\demo\AppData\Local\rancher-desktop"/>
+    <HotDir Name="ruler" Path="C:\Users\demo\.config\ruler"/>
+    <HotDir Name="repos" Path="C:\Users\demo\codebase"/>
+    <HotDir Name="sudocode" Path="C:\Users\demo\.config\sudocode"/>
+    <HotDir Name="scoop" Path="C:\Users\demo\scoop"/>
+    <HotDir Name="stack" Path="C:\sr"/>
+    <HotDir Name="semble cache" Path="C:\Users\demo\AppData\Local\semble"/>
+    <HotDir Name="Taskfile.d" Path="C:\Users\demo\Documents\repos\Iac"/>
+    <HotDir Name="uv" Path="C:\Users\demo\AppData\Roaming\uv"/>
+    <HotDir Name="version manager" Path="C:\Users\demo\.vm"/>
+    <HotDir Name="version fox" Path="C:\Users\demo\.version-fox"/>
+    <HotDir Name="vfox global" Path="C:\Users\demo\.version-fox\shims"/>
+    <HotDir Name="worktrunk" Path="C:\Users\demo\AppData\Roaming\worktrunk"/>
+    <HotDir Name="xpipe" Path="C:\Users\demo\.xpipe"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Download" Path=""/>
+    <HotDir Name="123pan" Path="C:\Users\demo\AppData\Roaming\123pan"/>
+    <HotDir Name="archived" Path="C:\Users\demo\.local\state\archived"/>
+    <HotDir Name="alist-helper" Path="C:\Users\demo\AppData\Roaming\dev.xmarmalade.alisthelper"/>
+    <HotDir Name="CloudDrive2" Path="C:\Users\demo\Waytech\CloudDrive2"/>
+    <HotDir Name="choco" Path="C:\ProgramData\chocolatey\lib"/>
+    <HotDir Name="Flexget" Path="C:\Users\demo\.flexget"/>
+    <HotDir Name="OpenList Desktop" Path="C:\Users\demo\AppData\Roaming\OpenList Desktop"/>
+    <HotDir Name="UniGetUI" Path="C:\Users\demo\Documents\UniGetUI"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-File" Path=""/>
+    <HotDir Name="bitwarden" Path="C:\Users\demo\scoop\apps\bitwarden\current\bitwarden-appdata"/>
+    <HotDir Name="BaiduNetdisk" Path="C:\Users\demo\AppData\Roaming\baidunetdisk"/>
+    <HotDir Name="config" Path="C:\Users\demo\.config"/>
+    <HotDir Name="OpenSC PKCS#11 Library" Path="C:\Program Files\OpenSC Project\PKCS11-Spy"/>
+    <HotDir Name="VeraCrypt" Path="C:\Users\demo\AppData\Roaming\VeraCrypt"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Network" Path=""/>
+    <HotDir Name="AnyDesk" Path="C:\Users\demo\AppData\Roaming\AnyDesk"/>
+    <HotDir Name="aichat" Path="C:\Users\demo\AppData\Roaming\aichat"/>
+    <HotDir Name="aTrust" Path="C:\Users\demo\AppData\Roaming\Sangfor"/>
+    <HotDir Name="Brave" Path="C:\Users\demo\AppData\Local\BraveSoftware\Brave-Browser"/>
+    <HotDir Name="bgmi" Path="C:\Users\demo\.bgmi"/>
+    <HotDir Name="clash-verge-rev" Path="C:\Users\demo\AppData\Roaming\io.github.clash-verge-rev.clash-verge-rev"/>
+    <HotDir Name="clash-verge-rev" Path="C:\Users\demo\AppData\Roaming\io.github.clash-verge-rev.clash-verge-rev"/>
+    <HotDir Name="chatbox ce" Path="C:\Users\demo\AppData\Roaming\xyz.chatboxapp.ce"/>
+    <HotDir Name="ChatGPT" Path="C:\Users\demo\.chatgpt" Target="E:\$RECYCLE.BIN"/>
+    <HotDir Name="Clash For Windows" Path="C:\Users\demo\AppData\Roaming\clash_win"/>
+    <HotDir Name="clashtui" Path="C:\Users\demo\AppData\Roaming\clashtui"/>
+    <HotDir Name="Edge" Path="C:\Users\demo\AppData\Local\Microsoft\Edge"/>
+    <HotDir Name="hosts" Path="C:\Windows\system32\drivers\etc"/>
+    <HotDir Name="ipfs" Path="C:\Users\demo\.ipfs"/>
+    <HotDir Name="Mailspring" Path="C:\Users\demo\AppData\Roaming\Mailspring"/>
+    <HotDir Name="Parsec" Path="C:\Users\demo\AppData\Roaming\Parsec"/>
+    <HotDir Name="Robo 3T" Path="C:\Users\demo\.3T"/>
+    <HotDir Name="Redisinsight" Path="C:\Users\demo\.redisinsight-preview"/>
+    <HotDir Name="sshd" Path="C:\ProgramData\ssh"/>
+    <HotDir Name="Whistle-client" Path="C:\Users\demo\AppData\Roaming\Whistle"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Audio" Path=""/>
+    <HotDir Name="AIMP Internal Playlists" Path="C:\Users\demo\scoop\apps\aimp\current\Profile\PLS"/>
+    <HotDir Name="EveryOnePiano" Path="C:\Users\demo\scoop\apps\everyone-piano\current\app\Music"/>
+    <HotDir Name="Helio" Path="C:\Users\demo\AppData\Roaming\Helio"/>
+    <HotDir Name="hydrogen" Path="C:\Users\demo\.hydrogen"/>
+    <HotDir Name="Kontakt" Path="C:\Users\demo\AppData\Roaming\Native Instruments\Native Access"/>
+    <HotDir Name="Kontakt 7" Path="C:\Users\demo\AppData\Local\Native Instruments\Kontakt 7"/>
+    <HotDir Name="MuseHub" Path="C:\ProgramData\MuseHub"/>
+    <HotDir Name="MuseScore4" Path="C:\Users\demo\Documents\MuseScore4"/>
+    <HotDir Name="OmniMIDI" Path="C:\Users\demo\AppData\Roaming\Common SoundFonts"/>
+    <HotDir Name="Viena" Path="C:\Users\demo\AppData\Roaming\SynthFont"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Video" Path=""/>
+    <HotDir Name="kdenlive" Path="C:\Users\demo\AppData\Roaming\.kde4"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Text" Path=""/>
+    <HotDir Name="anytype" Path="C:\Users\demo\AppData\Roaming\anytype"/>
+    <HotDir Name="AppFlowy" Path="C:\Users\demo\AppData\Roaming\io.appflowy\AppFlowy"/>
+    <HotDir Name="Doom Emacs" Path="C:\Users\demo\AppData\Roaming\.doom.d"/>
+    <HotDir Name="Emacs" Path="C:\Users\demo\AppData\Roaming\.emacs.d"/>
+    <HotDir Name="espanso" Path="C:\Users\demo\AppData\Roaming\espanso"/>
+    <HotDir Name="eudic" Path="C:\Users\demo\AppData\Roaming\Francochinois\eudic"/>
+    <HotDir Name="Fonts" Path="C:\Users\demo\AppData\Local\Microsoft\Windows\Fonts"/>
+    <HotDir Name="gpg" Path="C:\Users\demo\AppData\Roaming\gnupg"/>
+    <HotDir Name="git" Path="C:\Users\demo\.config\git"/>
+    <HotDir Name="gita" Path="C:\Users\demo\.config\gita"/>
+    <HotDir Name="git-sync-config" Path="C:\Users\demo\.config\git-sync"/>
+    <HotDir Name="iSlide" Path="C:\Users\demo\AppData\Roaming\iSlide"/>
+    <HotDir Name="Jisupdf" Path="C:\Users\demo\AppData\Roaming\Jisupdf"/>
+    <HotDir Name="kilocode" Path="C:\Users\demo\.kilocode"/>
+    <HotDir Name="micro" Path="C:\Users\demo\.config\micro"/>
+    <HotDir Name="Notepad--" Path="C:\Users\demo\AppData\Roaming\notepad"/>
+    <HotDir Name="nvim" Path="C:\Users\demo\AppData\Local\nvim"/>
+    <HotDir Name="nvim-data" Path="C:\Users\demo\AppData\Local\nvim-data"/>
+    <HotDir Name="Obsidian" Path="C:\Users\demo\AppData\Roaming\obsidian"/>
+    <HotDir Name="Rime" Path="C:\Users\demo\AppData\Roaming\Rime"/>
+    <HotDir Name="Sublime Text 3" Path="C:\Users\demo\AppData\Roaming\Sublime Text 3"/>
+    <HotDir Name="Sublime Text 4" Path="C:\Users\demo\scoop\persist\sublime-text\Data"/>
+    <HotDir Name="vim" Path="C:\Users\demo\vimfiles"/>
+    <HotDir Name="vimrc" Path="C:\Users\demo"/>
+    <HotDir Name="VSCode Snippets" Path="C:\Users\demo\scoop\persist\vscode\data\user-data\User\snippets"/>
+    <HotDir Name="VisualStudio" Path="C:\Users\demo\AppData\Roaming\Microsoft\VisualStudio"/>
+    <HotDir Name="VisualStudio Settings" Path="C:\Users\demo\AppData\Local\Microsoft\VisualStudio\17.0_55ac80b7\Settings"/>
+    <HotDir Name="Zed" Path="C:\Users\demo\AppData\Roaming\Zed"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Picture" Path=""/>
+    <HotDir Name="Allusion" Path="C:\Users\demo\AppData\Roaming\Allusion"/>
+    <HotDir Name="Billfish" Path="C:\Users\demo\AppData\Roaming\Billfish"/>
+    <HotDir Name="白描" Path="C:\Users\demo\AppData\Roaming\com.uzero.baimiaowin"/>
+    <HotDir Name="krita" Path="C:\Users\demo\AppData\Roaming\krita"/>
+    <HotDir Name="venera" Path="C:\Users\demo\AppData\Roaming\com.github.wgh136\venera"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Shell" Path=""/>
+    <HotDir Name="clink" Path="C:\Users\demo\AppData\Local\clink"/>
+    <HotDir Name="chezmoi" Path="C:\Users\demo\.local\share\chezmoi"/>
+    <HotDir Name="claude" Path="C:\Users\demo\.claude"/>
+    <HotDir Name="crush" Path="C:\Users\demo\AppData\Local\crush"/>
+    <HotDir Name="codex" Path="C:\Users\demo\.codex"/>
+    <HotDir Name="Claude-cowork-3p" Path="C:\Users\demo\AppData\Local\Claude-3p"/>
+    <HotDir Name="claude-cli-mcp-logs" Path="C:\Users\demo\AppData\Local\claude-cli-nodejs"/>
+    <HotDir Name="chrome-devtools-mcp-userdata" Path="C:\Users\demo\.cache\chrome-devtools-mcp"/>
+    <HotDir Name="codebase-memory-mcp" Path="C:\Users\demo\.cache\codebase-memory-mcp"/>
+    <HotDir Name="dotenvx" Path="C:\Users\demo\AppData\Roaming\dotenvx"/>
+    <HotDir Name="direnv" Path="C:\Users\demo\.config\direnv"/>
+    <HotDir Name="direnv-allow" Path="C:\Users\demo\.local\share\direnv"/>
+    <HotDir Name="envelope" Path="C:\Users\demo\.config"/>
+    <HotDir Name="FirPE" Path="E:\FirPE"/>
+    <HotDir Name="kanata-tray" Path="C:\Users\demo\AppData\Roaming\kanata-tray"/>
+    <HotDir Name="kanata-conf-for-tray" Path="C:\Users\demo\.config\kanata"/>
+    <HotDir Name="Mica For Everyone" Path="C:\Users\demo\AppData\Local\Mica For Everyone"/>
+    <HotDir Name="navi" Path="C:\Users\demo\AppData\Roaming\navi"/>
+    <HotDir Name="opencode" Path="C:\Users\demo\.config\opencode"/>
+    <HotDir Name="opencode-state" Path="C:\Users\demo\.local\share\opencode"/>
+    <HotDir Name="opencode.desktop" Path="C:\Users\demo\AppData\Roaming\ai.opencode.desktop"/>
+    <HotDir Name="opencode-cache" Path="C:\Users\demo\.cache\opencode"/>
+    <HotDir Name="PowerShell" Path="C:\Users\demo\Documents\PowerShell"/>
+    <HotDir Name="PowerShell" Path="C:\Users\demo\AppData\Roaming\Microsoft\Windows\PowerShell"/>
+    <HotDir Name="PowerShell History" Path="C:\Users\demo\AppData\Roaming\Microsoft\Windows\PowerShell"/>
+    <HotDir Name="qwen code" Path="C:\Users\demo\.qwen"/>
+    <HotDir Name="rubick" Path="C:\Users\demo\AppData\Roaming\rubick"/>
+    <HotDir Name="RustDesk" Path="C:\Users\demo\AppData\Roaming\RustDesk"/>
+    <HotDir Name="Services" Path="C:\Users\demo\scoop\apps\commandtrayhost\current"/>
+    <HotDir Name="ssh" Path="C:\Users\demo\.ssh"/>
+    <HotDir Name="SSH Keys" Path="C:\Users\demo\Documents\OpenSSH\keys.d"/>
+    <HotDir Name="starship" Path="C:\Users\demo\.config"/>
+    <HotDir Name="uTools" Path="C:\Users\demo\AppData\Roaming\uTools"/>
+    <HotDir Name="Ventoy Distro" Path="E:\distro"/>
+    <HotDir Name="Windows Terminal" Path="C:\Users\demo\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState"/>
+    <HotDir Name="WindowsPowerShell" Path="C:\Users\demo\Documents\WindowsPowerShell"/>
+    <HotDir Name="x-cmd" Path="C:\Users\demo\.x-cmd.root"/>
+    <HotDir Name="yazi" Path="C:\Users\demo\AppData\Roaming\yazi"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="-Layer" Path=""/>
+    <HotDir Name="VirtualBox" Path="C:\Users\demo\.VirtualBox"/>
+    <HotDir Name="--" Path=""/>
+    <HotDir Name="--" Path=""/>
+  </DirectoryHotList>
+</doublecmd>

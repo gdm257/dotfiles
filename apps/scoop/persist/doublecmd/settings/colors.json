@@ -33,7 +33,8 @@
       SyncDirs : {
         LeftColor : 32768,
         RightColor : 16711680,
-        UnknownColor : 255
+        UnknownColor : 255,
+        SelectedColor : -2147483635
       },
       Viewer : {
         ImageBackColor1 : -2147483643,
@@ -46,6 +47,14 @@
         DeletedColor : 11184895,
         ModifiedColor : 16755370,
         ModifiedBinaryColor : 255
+      },
+      ProgressBar : {
+        RunColor1 : 11266507,
+        RunColor2 : 5296274,
+        WaitColor1 : 6605567,
+        WaitColor2 : 301567,
+        StopColor1 : 9804287,
+        StopColor2 : 6778623
       },
       TreeViewMenu : {
         BackgroundColor : -2147483617,
@@ -1782,7 +1791,8 @@
       SyncDirs : {
         LeftColor : 9097847,
         RightColor : 12622689,
-        UnknownColor : 6383296
+        UnknownColor : 6383296,
+        SelectedColor : -2147483635
       },
       Viewer : {
         ImageBackColor1 : -2147483643,
@@ -1795,6 +1805,14 @@
         DeletedColor : 6383296,
         ModifiedColor : 12622689,
         ModifiedBinaryColor : 6383296
+      },
+      ProgressBar : {
+        RunColor1 : 2260279,
+        RunColor2 : 1014543,
+        WaitColor1 : 1988285,
+        WaitColor2 : 1392050,
+        StopColor1 : 6383296,
+        StopColor2 : 1845432
       },
       TreeViewMenu : {
         BackgroundColor : -2147483617,
@@ -2769,43 +2787,6 @@
           ]
         },
         {
-          Name : "Visual Basic",
-          Attributes : [
-            {
-              Name : "Comment",
-              Value : "$1FFFFFFF|$00C09B61|$1FFFFFFF|0|1|1|0"
-            },
-            {
-              Name : "Default text",
-              Value : "$80000005|$80000008|$1FFFFFFF|0|1|0|0"
-            },
-            {
-              Name : "Identifier",
-              Value : "$1FFFFFFF|$1FFFFFFF|$1FFFFFFF|0|1|0|0"
-            },
-            {
-              Name : "Number",
-              Value : "$1FFFFFFF|$00E8BCBC|$1FFFFFFF|0|1|0|0"
-            },
-            {
-              Name : "Reserved word",
-              Value : "$1FFFFFFF|$1FFFFFFF|$1FFFFFFF|0|1|1|0"
-            },
-            {
-              Name : "Space",
-              Value : "$1FFFFFFF|$1FFFFFFF|$1FFFFFFF|0|1|0|0"
-            },
-            {
-              Name : "String",
-              Value : "$1FFFFFFF|$00C09B61|$1FFFFFFF|0|1|0|0"
-            },
-            {
-              Name : "Symbol",
-              Value : "$1FFFFFFF|$004D4DAA|$1FFFFFFF|0|1|0|0"
-            }
-          ]
-        },
-        {
           Name : "XML document",
           Attributes : [
             {
@@ -2862,6 +2843,63 @@
             },
             {
               Name : "Whitespace",
+              Value : "$1FFFFFFF|$1FFFFFFF|$1FFFFFFF|0|1|0|0"
+            }
+          ]
+        },
+        {
+          Name : "YAML",
+          Attributes : [
+            {
+              Name : "Anchor",
+              Value : "$1FFFFFFF|$006166C0|$1FFFFFFF|0|1|1|0"
+            },
+            {
+              Name : "Comment",
+              Value : "$1FFFFFFF|$00C09B61|$1FFFFFFF|0|1|2|0"
+            },
+            {
+              Name : "Default text",
+              Value : "$80000005|$80000008|$1FFFFFFF|0|1|0|0"
+            },
+            {
+              Name : "Delimiter",
+              Value : "$00C0C0C0|$00808080|$1FFFFFFF|0|1|1|0"
+            },
+            {
+              Name : "Directive",
+              Value : "$1FFFFFFF|$00808000|$1FFFFFFF|0|1|0|0"
+            },
+            {
+              Name : "Key",
+              Value : "$1FFFFFFF|$008AD277|$1FFFFFFF|0|1|0|0"
+            },
+            {
+              Name : "Number",
+              Value : "$1FFFFFFF|$00E8BCBC|$1FFFFFFF|0|1|0|0"
+            },
+            {
+              Name : "Space",
+              Value : "$1FFFFFFF|$1FFFFFFF|$1FFFFFFF|0|1|0|0"
+            },
+            {
+              Name : "String",
+              Value : "$1FFFFFFF|$007891CE|$1FFFFFFF|0|1|0|0"
+            },
+            {
+              Name : "Symbol",
+              Value : "$1FFFFFFF|$00C09B61|$1FFFFFFF|0|1|1|0"
+            },
+            {
+              Name : "SyntaxError",
+              Value : "$1FFFFFFF|$006166C0|$1FFFFFFF|0|1|0|0"
+            },
+            {
+              Name : "Tag",
+              Value : "$1FFFFFFF|$00C08000|$1FFFFFFF|0|1|1|0"
+            },
+            {
+              Name : "Text",
               Value : "$1FFFFFFF|$1FFFFFFF|$1FFFFFFF|0|1|0|0"
             }
           ]
@@ -3141,6 +3179,14 @@
               ],
               Ranges : [
                 {
+                  Name : "Remark //",
+                  Attributes : "$00C09B61,$80000005;False:True."
+                },
+                {
+                  Name : "Remark /*...*/",
+                  Attributes : "$00C09B61,$80000005;False:True."
+                },
+                {
                   Name : "Strings \"..\"",
                   Attributes : "$00898BB9,$80000005;False:True.",
                   KeyLists : [
@@ -3155,7 +3201,7 @@
           ]
         },
         {
-          Name : "Java script",
+          Name : "JavaScript",
           Ranges : [
             {
               Name : "Root",
