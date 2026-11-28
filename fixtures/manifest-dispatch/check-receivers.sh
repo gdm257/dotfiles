@@ -50,6 +50,23 @@ check test "${output#*scoop list starpie }" != "$output"
 check test "${output#*scoop list gdm257/starpie}" = "$output"
 printf 'PASS: scoop:uninstall probes installed list by bare name\n'
 
+capture --dry manifest:scoop:install 'ITEM_JSON={"kind":"scoop-app","name":"gdm257/starpie","global":true}'
+check test "$code" = 0
+check test "${output#*scoop install --global gdm257/starpie}" != "$output"
+printf 'PASS: scoop:install renders global scope\n'
+
+capture --dry manifest:scoop:install 'ITEM_JSON={"kind":"scoop-app","name":"starpie","global":true,"elevated":true}'
+check test "$code" = 0
+check test "${output#*sudo scoop install --global starpie}" != "$output"
+printf 'PASS: scoop:install global composes with elevated\n'
+
+capture --dry manifest:scoop:uninstall 'ITEM_JSON={"kind":"scoop-app","name":"gdm257/starpie","state":"absent","global":true}'
+check test "$code" = 0
+check test "${output#*scoop list --global starpie }" != "$output"
+check test "${output#*scoop uninstall --global gdm257/starpie}" != "$output"
+check test "${output#*scoop list starpie }" = "$output"
+printf 'PASS: scoop:uninstall probes and uninstalls global scope\n'
+
 capture --taskfile "$fixture" shell 'ITEM_JSON={"kind":"shell","cmd":"echo standalone-shell"}'
 check test "$code" = 0
 check test "$output" = standalone-shell

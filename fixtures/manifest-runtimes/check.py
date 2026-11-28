@@ -9,6 +9,15 @@ import tempfile
 
 TASK = shutil.which("task")
 assert TASK, "task is required"
+MANIFEST_TASKFILE = str(Path("taskfile.d") / "manifest.yaml")
+
+
+def route(task):
+    if task.startswith("manifest:"):
+        return ["--taskfile", MANIFEST_TASKFILE, "--dir", ".", task[len("manifest:"):]]
+    return [task]
+
+
 CASES = [
     ("volta", {"kind": "volta-tool", "name": "node"}, "volta install node"),
     ("vfox-plugin", {"kind": "vfox-plugin", "name": "java"}, "vfox add java"),
@@ -28,7 +37,7 @@ CASES = [
 
 
 def dry(task, *args, success=True):
-    result = subprocess.run([TASK, "--dry", task, *args], capture_output=True, text=True, encoding="utf-8")
+    result = subprocess.run([TASK, "--dry", *route(task), *args], capture_output=True, text=True, encoding="utf-8")
     output = result.stdout + result.stderr
     assert (result.returncode == 0) == success, output
     return output
@@ -60,7 +69,7 @@ def live(task, value):
     log.write_text("", encoding="utf-8")
     fail.write_text("", encoding="utf-8")
     env = {**os.environ, "PATH": str(STUBS) + os.pathsep + os.environ["PATH"], "STUB_LOG": str(log)}
-    result = subprocess.run([TASK, "--silent", task, "ITEM_JSON=" + json.dumps(value), f"FAIL_LOG={fail}"], capture_output=True, text=True, encoding="utf-8", env=env)
+    result = subprocess.run([TASK, "--silent", *route(task), "ITEM_JSON=" + json.dumps(value), f"FAIL_LOG={fail}"], capture_output=True, text=True, encoding="utf-8", env=env)
     return result.returncode, result.stdout + result.stderr, log.read_text(encoding="utf-8").splitlines(), fail.read_text(encoding="utf-8")
 
 
@@ -86,6 +95,18 @@ for install_task, uninstall_task, item, install, install_version, uninstall in P
     code, output, lines, failed = live(uninstall_task, {**item, "state": "removed"})
     assert code != 0 and lines == [] and "removed" in output and item["kind"] in output, output
 
+GLOBAL_SCOOP = {"kind": "scoop-app", "name": "stub-app", "global": True}
+code, output, lines, failed = live("manifest:scoop:install", GLOBAL_SCOOP)
+assert code == 0 and lines == ["scoop install --global stub-app"], output
+code, output, lines, failed = live("manifest:scoop:install", {**GLOBAL_SCOOP, "version": "1.2.3"})
+assert code == 0 and lines == ["scoop install --global stub-app@1.2.3"], output
+code, output, lines, failed = live("manifest:scoop:uninstall", {**GLOBAL_SCOOP, "state": "absent"})
+assert code == 0 and lines == ["scoop uninstall --global stub-app"], output
+code, output, lines, failed = live("manifest:scoop:uninstall", {**GLOBAL_SCOOP, "name": "missing-app", "state": "absent"})
+assert code == 0 and lines == [] and failed == "", output
+code, output, lines, failed = live("manifest:scoop:install", {**GLOBAL_SCOOP, "global": False})
+assert code == 0 and lines == ["scoop install stub-app"], output
+
 for item in ({"kind": "scoop-bucket", "name": "main", "state": "absent"}, {"kind": "scoop-config", "key": "use_lessmsi", "value": "true", "state": "present"}):
     code, output, lines, failed = live("manifest:scoop:install", item)
     assert code != 0 and lines == [] and item["state"] in output and item["kind"] in output, output
@@ -98,7 +119,7 @@ for name in names:
     verb = "install" if name.endswith("-unix") else VERBS.get(name, "install")
     block = re.search(rf"^  manifests:{name}:{verb}:\n(.*?)(?=^  \S|\Z)", wrappers, re.M | re.S).group(1)
     assert "manifest:run" not in block, name
-    assert "manifest:dispatch" in block and "CALL:" in block, name
+    assert "manifest:dispatch" in block and "CALLS:" in block, name
     dry(f"manifests:{name}:{verb}")
     if name.endswith("-unix"):
         assert "platforms: [linux, darwin]" in manifest
