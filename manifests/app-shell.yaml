@@ -39,7 +39,7 @@ groups:
   # - { kind: scoop-app, name: gdm257/onin }
   - { kind: scoop-app, name: ztools }
   # - { kind: scoop-app, name: geekdesk }
-  - { kind: scoop-app, name: main/scoop-shim, state: absent }
+  - { kind: scoop-app, name: main/scoop-shim-zig, state: absent }
   - { kind: scoop-app, name: gdm257/command-wrapper }
   # - { kind: scoop-app, name: pueue }
   # - { kind: scoop-app, name: nirsoft/nircmd }

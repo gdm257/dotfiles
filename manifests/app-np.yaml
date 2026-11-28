@@ -1,23 +1,27 @@
 groups:
   fonts:
-  - { kind: scoop-app, name: LXGWWenKai }
-  - { kind: scoop-app, name: LXGWWenKaiMono }
-  - { kind: scoop-app, name: LXGWWenKaiScreenR }
-  # - { kind: scoop-app, name: MicrosoftYaHeiMono }
-  - { kind: scoop-app, name: SarasaGothic-ttc }
-  # - { kind: scoop-app, name: SarasaGothic-SC }
+  - { kind: scoop-app, name: LXGWWenKai, alternatives: [LXGWWenKaiScreen], state: absent }
+  - { kind: scoop-app, name: LXGWWenKaiScreen }
+  # - { kind: scoop-app, name: LXGWWenKaiScreenR, alternatives: [LXGWWenKaiScreen] }
+  - { kind: scoop-app, name: LXGWWenKaiMono, alternatives: [Maple-Mono-NF-CN], state: absent }
+  # - { kind: scoop-app, name: MicrosoftYaHeiMono, alternatives: [Maple-Mono-NF-CN] }
+  - { kind: scoop-app, name: SarasaGothic-ttc, alternatives: [Maple-Mono-NF-CN], state: absent }
+  # - { kind: scoop-app, name: SarasaGothic-SC, alternatives: [SarasaGothic-ttc] }
+  - { kind: scoop-app, name: Maple-Mono-NF-CN }
+  - { kind: scoop-app, name: CascadiaCode-NF-Mono, alternatives: [Maple-Mono-NF-CN, JetBrainsMono-NF], state: absent }
+  - { kind: scoop-app, name: JetBrainsMono-NF, alternatives: [Maple-Mono-NF-CN], state: absent }
+  - { kind: scoop-app, name: Hack-NF-Mono, alternatives: [JetBrainsMono-NF], state: absent }
+  - { kind: scoop-app, name: DejaVuSansMono-NF-Mono, alternatives: [Hack-NF-Mono], state: absent }
   - { kind: scoop-app, name: NerdFontsSymbolsOnly }
-  - { kind: scoop-app, name: DejaVuSansMono-NF-Mono }
-  - { kind: scoop-app, name: Hack-NF-Mono }
-  - { kind: scoop-app, name: JetBrainsMono-NF }
-  - { kind: scoop-app, name: CascadiaCode-NF-Mono }
   # - { kind: scoop-app, name: SourceCodePro-NF-Mono }
   # - { kind: scoop-app, name: MPlus-NF-Mono }
 
   path:
+  - { kind: scoop-app, name: gdm257/path-git }
   - { kind: scoop-app, name: gdm257/path-user-local }
-  - { kind: scoop-app, name: gdm257/path-globolize-user-scoop, elevated: true }
+  - { kind: scoop-app, name: gdm257/path-user-mise }
+  - { kind: scoop-app, name: gdm257/path-globolize-user-scoop, global: true, elevated: true }
 
 items:
-  - { group: fonts }
+  - { group: fonts, global: true, elevated: true }
   - { group: path }

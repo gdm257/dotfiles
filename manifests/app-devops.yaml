@@ -257,7 +257,6 @@ groups:
   package-manager:
   # - { kind: scoop-app, name: vfox }
   - { kind: scoop-app, name: main/mise }
-  - { kind: scoop-app, name: gdm257/path-user-mise }
   # - { kind: scoop-app, name: main/pixi }
 
   php:
@@ -285,7 +284,7 @@ groups:
   - { kind: scoop-app, name: die }
   - { kind: scoop-app, name: apktool }
   - { kind: scoop-app, name: ilspy }
-  # - { kind: scoop-app, name: dnspy }
+  # - { kind: scoop-app, name: dnspy, alternatives: [ilspy] }
 
   redis:
   - { kind: scoop-app, name: redis }

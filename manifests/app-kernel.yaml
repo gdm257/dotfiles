@@ -13,12 +13,12 @@ groups:
 
   driver:
   # - { kind: scoop-app, name: itunes-portable }
-  - { kind: scoop-app, name: i4 }
+  - { kind: scoop-app, name: i4, state: absent }
   # - { kind: scoop-app, name: i4tool }
   # - { kind: scoop-app, name: windows-application-driver }
   - { kind: scoop-app, name: snappy-driver-installer-origin }
-  - { kind: scoop-app, name: driverstoreexplorer }
-  - { kind: scoop-app, name: ddu }
+  - { kind: scoop-app, name: driverstoreexplorer, state: absent }
+  - { kind: scoop-app, name: ddu, state: absent }
   # - { kind: scoop-app, name: nvidia-geforce-experience }
   - { kind: scoop-app, name: gdm257/shortcut-aliworkbench }
   - { kind: scoop-app, name: gdm257/shortcut-cnprintclient }
@@ -87,7 +87,8 @@ groups:
 items:
   - { group: activation }
   - { group: boot, state: absent }
-  - { group: driver, state: absent }
+  - { group: oobe, state: absent }
+  - { group: driver }
   - { group: envvars }
   - { group: hardware, state: absent }
   - { group: os-info, state: absent }
