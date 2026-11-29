@@ -24,6 +24,8 @@ groups:
   # - { kind: scoop-app, name: HackBrowserData }
   # - { kind: scoop-app, name: geckodriver }
   # - { kind: scoop-app, name: chromedriver }
+  - { kind: scoop-app, name: main/obscura, alternatives: [moli] }
+  - { kind: scoop-app, name: gdm257/moli, alternatives: [obscura], state: absent }
 
   cert:
   - { kind: scoop-app, name: mkcert }
