@@ -40,6 +40,7 @@ endif
 call plug#begin()
 Plug 'wakatime/vim-wakatime'
 Plug 'itchyny/lightline.vim'
+Plug 'Aster89/vim-softwrap', {'branch': 'main'}
 Plug 'tpope/vim-vinegar'
 Plug 'tpope/vim-sensible'
 Plug 'tpope/vim-surround'
@@ -61,3 +62,4 @@ let g:mapleader = "\<space>"
 inoremap jj <Esc>
 inoremap jk <Esc>:w<CR>
 nnoremap <silent> <leader> :<c-u>WhichKey '<Space>'<CR>
+nnoremap <silent> <Space><Space> :SoftWrapShow<CR>
