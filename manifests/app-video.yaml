@@ -80,18 +80,24 @@ groups:
   video-player:
   # - { kind: scoop-app, name: streamlink }
   - { kind: scoop-app, name: mpv-handler }
-  - { kind: scoop-app, name: mpv.net-dw }
-  # - { kind: scoop-app, name: mpv-lazy }
-  # - { kind: scoop-app, name: mpv-lazy_hu3rror }
+  - { kind: scoop-app, name: mpv-lazy_hu3rror, alternatives: [mpv-yaozhi, nipaplay-reload], state: absent }
+  # - { kind: scoop-app, name: mpv-lazy, alternatives: [mpv-lazy_hu3rror] }
+  - { kind: scoop-app, name: mpv.net-dw, alternatives: [mpv-lazy_hu3rror], state: absent }
+  - { kind: scoop-app, name: gdm257/vestra-player, alternatives: [mpv-lazy_hu3rror], state: absent }
   # - { kind: scoop-app, name: gdm257/mpv-AnimeJaNai }
-  # - { kind: scoop-app, name: mpv-Portable }
-  # - { kind: scoop-app, name: "mpv.net implay mpv.net-cm mpv.net-dw" }
-  - { kind: scoop-app, name: potplayer }
-  # - { kind: scoop-app, name: kikoplay }
-  # - { kind: scoop-app, name: dandanplay }
+  # - { kind: scoop-app, name: mpv.net-cm, alternatives: [mpv.net-dw] }
+  - { kind: scoop-app, name: mpv-easy-player, alternatives: [mpv.net-dw], state: absent }
+  # - { kind: scoop-app, name: implay, alternatives: [mpv-easy-player] }
+  # - { kind: scoop-app, name: mpv.net, alternatives: [mpv-easy-player] }
+  # - { kind: scoop-app, name: mpv-Portable, alternatives: [mpv.net] }
+  - { kind: scoop-app, name: potplayer, alternatives: [mpv-lazy_hu3rror], state: absent }
   # - { kind: scoop-app, name: lavfilters }
   # - { kind: scoop-app, name: madvr }
   # - { kind: scoop-app, name: mpc-be }
+  - { kind: scoop-app, name: gdm257/mpv-yaozhi }
+  - { kind: scoop-app, name: gdm257/nipaplay-reload, alternatives: [gdm257/mpv-yaozhi], state: absent }
+  # - { kind: scoop-app, name: kikoplay, alternatives: [nipaplay-reload] }
+  # - { kind: scoop-app, name: dandanplay, alternatives: [nipaplay-reload] }
 
   video-processor:
   - { kind: scoop-app, name: mediainfo }
