@@ -55,8 +55,9 @@ groups:
   # - { kind: scoop-app, name: gdm257/md-preview }
   # - { kind: scoop-app, name: gdm257/inknote }
   # - { kind: scoop-app, name: gdm257/vividmark }
-  # - { kind: scoop-app, name: gdm257/markview }
-  - { kind: scoop-app, name: gdm257/open-markdown-lane }
+  # - { kind: scoop-app, name: gdm257/markview K}
+  - { kind: scoop-app, name: gdm257/open-markdown-lane, alternaives: [arcmd], state: absent }
+  - { kind: scoop-app, name: arcmd }
 
   note:
   # - { kind: scoop-app, name: zotero }
