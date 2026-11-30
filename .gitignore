@@ -22,6 +22,10 @@
 !/apps/scoop/persist/mousemaster
 !/apps/scoop/persist/mykeymap
 !/apps/scoop/persist/mykeymap-beta
+!/apps/scoop/persist/snowshot
+/apps/scoop/persist/snowshot/portable/assets
+/apps/scoop/persist/snowshot/portable/capture_history
+/apps/scoop/persist/snowshot/portable/pinned_windows_v2
 !/apps/scoop/persist/windinput
 /apps/scoop/persist/windinput/userdata/data
 /apps/scoop/persist/windinput/userdata/meta.toml
