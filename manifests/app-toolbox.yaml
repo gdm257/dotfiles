@@ -1,29 +1,29 @@
 groups:
   controller:
   # - { kind: scoop-app, name: joytokey }
-  - { kind: scoop-app, name: antimicrox }
-  - { kind: scoop-app, name: gdm257/gamepadstudio }
+  - { kind: scoop-app, name: antimicrox, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: gdm257/gamepadstudio, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   - { kind: scoop-app, name: gdm257/sickeaseoverlay }
   - { kind: scoop-app, name: gdm257/vomishield }
-  - { kind: scoop-app, name: gdm257/airi }
+  - { kind: scoop-app, name: gdm257/airi, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
 
   game-manager:
-  - { kind: scoop-app, name: ludusavi }
-  - { kind: scoop-app, name: playnite }
+  - { kind: scoop-app, name: ludusavi, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  - { kind: scoop-app, name: playnite, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: steam-rom-manager }
-  - { kind: scoop-app, name: gdm257/ReinaManager }
+  - { kind: scoop-app, name: gdm257/ReinaManager, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: gdm257/vnite }
   # - { kind: scoop-app, name: gdm257/WinDeckHelper }
   - { kind: scoop-app, name: thprac }
-  - { kind: scoop-app, name: steam }
-  - { kind: scoop-app, name: itch }
-  - { kind: scoop-app, name: gdm257/epic-games-launcher }
+  - { kind: scoop-app, name: steam, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  - { kind: scoop-app, name: itch, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  - { kind: scoop-app, name: gdm257/epic-games-launcher, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   - { kind: scoop-app, name: SGDBoop }
   # - { kind: scoop-app, name: steam-deck-tools }
   # - { kind: scoop-app, name: HeroicGameLauncher-Portable }
   # - { kind: scoop-app, name: EpicGamesLauncher-Portable }
   # - { kind: scoop-app, name: GOGGalaxy-Portable }
-  - { kind: scoop-app, name: gog-galaxy }
+  - { kind: scoop-app, name: gog-galaxy, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: watt-toolkit }
   # - { kind: scoop-app, name: snap-hutao }
   # - { kind: scoop-app, name: collapse }
@@ -39,7 +39,7 @@ groups:
   - { kind: scoop-app, name: lfs/galgame-ttloli-a001 }
 
   go:
-  - { kind: scoop-app, name: lizzieyzy }
+  - { kind: scoop-app, name: lizzieyzy, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   - { kind: scoop-app, name: katrain }
   # - { kind: scoop-app, name: ogatak }
   # - { kind: scoop-app, name: q5go }
@@ -49,11 +49,11 @@ groups:
   - { kind: scoop-app, name: leela-zero-network }
   - { kind: scoop-app, name: katago }
   - { kind: scoop-app, name: katago-tensorrt }
-  - { kind: scoop-app, name: ikatago }
+  - { kind: scoop-app, name: ikatago, state: absent }
 
   mod:
-  - { kind: scoop-app, name: mo2 }
-  - { kind: scoop-app, name: vortex }
+  - { kind: scoop-app, name: mo2, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
+  - { kind: scoop-app, name: vortex, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
 
   toolbox:
   - { kind: scoop-app, name: sysinternals, state: absent }

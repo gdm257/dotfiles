@@ -1,6 +1,6 @@
 groups:
   defender:
-  - { kind: scoop-app, name: gdm257/pyas }
+  - { kind: scoop-app, name: gdm257/pyas, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
 
   file-unlocker:
   - { kind: scoop-app, name: gdm257/deadlock }
@@ -27,18 +27,18 @@ groups:
   # - { kind: scoop-app, name: fleetctl }
   # - { kind: scoop-app, name: main/winsw }
   # - { kind: scoop-app, name: winsw-alpha }
-  - { kind: scoop-app, name: gdm257/winswctl }
-  - { kind: scoop-app, name: gdm257/winstctl }
+  - { kind: scoop-app, name: gdm257/winswctl, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: gdm257/winstctl, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: nssm }
   # - { kind: scoop-app, name: supervisord-go }
 
   time-tracker:
   # - { kind: scoop-app, name: activitywatch }
   # - { kind: scoop-app, name: activitywatch_chawyehsu }
-  - { kind: scoop-app, name: main/wakatime-cli }
+  - { kind: scoop-app, name: main/wakatime-cli, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: gdm257/wakatime }
   # - { kind: scoop-app, name: tai }
-  - { kind: scoop-app, name: gdm257/patina }
+  - { kind: scoop-app, name: gdm257/patina, labels: [dotfiles.gdm.us.ci/data-source=webdav] }
 
   watch:
   # - { kind: scoop-app, name: watch }

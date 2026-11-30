@@ -7,14 +7,14 @@ groups:
   # - { kind: scoop-app, name: jmeter }
   # - { kind: scoop-app, name: ali }
   # - { kind: scoop-app, name: packetsender }
-  - { kind: scoop-app, name: postman }
-  - { kind: scoop-app, name: bruno }
+  - { kind: scoop-app, name: postman, labels: [dotfiles.gdm.us.ci/data-source=git] }
+  - { kind: scoop-app, name: bruno, labels: [dotfiles.gdm.us.ci/data-source=git] }
   # - { kind: scoop-app, name: hoppscotch }
   # - { kind: scoop-app, name: keploy }
 
   browser:
-  - { kind: scoop-app, name: catsxp }
-  - { kind: scoop-app, name: centbrowser }
+  - { kind: scoop-app, name: catsxp, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
+  - { kind: scoop-app, name: centbrowser, alternatives: [catsxp], state: absent }
   # - { kind: scoop-app, name: gdm257/chrome-plus }
   # - { kind: scoop-app, name: chromium }
   # - { kind: scoop-app, name: brave }
@@ -32,19 +32,19 @@ groups:
 
   chatgpt:
   # - { kind: scoop-app, name: chatgpt }
-  - { kind: scoop-app, name: gdm257/cherry-studio-v1 }
+  - { kind: scoop-app, name: gdm257/cherry-studio-v1, labels: [dotfiles.gdm.us.ci/data-source=s3] }
   # - { kind: scoop-app, name: chatwise }
   # - { kind: scoop-app, name: chatgpt-next-web }
   # - { kind: scoop-app, name: binggpt-portable }
   # - { kind: scoop-app, name: chatbox }
   # - { kind: scoop-app, name: ChatALL-Portable }
-  - { kind: scoop-app, name: main/aichat }
+  - { kind: scoop-app, name: main/aichat, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: mcp-linker }
   # - { kind: scoop-app, name: rivet }
 
   curl:
   # - { kind: scoop-app, name: hurl }
-  - { kind: scoop-app, name: xh}
+  - { kind: scoop-app, name: xh }
   # - { kind: scoop-app, name: curlie }
   # - { kind: scoop-app, name: curl, alternatives: [windows-curl] }
   - { kind: scoop-app, name: wget, deps: [main/cacert] }
@@ -67,11 +67,11 @@ groups:
   # - { kind: scoop-app, name: coredns }
 
   im:
-  - { kind: scoop-app, name: telegram }
+  - { kind: scoop-app, name: telegram, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: discord }
-  - { kind: scoop-app, name: wechat }
-  - { kind: scoop-app, name: wecom }
-  - { kind: scoop-app, name: qq-nt }
+  - { kind: scoop-app, name: wechat, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  - { kind: scoop-app, name: wecom, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  - { kind: scoop-app, name: qq-nt, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: cleanmywechat }
   # - { kind: scoop-app, name: wechat_ScoopInstaller }
   # - { kind: scoop-app, name: wechat_akirco }
@@ -79,7 +79,7 @@ groups:
   # - { kind: scoop-app, name: pywxdump }
   # - { kind: scoop-app, name: memotrace }
   # - { kind: scoop-app, name: WeChatMsg }
-  - { kind: scoop-app, name: element, state: absent }
+  - { kind: scoop-app, name: element, labels: [dotfiles.gdm.us.ci/data-source=xaas], state: absent }
   # - { kind: scoop-app, name: gomuks }
   # - { kind: scoop-app, name: pidgin }
 
@@ -103,7 +103,7 @@ groups:
   # - { kind: scoop-app, name: tutanota }
 
   network:
-  - { kind: scoop-app, name: gns3 }
+  - { kind: scoop-app, name: gns3, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   # - { kind: scoop-app, name: dug }
   # - { kind: scoop-app, name: zpscan }
   # - { kind: scoop-app, name: teleport }
@@ -116,16 +116,16 @@ groups:
   - { kind: scoop-app, name: main/oauth2c }
 
   packet:
-  - { kind: scoop-app, name: gdm257/whistle }
-  - { kind: scoop-app, name: proxypin }
-  - { kind: scoop-app, name: gdm257/proxycrab }
   - { kind: scoop-app, name: wireshark }
+  - { kind: scoop-app, name: tproxy }
+  - { kind: scoop-app, name: gdm257/whistle, alternatives: [gdm257/proxycrab], state: absent }
+  - { kind: scoop-app, name: proxypin, alternatives: [whistle], state: absent }
+  - { kind: scoop-app, name: gdm257/proxycrab }
   # - { kind: scoop-app, name: charles }
   # - { kind: scoop-app, name: termshark }
   # - { kind: scoop-app, name: fiddler }
   # - { kind: scoop-app, name: mitmproxy }
   # - { kind: scoop-app, name: trafficmonitor }
-  - { kind: scoop-app, name: tproxy }
 
   ping:
   - { kind: scoop-app, name: gping }
@@ -150,7 +150,7 @@ groups:
   # - { kind: scoop-app, name: clash-for-windows-portable }
   # - { kind: scoop-app, name: clashweb }
   # - { kind: scoop-app, name: clashy }
-  - { kind: scoop-app, name: clash-party }
+  - { kind: scoop-app, name: clash-party, labels: [dotfiles.gdm.us.ci/data-source=webdav] }
   # - { kind: scoop-app, name: mihomo-party }
   # - { kind: scoop-app, name: clash-verge-rev_chawyehsu }
   # - { kind: scoop-app, name: clash-nyanpasu }
@@ -182,7 +182,7 @@ groups:
 
   remote:
   - { kind: scoop-app, name: gdm257/moonlight }
-  - { kind: scoop-app, name: sunshine }
+  - { kind: scoop-app, name: sunshine, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   - { kind: scoop-app, name: gdm257/shortcut-uuremote }
   # - { kind: scoop-app, name: tencent-meeting }
   # - { kind: scoop-app, name: remoteapptool }
@@ -195,7 +195,7 @@ groups:
   # - { kind: scoop-app, name: wakemeonlan }
 
   reverse-proxy:
-  - { kind: scoop-app, name: traefik }
+  - { kind: scoop-app, name: traefik, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: gdm257/zoraxy }
   - { kind: scoop-app, name: gdm257/whoami }
   # - { kind: scoop-app, name: lego }
@@ -224,11 +224,11 @@ groups:
 
   tunnel:
   # - { kind: scoop-app, name: chisel }
-  - { kind: scoop-app, name: main/cloudflared }
-  - { kind: scoop-app, name: gdm257/ddnsto }
+  - { kind: scoop-app, name: main/cloudflared, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  - { kind: scoop-app, name: gdm257/ddnsto, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: frp }
   # - { kind: scoop-app, name: gdm257/frpmgr }
-  - { kind: scoop-app, name: frpc-desktop }
+  - { kind: scoop-app, name: frpc-desktop, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: nps-server }
   # - { kind: scoop-app, name: nps-client }
   # - { kind: scoop-app, name: rathole }

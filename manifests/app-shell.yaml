@@ -22,10 +22,10 @@ groups:
   # - { kind: scoop-app, name: keymousego }
   # - { kind: scoop-app, name: kanata }
   # - { kind: scoop-app, name: kanata-tray }
-  - { kind: scoop-app, name: gdm257/mykeymap }
+  - { kind: scoop-app, name: gdm257/mykeymap, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: gdm257/mousemaster }
-  - { kind: scoop-app, name: gdm257/keysteer }
-  - { kind: scoop-app, name: gdm257/starpie, state: absent }
+  - { kind: scoop-app, name: gdm257/keysteer, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: gdm257/starpie, labels: [dotfiles.gdm.us.ci/data-source=dotfiles], state: absent }
   # - { kind: scoop-app, name: komokana }
 
   launcher:
@@ -37,7 +37,7 @@ groups:
   - { kind: scoop-app, name: locale-emulator }
   # - { kind: scoop-app, name: locale-remulator }
   # - { kind: scoop-app, name: gdm257/onin }
-  - { kind: scoop-app, name: ztools }
+  - { kind: scoop-app, name: ztools, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: geekdesk }
   - { kind: scoop-app, name: main/scoop-shim-zig, state: absent }
   - { kind: scoop-app, name: gdm257/command-wrapper }
@@ -47,7 +47,7 @@ groups:
   # - { kind: scoop-app, name: hyperfine }
 
   shell:
-  - { kind: scoop-app, name: powershell }
+  - { kind: scoop-app, name: powershell, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
 
   sudo:
   # - { kind: scoop-app, name: sudo }
@@ -55,8 +55,8 @@ groups:
 
   ssh-client:
   # - { kind: scoop-app, name: putty }
-  - { kind: scoop-app, name: openssh }
-  - { kind: scoop-app, name: opkssh }
+  - { kind: scoop-app, name: openssh, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: opkssh, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: mosh-client }
   - { kind: scoop-app, name: main/charm-gum }
   - { kind: scoop-app, name: chafa }
@@ -66,10 +66,10 @@ groups:
   # - { kind: scoop-app, name: xpipe }
   # - { kind: scoop-app, name: mobaxterm }
   # - { kind: scoop-app, name: gdm257/leepanel, alternatives: [voltius] }
-  - { kind: scoop-app, name: gdm257/voltius }
+  - { kind: scoop-app, name: gdm257/voltius, labels: [dotfiles.gdm.us.ci/data-source=s3] }
 
   terminal-emulator:
-  - { kind: scoop-app, name: windows-terminal }
+  - { kind: scoop-app, name: windows-terminal, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: rio }
   # - { kind: scoop-app, name: wezterm }
   # - { kind: scoop-app, name: ttyd }
@@ -86,13 +86,13 @@ groups:
   # - { kind: scoop-app, name: tgpt }
   # - { kind: scoop-app, name: sgpt }
   # - { kind: scoop-app, name: psfzf }
-  - { kind: scoop-app, name: starship }
+  - { kind: scoop-app, name: starship, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: oh-my-posh }
   # - { kind: scoop-app, name: clink }
   # - { kind: scoop-app, name: clink-portable }
   # - { kind: scoop-app, name: genact }
   # - { kind: scoop-app, name: zellij }
-  - { kind: scoop-app, name: main/powershelleditorservices }
+  - { kind: scoop-app, name: main/powershelleditorservices, state: absent }
   # - { kind: scoop-app, name: PSWinUtil }
 
   x11:

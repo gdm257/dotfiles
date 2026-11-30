@@ -5,16 +5,17 @@ groups:
   # - { kind: scoop-app, name: bbdown-beta }
   # - { kind: scoop-app, name: bbdown }
   # - { kind: scoop-app, name: downkyi }
-  - { kind: scoop-app, name: gdm257/fav }
+  # - { kind: scoop-app, name: gdm257/bili-sync }
+  # - { kind: scoop-app, name: gdm257/fav }
 
   bt:
-  - { kind: scoop-app, name: qbittorrent-enhanced }
+  - { kind: scoop-app, name: qbittorrent-enhanced, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   - { kind: scoop-app, name: gdm257/qbbanhelper }
   - { kind: scoop-app, name: peerbanhelper }
   # - { kind: scoop-app, name: qbittorrent-portable }
 
   cloud-storage:
-  - { kind: scoop-app, name: rclone }
+  - { kind: scoop-app, name: rclone, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   - { kind: scoop-app, name: rclone-browser }
   # - { kind: scoop-app, name: rclone-ui }
   - { kind: scoop-app, name: gdm257/clouddrive2 }
@@ -27,7 +28,7 @@ groups:
   - { kind: scoop-app, name: gdm257/115chrome }
   # - { kind: scoop-app, name: BaiduNetdisk }
   # - { kind: scoop-app, name: openlist }
-  - { kind: scoop-app, name: openlist-desktop }
+  - { kind: scoop-app, name: openlist-desktop, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: alist-helper }
   # - { kind: scoop-app, name: hfs }
   # - { kind: scoop-app, name: sftpgo }
@@ -57,7 +58,7 @@ groups:
   - { kind: scoop-app, name: scoop-search }
   - { kind: scoop-app, name: gdm257/scoop-checkver }
   # - { kind: scoop-app, name: ss }
-  - { kind: scoop-app, name: winget }
+  - { kind: scoop-app, name: winget, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: winget-preview }
   # - { kind: scoop-app, name: wingetcreate }
   # - { kind: scoop-app, name: wingetui }

@@ -2,7 +2,7 @@ groups:
   k8s:
   - { kind: scoop-app, name: kompose }
   # - { kind: scoop-app, name: kustomize }
-  - { kind: scoop-app, name: helm }
+  - { kind: scoop-app, name: helm, labels: [dotfiles.gdm.us.ci/data-source=git] }
   - { kind: scoop-app, name: helmfile }
   # - { kind: scoop-app, name: kcl }
   # - { kind: scoop-app, name: autok3s }
@@ -18,7 +18,7 @@ groups:
   # - { kind: scoop-app, name: seabird }
   - { kind: scoop-app, name: kdash }
   - { kind: scoop-app, name: k9s }
-  - { kind: scoop-app, name: kubectl }
+  - { kind: scoop-app, name: kubectl, labels: [dotfiles.gdm.us.ci/data-source=git] }
   - { kind: scoop-app, name: krew }
   - { kind: scoop-app, name: kubens }
   - { kind: scoop-app, name: kubectx }
@@ -42,7 +42,7 @@ groups:
   # - { kind: scoop-app, name: sandboxie-plus-np }
 
   docker:
-  - { kind: scoop-app, name: docker }
+  - { kind: scoop-app, name: docker, labels: [dotfiles.gdm.us.ci/data-source=git] }
   # - { kind: scoop-app, name: docker-compose }
   # - { kind: scoop-app, name: lazydocker, alternatives: [lazywslc] }
   - { kind: scoop-app, name: gdm257/lazywslc }
@@ -86,8 +86,8 @@ groups:
   - { kind: scoop-app, name: onscripter-ru }
 
   image-builder:
-  - { kind: scoop-app, name: nixpacks }
-  - { kind: scoop-app, name: packer }
+  - { kind: scoop-app, name: nixpacks, labels: [dotfiles.gdm.us.ci/data-source=git] }
+  - { kind: scoop-app, name: packer, labels: [dotfiles.gdm.us.ci/data-source=git] }
   - { kind: scoop-app, name: devpod }
 
   pe:

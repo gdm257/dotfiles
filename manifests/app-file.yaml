@@ -5,7 +5,7 @@ groups:
   - { kind: scoop-app, name: main/nanazip }
   # - { kind: scoop-app, name: nanazip_DoveBoy }
   # - { kind: scoop-app, name: bandizip6 }
-  - { kind: scoop-app, name: winrar }
+  - { kind: scoop-app, name: winrar, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: dark }
   - { kind: scoop-app, name: lessmsi }
   - { kind: scoop-app, name: wixtoolset }
@@ -45,8 +45,8 @@ groups:
   encrypt:
   # - { kind: scoop-app, name: gpg }
   # - { kind: scoop-app, name: gpg4win }
-  - { kind: scoop-app, name: age }
-  - { kind: scoop-app, name: enc }
+  - { kind: scoop-app, name: age, labels: [dotfiles.gdm.us.ci/data-source=git] }
+  - { kind: scoop-app, name: enc, labels: [dotfiles.gdm.us.ci/data-source=git] }
   # - { kind: scoop-app, name: vault }
   # - { kind: scoop-app, name: dirhash }
   # - { kind: scoop-app, name: keeweb }
@@ -57,8 +57,8 @@ groups:
   # - { kind: scoop-app, name: keepass-plugin-keepasshttp }
   # - { kind: scoop-app, name: keepass-plugin-keepassnatmsg }
   # - { kind: scoop-app, name: keepass-plugin-keeagent }
-  - { kind: scoop-app, name: bitwarden }
-  - { kind: scoop-app, name: bitwarden-cli }
+  - { kind: scoop-app, name: bitwarden, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  - { kind: scoop-app, name: bitwarden-cli, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: authme }
   # - { kind: scoop-app, name: infisical }
   # - { kind: scoop-app, name: restic }
@@ -67,7 +67,7 @@ groups:
   # - { kind: scoop-app, name: backrest }
   # - { kind: scoop-app, name: redu }
   # - { kind: scoop-app, name: duplicati }
-  - { kind: scoop-app, name: kopiaui }
+  - { kind: scoop-app, name: kopiaui, labels: [dotfiles.gdm.us.ci/data-source=webdav] }
   # - { kind: scoop-app, name: cryptomator }
   # - { kind: scoop-app, name: VeraCrypt-Portable }
   - { kind: scoop-app, name: VeraCryptPortable }
@@ -81,8 +81,8 @@ groups:
   - { kind: scoop-app, name: dust }
   # - { kind: scoop-app, name: duf }
   # - { kind: scoop-app, name: tre-command }
-  - { kind: scoop-app, name: zoxide }
-  - { kind: scoop-app, name: yazi }
+  - { kind: scoop-app, name: zoxide, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: yazi, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: superfile }
   # - { kind: scoop-app, name: broot }
   # - { kind: scoop-app, name: lf }
@@ -91,7 +91,7 @@ groups:
   # - { kind: scoop-app, name: squirreldisk }
   # - { kind: scoop-app, name: tagspaces }
   # - { kind: scoop-app, name: gdm257/tagstudio }
-  - { kind: scoop-app, name: doublecmd }
+  - { kind: scoop-app, name: doublecmd, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: freecommander }
   # - { kind: scoop-app, name: xplorer }
   # - { kind: scoop-app, name: onecommander }

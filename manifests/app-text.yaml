@@ -1,6 +1,6 @@
 groups:
   accounting:
-  - { kind: scoop-app, name: gnucash }
+  - { kind: scoop-app, name: gnucash, labels: [dotfiles.gdm.us.ci/data-source=git] }
   # - { kind: scoop-app, name: moneymanagerex }
 
   book:
@@ -16,8 +16,8 @@ groups:
   # - { kind: scoop-app, name: clipboard }
 
   dict:
-  - { kind: scoop-app, name: eudic }
-  - { kind: scoop-app, name: gdm257/awesome-dict }
+  - { kind: scoop-app, name: eudic, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
+  - { kind: scoop-app, name: gdm257/awesome-dict, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   # - { kind: scoop-app, name: ting-en }
   # - { kind: scoop-app, name: anki }
   # - { kind: scoop-app, name: goldendict-ng }
@@ -33,7 +33,7 @@ groups:
 
   ime:
   # - { kind: scoop-app, name: imewlconverter }
-  - { kind: scoop-app, name: gdm257/windinput }
+  - { kind: scoop-app, name: gdm257/windinput, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
 
   json:
   # - { kind: scoop-app, name: fx }
@@ -62,14 +62,14 @@ groups:
   note:
   # - { kind: scoop-app, name: zotero }
   # - { kind: scoop-app, name: anytype }
-  - { kind: scoop-app, name: obsidian }
+  - { kind: scoop-app, name: obsidian, labels: [dotfiles.gdm.us.ci/data-source=git] }
   # - { kind: scoop-app, name: tolaria }
   # - { kind: scoop-app, name: siyuan }
   # - { kind: scoop-app, name: focalboard }
   # - { kind: scoop-app, name: appflowy }
   # - { kind: scoop-app, name: speedynote }
   # - { kind: scoop-app, name: bookxnote }
-  - { kind: scoop-app, name: BookXNotePro }
+  - { kind: scoop-app, name: BookXNotePro, labels: [dotfiles.gdm.us.ci/data-source=webdav] }
   # - { kind: scoop-app, name: xournalpp }
   # - { kind: scoop-app, name: rendevoz }
   # - { kind: scoop-app, name: logseq }
@@ -115,7 +115,7 @@ groups:
   # - { kind: scoop-app, name: raindrop.io }
 
   rss:
-  - { kind: scoop-app, name: rssguard }
+  - { kind: scoop-app, name: rssguard, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: fluent-reader }
 
   spreadsheet:
@@ -150,7 +150,7 @@ groups:
   text-editor:
   # - { kind: scoop-app, name: zed, alternatives: [gvim] }
   # - { kind: scoop-app, name: zed-opengl }
-  - { kind: scoop-app, name: vim, hold: true }
+  - { kind: scoop-app, name: vim, hold: true, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: vimtutor }
   # - { kind: scoop-app, name: neovim, optional-deps: [main/tree-sitter], alternatives: [vim] }
   # - { kind: scoop-app, name: neovide, alternatives: [zed] }

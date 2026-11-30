@@ -1,7 +1,7 @@
 groups:
   ai-gateway:
   # - { kind: scoop-app, name: gdm257/octopus }
-  - { kind: scoop-app, name: gdm257/octopus-257 }
+  - { kind: scoop-app, name: gdm257/octopus-257, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: main/cliproxyapi }
   # - { kind: scoop-app, name: gdm257/cpa-manager-plus }
   # - { kind: scoop-app, name: cc-switch }
@@ -10,11 +10,12 @@ groups:
   - { kind: scoop-app, name: llmfit }
 
   algorithm:
-  - { kind: scoop-app, name: openmodelica}
-  - { kind: scoop-app, name: scilab}
+  - { kind: scoop-app, name: openmodelica }
+  - { kind: scoop-app, name: scilab }
+  - { kind: scoop-app, name: geogebra }
 
   auth:
-  - { kind: scoop-app, name: ldap-admin}
+  - { kind: scoop-app, name: ldap-admin }
 
   bash:
   - { kind: scoop-app, name: shellcheck }
@@ -54,8 +55,8 @@ groups:
   - { kind: scoop-app, name: gdm257/stack }
 
   macro:
-  - { kind: scoop-app, name: AutoHotkey-Portable_ACooper81}
-  - { kind: scoop-app, name: AutoHotkey2-Portable}
+  - { kind: scoop-app, name: AutoHotkey-Portable_ACooper81 }
+  - { kind: scoop-app, name: AutoHotkey2-Portable }
 
   mongodb:
   - { kind: scoop-app, name: mongodb }
@@ -80,7 +81,7 @@ groups:
   # - { kind: scoop-app, name: picoclaw }
   # - { kind: scoop-app, name: gdm257/open-pencil }
   # - { kind: scoop-app, name: gdm257/open-codesign }
-  - { kind: scoop-app, name: gdm257/codeg, alternatives: [deepseek-harness], state: absent }
+  - { kind: scoop-app, name: gdm257/codeg, labels: [dotfiles.gdm.us.ci/data-source=webdav], alternatives: [deepseek-harness], state: absent }
   # - { kind: scoop-app, name: gdm257/codeg-257 }
   # - { kind: scoop-app, name: gdm257/mindfs }
   # - { kind: scoop-app, name: gdm257/aionui }
@@ -90,15 +91,15 @@ groups:
   # - { kind: scoop-app, name: gdm257/vibe-around }
   # - { kind: scoop-app, name: gdm257/deepchat }
   # - { kind: scoop-app, name: gdm257/harnss }
-  - { kind: scoop-app, name: deepseek-harness }
+  - { kind: scoop-app, name: deepseek-harness, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: opencode-desktop }
   # - { kind: scoop-app, name: gdm257/claude-code-haha }
   # - { kind: scoop-app, name: gdm257/opencode-worktree }
   # - { kind: scoop-app, name: gdm257/ocx }
   # - { kind: scoop-app, name: gdm257/memorph }
-  - { kind: scoop-app, name: gdm257/skillshare }
+  - { kind: scoop-app, name: gdm257/skillshare, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: gdm257/rulesync }
-  - { kind: scoop-app, name: gdm257/rulesync-257 }
+  - { kind: scoop-app, name: gdm257/rulesync-257, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: gdm257/iii }
   # - { kind: scoop-app, name: idea-portable }
   # - { kind: scoop-app, name: imhex }
@@ -144,12 +145,12 @@ groups:
   - { kind: scoop-app, name: llvm }
 
   git:
-  - { kind: scoop-app, name: jj }
+  - { kind: scoop-app, name: jj, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   - { kind: scoop-app, name: jjui }
   # - { kind: scoop-app, name: vizjj }
   - { kind: scoop-app, name: gdm257/gg }
   # - { kind: scoop-app, name: lazyjj }
-  - { kind: scoop-app, name: git }
+  - { kind: scoop-app, name: git, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   - { kind: scoop-app, name: gdm257/path-git }
   # - { kind: scoop-app, name: bit }
   - { kind: scoop-app, name: main/worktrunk }
@@ -161,8 +162,8 @@ groups:
   # - { kind: scoop-app, name: git-branchless }
   # - { kind: scoop-app, name: gitbutler }
   # - { kind: scoop-app, name: git-town }
-  - { kind: scoop-app, name: git-lfs }
-  - { kind: scoop-app, name: lfs-dal }
+  - { kind: scoop-app, name: git-lfs, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
+  - { kind: scoop-app, name: lfs-dal, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   - { kind: scoop-app, name: git-credential-manager }
   # - { kind: scoop-app, name: git-credential-oauth }
   - { kind: scoop-app, name: gdm257/git-ssh-sign }
@@ -176,7 +177,7 @@ groups:
   # - { kind: scoop-app, name: gitea }
   - { kind: scoop-app, name: act }
   # - { kind: scoop-app, name: hub }
-  - { kind: scoop-app, name: gh }
+  - { kind: scoop-app, name: gh, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: ghq }
   # - { kind: scoop-app, name: lepton }
   # - { kind: scoop-app, name: glab }
@@ -256,7 +257,7 @@ groups:
 
   package-manager:
   # - { kind: scoop-app, name: vfox }
-  - { kind: scoop-app, name: main/mise }
+  - { kind: scoop-app, name: main/mise, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: main/pixi }
 
   php:

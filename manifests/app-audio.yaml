@@ -1,13 +1,13 @@
 groups:
   audio-editor:
   - { kind: scoop-app, name: audacity }
-  - { kind: scoop-app, name: gdm257/soundcraft }
+  - { kind: scoop-app, name: gdm257/soundcraft, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
 
   black-midi-sheet:
   - { kind: scoop-app, name: domino }
 
   daw:
-  - { kind: scoop-app, name: reaper}
+  - { kind: scoop-app, name: reaper, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: gdm257/zrythm }
   # - { kind: scoop-app, name: lmms }
 
@@ -18,7 +18,7 @@ groups:
   - { kind: scoop-app, name: hydrogen }
 
   music-player:
-  - { kind: scoop-app, name: aimp }
+  - { kind: scoop-app, name: aimp, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: "foobar2000 foobar2000-encoders foobar2000-foobox-en-pack" }
   # - { kind: scoop-app, name: foobar2000-asion-cn-plus }
   # - { kind: scoop-app, name: musicbee }
@@ -33,7 +33,7 @@ groups:
   # - { kind: scoop-app, name: eac }
   # - { kind: scoop-app, name: picard }
   # - { kind: scoop-app, name: balabolka }
-  - { kind: scoop-app, name: lfs/awesome-sf }
+  - { kind: scoop-app, name: lfs/awesome-sf, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   # - { kind: scoop-app, name: fluidsynth }
   - { kind: scoop-app, name: gdm257/kiva }
   - { kind: scoop-app, name: gdm257/zenith }
@@ -45,7 +45,7 @@ groups:
 
   music-sheet:
   - { kind: scoop-app, name: gdm257/awesome-scores }
-  - { kind: scoop-app, name: musescore }
+  - { kind: scoop-app, name: musescore, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   # - { kind: scoop-app, name: helio }
   # - { kind: scoop-app, name: lilypond }
   # - { kind: scoop-app, name: everyone-piano }
@@ -63,8 +63,8 @@ groups:
   # - { kind: scoop-app, name: navidrome }
 
   osu:
-  - { kind: scoop-app, name: osulazer }
-  - { kind: scoop-app, name: collection-manager }
+  - { kind: scoop-app, name: osulazer, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
+  - { kind: scoop-app, name: collection-manager, labels: [dotfiles.gdm.us.ci/data-source=git] }
   # - { kind: scoop-app, name: osuplayer }
   # - { kind: scoop-app, name: danser-go }
   # - { kind: scoop-app, name: rewind }
@@ -77,8 +77,8 @@ groups:
   - { kind: scoop-app, name: gdm257/micyou }
 
   soundfont-maker:
-  - { kind: scoop-app, name: gdm257/viena }
-  - { kind: scoop-app, name: gdm257/polyphone }
+  - { kind: scoop-app, name: gdm257/viena, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
+  - { kind: scoop-app, name: gdm257/polyphone, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
 
   transcription:
   - { kind: scoop-app, name: gdm257/keyfinder }
@@ -89,8 +89,8 @@ groups:
   # - { kind: scoop-app, name: Buzz_dodorz }
 
   vocaloid:
-  - { kind: scoop-app, name: openutau }
-  - { kind: scoop-app, name: utsu }
+  - { kind: scoop-app, name: openutau, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
+  - { kind: scoop-app, name: utsu, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
 
 items:
   - { group: osu }
