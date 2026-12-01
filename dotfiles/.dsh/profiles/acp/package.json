@@ -1,0 +1,16 @@
+{
+  "name": "dsh-profile-acp",
+  "private": true,
+  "dependencies": {
+    "@dingyi222666/dsh-wakatime": "^0.2.10"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-acp-app",
+        "@dingyi222666/dsh-wakatime"
+      ]
+    }
+  }
+}

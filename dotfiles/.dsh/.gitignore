@@ -1,0 +1,25 @@
+# secrets
+.credentials.yaml
+.anonymous-user-id
+
+# runtime state
+sessions/
+storages/
+im/
+dsh-runtimes/
+office-kit/
+speech-to-text/
+cc-ecosystem-state.json
+
+# installed plugins (reinstallable)
+plugins/
+
+# per-profile runtime
+node_modules/
+.plugin-manager/
+.dsh-market/
+
+# integration local data
+integrations/**/group-history.sqlite*
+integrations/**/group-files/
+integrations/**/bots/*/state.json
