@@ -1,0 +1,88 @@
+approval_policy = "on-request"
+approvals_reviewer = "auto_review"
+default_permissions = "rulesync"
+disable_response_storage = true
+hide_agent_reasoning = false
+log_dir = "~/.codex/log"
+model = "gpt-5.6-luna"
+model_auto_compact_token_limit = 140000
+model_auto_compact_token_limit_scope = "total"
+model_provider = "custom"
+model_reasoning_effort = "medium"
+project_doc_fallback_filenames = ["CLAUDE.md"]
+project_root_markers = [
+    ".git",
+    ".jj",
+    ".svn",
+]
+
+[analytics]
+enabled = false
+
+[desktop]
+ambient-suggestions-enabled = false
+appearanceDarkCodeThemeId = "monokai"
+conversationDetailMode = "STEPS_COMMANDS"
+git-pull-request-merge-method = "squash"
+git-show-sidebar-pr-icons = true
+reviewDelivery = "detached"
+selected-avatar-id = "fireball"
+show-context-window-usage = true
+worktree-keep-count = 30
+
+[features]
+goals = true
+hooks = true
+memories = false
+
+[mcp_servers.semble]
+args = [
+    "--from",
+    "semble[mcp]",
+    "semble",
+]
+command = "uvx"
+
+[memories]
+generate_memories = false
+use_memories = false
+
+[model_providers.custom]
+base_url = "http://localhost:8080/v1"
+name = "custom"
+request_max_retries = 3
+requires_openai_auth = true
+stream_idle_timeout_ms = 91000
+stream_max_retries = 3
+websocket_connect_timeout_ms = 15000
+wire_api = "responses"
+
+[permissions.common]
+description = "common permissions profile"
+extends = ":workspace"
+
+[permissions.common.network]
+allow_local_binding = true
+allow_upstream_proxy = true
+enabled = true
+mode = "full"
+
+[permissions.rulesync]
+extends = ":workspace"
+
+[permissions.rulesync.filesystem]
+":minimal" = "read"
+glob_scan_max_depth = 8
+
+[permissions.rulesync.filesystem.":workspace_roots"]
+".git/**" = "write"
+
+[permissions.rulesync.network]
+enabled = true
+
+[plugins."codex-cli-wakatime@wakatime"]
+enabled = true
+
+[tui.model_availability_nux]
+"gpt-5.5" = 1
+"gpt-5.6-sol" = 2
