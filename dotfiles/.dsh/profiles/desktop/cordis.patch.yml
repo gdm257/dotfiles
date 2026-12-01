@@ -146,3 +146,7 @@
   disabled: true
 - id: cc-skills
   disabled: true
+- id: better-sidebar
+  name: dsh-better-sidebar
+  config:
+    mobileNoAutoOpen: false

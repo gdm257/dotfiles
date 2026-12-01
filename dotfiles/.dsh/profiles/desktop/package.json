@@ -5,15 +5,15 @@
     "@dingyi222666/dsh-wakatime": "0.2.10",
     "@gdm257/dsh-browser-use-playwright-bundle": "github:gdm257/cc-plugins#path:plugins/dsh-browser-use-playwright-bundle",
     "@gdm257/dsh-cc-prompt": "github:gdm257/cc-plugins#path:plugins/dsh-cc-prompt",
-    "@jiyr0119/dsh-workspace-explorer": "0.10.0",
+    "@jiyr0119/dsh-workspace-explorer": "0.18.0",
     "@xmanrui/dsh-im": "5.10.0",
-    "dsh-better-edit": "1.2.5",
-    "dsh-better-sidebar": "0.32.1",
-    "dsh-cc-ecosystem": "0.7.1",
+    "dsh-better-edit": "1.3.1",
+    "dsh-better-sidebar": "0.33.0",
+    "dsh-cc-ecosystem": "0.7.2",
     "dsh-lantern": "0.1.5",
-    "dsh-notify-me": "1.21.4",
+    "dsh-notify-me": "1.28.5",
     "dsh-token-total": "1.1.6",
-    "dshmarket": "1.73.21"
+    "dshmarket": "1.85.1"
   },
   "dsh": {
     "profile": {
@@ -25,18 +25,18 @@
         "@deepseek-ai/dsh-experimental-auto-review",
         "@deepseek-ai/dsh-experimental-forge-bundle",
         "@deepseek-ai/dsh-experimental-inspector-profile",
-        "dshmarket",
-        "dsh-better-sidebar",
         "@xmanrui/dsh-im",
         "dsh-lantern",
-        "@jiyr0119/dsh-workspace-explorer",
         "@dingyi222666/dsh-wakatime",
         "dsh-token-total",
-        "dsh-notify-me",
-        "dsh-better-edit",
         "@gdm257/dsh-cc-prompt",
-        "@gdm257/dsh-browser-use-playwright-bundle",
-        "dsh-cc-ecosystem"
+        "dsh-better-sidebar",
+        "dsh-notify-me",
+        "dshmarket",
+        "dsh-cc-ecosystem",
+        "@jiyr0119/dsh-workspace-explorer",
+        "dsh-better-edit",
+        "@gdm257/dsh-browser-use-playwright-bundle"
       ]
     }
   }
