@@ -61,6 +61,11 @@
 /dotfiles/.config/opencode/plugins
 
 /libraries/*
+!/libraries/Documents
+/libraries/Documents/*
+!/libraries/Documents/PowerShell
+/libraries/Documents/PowerShell/ConsoleHost_history.txt
+!/libraries/Documents/WindowsPowerShell
 
 !/private
 
