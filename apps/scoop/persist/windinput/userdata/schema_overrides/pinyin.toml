@@ -1,2 +1,8 @@
+[engine.aux_code]
+enabled = true
+
+[engine.pinyin.english_merge]
+enable = true
+
 [key_actions]
 semicolon = "aux_code"

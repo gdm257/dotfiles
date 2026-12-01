@@ -34,18 +34,6 @@ available = [
     "english",
 ]
 
-[schema.codetable.english_merge]
-enable = true
-
-[schema.mix]
-enable_pinyin_abbrev = true
-
-[schema.pinyin.aux_code]
-enabled = true
-
-[schema.pinyin.english_merge]
-enable = true
-
 [ui.candidate]
 per_page = 5
 

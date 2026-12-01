@@ -1,0 +1,5 @@
+[engine.aux_code]
+enabled = true
+
+[engine.pinyin.english_merge]
+enable = true
