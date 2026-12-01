@@ -1,0 +1,28 @@
+function_calling: true
+use_tools: all
+save: true
+save_session: null
+serve_addr: 0.0.0.0:8000
+model: deepseek:deepseek-flash
+clients:
+  - type: openai-compatible
+    name: deepseek
+    api_base: https://api.deepseek.com/v1
+    api_key: apikey
+    models:
+      - name: deepseek-flash
+        max_input_tokens: 128000
+        supports_function_calling: true
+    patch:
+      chat_completions:
+        ".*":
+          body:
+            thinking: {"type": "disabled"}
+  - type: openai-compatible
+    name: octopus
+    api_base: http://127.0.0.1:8080/v1
+    api_key: apikey
+    models:
+      - name: claude-haiku-4-5
+        max_input_tokens: 200000
+        supports_function_calling: true

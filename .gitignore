@@ -71,6 +71,9 @@
 /pub-merge-recursive/AppData/Roaming/*
 !/pub-merge-recursive/AppData/Roaming/.emacs.d
 !/pub-merge-recursive/AppData/Roaming/.doom.d
+!/pub-merge-recursive/AppData/Roaming/aichat
+/pub-merge-recursive/AppData/Roaming/aichat/sessions/
+/pub-merge-recursive/AppData/Roaming/aichat/messages.md
 !/pub-merge-recursive/AppData/Roaming/jj
 !/pub-merge-recursive/AppData/Roaming/skillshare
 /pub-merge-recursive/AppData/Roaming/skillshare/backups

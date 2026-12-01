@@ -38,7 +38,7 @@ groups:
   # - { kind: scoop-app, name: binggpt-portable }
   # - { kind: scoop-app, name: chatbox }
   # - { kind: scoop-app, name: ChatALL-Portable }
-  - { kind: scoop-app, name: main/aichat, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
+  - { kind: scoop-app, name: main/aichat, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: mcp-linker }
   # - { kind: scoop-app, name: rivet }
 
