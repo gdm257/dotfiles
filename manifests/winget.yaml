@@ -35,7 +35,7 @@ items:
   # - { kind: winget-app, id: Microsoft.DotNet.Framework.DeveloperPack_4}
   - { kind: winget-app, id: Microsoft.XNARedist}
   # - { kind: winget-app, id: Microsoft.DirectX}
-  - { kind: winget-app, id: Microsoft.DotNet.SDK.10}
+  - { kind: winget-app, id: Microsoft.DotNet.SDK.11}
   # - { kind: winget-app, id: Microsoft.WindowsSDK}
   # - { kind: winget-app, id: "*Microsoft.WindowsApplicationDriver*"}
   # - { kind: winget-app, id: "*Microsoft.WebDeploy*"}

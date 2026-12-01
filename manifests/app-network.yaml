@@ -227,8 +227,8 @@ groups:
   - { kind: scoop-app, name: main/cloudflared, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   - { kind: scoop-app, name: gdm257/ddnsto, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
   # - { kind: scoop-app, name: frp }
-  # - { kind: scoop-app, name: gdm257/frpmgr }
-  - { kind: scoop-app, name: frpc-desktop, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
+  # - { kind: scoop-app, name: gdm257/frpmgr, alternatives: [frpc-desktop] }
+  - { kind: scoop-app, name: frpc-desktop, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   # - { kind: scoop-app, name: nps-server }
   # - { kind: scoop-app, name: nps-client }
   # - { kind: scoop-app, name: rathole }
