@@ -652,22 +652,18 @@
     },
     "global_mouse": {
         "radial_menu": {
+            "activation_key": "windows",
+            "mouse_button": "left_drag"
         },
         "screen_recording": {
         },
         "screenshot": {
         },
         "screenshot_copy": {
-            "activation_key": "windows",
-            "mouse_button": "left_drag"
         },
         "screenshot_fixed": {
-            "activation_key": "windows",
-            "mouse_button": "wheel_drag"
         },
         "screenshot_ocr": {
-            "activation_key": "windows",
-            "mouse_button": "right_drag"
         },
         "screenshot_ocr_copy": {
         },
@@ -1194,18 +1190,18 @@
     "radial_menu": {
         "layout": [
             "global_shortcuts/screenshot",
-            "global_shortcuts/screenshot_delay",
-            "global_shortcuts/screenshot_fixed",
-            "global_shortcuts/screenshot_ocr",
-            "global_shortcuts/screenshot_copy",
+            "global_shortcuts/global_canvas",
+            null,
+            null,
+            "global_shortcuts/open_capture_history",
+            null,
+            null,
             "global_shortcuts/pin_clipboard_content",
-            "global_shortcuts/restore_last_closed_windows",
-            "global_shortcuts/screen_record",
+            null,
+            null,
+            null,
+            null,
             "tray.show-main-window",
-            null,
-            null,
-            null,
-            null,
             null,
             null,
             null
@@ -1825,7 +1821,7 @@
         "detector_resize_policy": "max",
         "direct_ml_acceleration": true,
         "fill_style": "background_fill",
-        "hardware_acceleration": false,
+        "hardware_acceleration": true,
         "model_hot_start": false,
         "model_type": "small",
         "resident_process": false,
@@ -1849,15 +1845,16 @@
             "quick.screenshot-translation",
             "quick.screenshot-copy",
             "quick.screenshot-save",
+            "quick.open-capture-history",
             "quick.pin-clipboard-content",
             "quick.restore-last-closed-windows",
             "quick.open-pin-to-screen-management",
             "quick.screen-record",
             "quick.open-screen-recording-folder",
-            "quick.open-capture-history",
             "quick.global-canvas",
             "quick.stitch-selected-images",
             "quick.split-selected-images",
+            "quick.toggle-window-under-cursor-always-on-top",
             "quick.toggle-global-hotkeys",
             "quick.toggle-disable-on-focused-fullscreen-window",
             "tray.window-grouping",
