@@ -139,7 +139,7 @@ groups:
 
   csharp:
   - { kind: scoop-app, name: nuget }
-  # - { kind: scoop-app, name: dotnet-sdk }
+  - { kind: scoop-app, name: dotnet-sdk }
 
   gcc:
   - { kind: scoop-app, name: mingw }

@@ -1,175 +1,175 @@
 items:
   # === global ===
-  - { kind: winget-app, id: Chocolatey.Chocolatey}
-  - { kind: winget-app, id: Microsoft.VisualStudio.2022.BuildTools} # workloads 见 manifests/vs.yaml
-  - { kind: winget-app, id: Microsoft.EdgeWebView2Runtime}
-  # - { kind: winget-app, id: "*Microsoft.VisualStudio.2022.Community*"}
-  # - { kind: winget-app, id: Microsoft.VisualStudio.2022.Enterprise}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2005.x64}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2008.x64}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2010.x64}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2012.x64}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2013.x64}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2015+.x64}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2005.x86}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2008.x86}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2010.x86}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2012.x86}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2013.x86}
-  # - { kind: winget-app, id: Microsoft.VCRedist.2015+.x86}
-  # - { kind: winget-app, id: abbodi1406.vcredist}
-  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.3_1}
-  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.5}
-  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.6}
-  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.7}
-  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.8}
-  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.9}
-  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.10}
-  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.3_1}
-  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.5}
-  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.6}
-  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.7}
-  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.8}
-  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.9}
-  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.10}
-  # - { kind: winget-app, id: Microsoft.DotNet.Framework.DeveloperPack_4}
-  - { kind: winget-app, id: Microsoft.XNARedist}
-  # - { kind: winget-app, id: Microsoft.DirectX}
-  - { kind: winget-app, id: Microsoft.DotNet.SDK.11}
-  # - { kind: winget-app, id: Microsoft.WindowsSDK}
-  # - { kind: winget-app, id: "*Microsoft.WindowsApplicationDriver*"}
-  # - { kind: winget-app, id: "*Microsoft.WebDeploy*"}
-  # - { kind: winget-app, id: "*Microsoft.WindowsAppRuntime.1.0*"}
-  # - { kind: winget-app, id: "*Microsoft.WindowsAppRuntime.1.1*"}
-  # - { kind: winget-app, id: "*Microsoft.WindowsAppRuntime.1.2*"}
-  - { kind: winget-app, id: Microsoft.WindowsAppRuntime.2}
-  # - { kind: winget-app, id: "*Microsoft.PowerToys*"}
-  # - { kind: winget-app, id: "*Microsoft.MediaCreationTool*"}
-  # - { kind: winget-app, id: Microsoft.Office}
-  # - { kind: winget-app, id: Microsoft.Edge}
-  # - { kind: winget-app, id: DEVCOM.JetBrainsMonoNerdFont}
-  # - { kind: winget-app, id: "*Nvidia.CUDA*"}
-  # - { kind: winget-app, id: "*Nvidia.GeForceExperience*"}
-  - { kind: winget-app, id: ViGEm.ViGEmBus}
-  # - { kind: winget-app, id: "*MacType.MacType*"}
-  - { kind: winget-app, id: SSHFS-Win.SSHFS-Win}
-  - { kind: winget-app, id: WinFsp.WinFsp}
-  # - { kind: winget-app, id: dokan-dev.Dokany}
-  # - { kind: winget-app, id: DaiyuuNobori.Win10Pcap}
-  - { kind: winget-app, id: Insecure.Npcap}
-  # - { kind: winget-app, id: WiresharkFoundation.Wireshark}
-  # - { kind: winget-app, id: Rime.Weasel}
-  # - { kind: winget-app, id: luolangaga.tubatools}
-  # - { kind: winget-app, id: Brave.Brave}
-  # - { kind: winget-app, id: Tencent.TencentMeeting}
-  # - { kind: winget-app, id: AnyDeskSoftwareGmbH.AnyDesk}
-  # - { kind: winget-app, id: Youqu.ToDesk}
-  # - { kind: winget-app, id: RustDesk.RustDesk}
-  - { kind: winget-app, id: NetEase.UURemote}
-  # - { kind: winget-app, id: AlekseyHoffman.Sigma-File-Manager}
-  # - { kind: winget-app, id: AOMEI.Backupper}
-  # - { kind: winget-app, id: Dell.DisplayManager}
-  - { kind: winget-app, id: Sandboxie.Plus}
-  - { kind: winget-app, id: Oracle.VirtualBox, version: "7.2.22"}
-  # - { kind: winget-app, id: SUSE.RancherDesktop}
-  # - { kind: winget-app, id: Docker.DockerDesktop}
-  # - { kind: winget-app, id: OpenShot.OpenShot}
-  # - { kind: winget-app, id: iSlide.iSlide}
-  # - { kind: winget-app, id: "*ZeroTier.ZeroTierOne*"}
-  # - { kind: winget-app, id: "*Parsec.Parsec*"}
-  # - { kind: winget-app, id: LizardByte.Sunshine}
-  # - { kind: winget-app, id: tailscale.tailscale}
-  # - { kind: winget-app, id: Billfish.Billfish}
-  # - { kind: winget-app, id: WilbertBerendsen.Frescobaldi}
-  # - { kind: winget-app, id: Hitencent.JisuPDF}
-  # - { kind: winget-app, id: XmacsLabs.Mogan}
-  # - { kind: winget-app, id: "*rocksdanister.LivelyWallpaper*"}
-  # - { kind: winget-app, id: IELTSBRO.IELTS-PC}
-  # - { kind: winget-app, id: "*Adobe.Acrobat.Reader.64-bit*"}
-  # - { kind: winget-app, id: RProject.R}
-  # - { kind: winget-app, id: RProject.Rtools}
-  # - { kind: winget-app, id: Posit.RStudio}
-  # - { kind: winget-app, id: Valve.SteamLink}
-  # - { kind: winget-app, id: EpicGames.EpicGamesLauncher}
-  # - { kind: winget-app, id: Stellarium.Stellarium}
-  # - { kind: winget-app, id: "*HeidelbergUniversity.GaiaSky*"}
-  # - { kind: winget-app, id: SURF.eduVPNClient}
-  # - { kind: winget-app, id: MysteriumNetwork.Mysterium}
-  # - { kind: winget-app, id: AOMEI.Backupper}
-  # - { kind: winget-app, id: LamantineSoftware.StickyPassword}
-  # - { kind: winget-app, id: "*Microsoft.SQLServerManagementStudio*"}
-  # - { kind: winget-app, id: Microsoft.SQLServer.2017.Developer}
-  # - { kind: winget-app, id: Microsoft.SQLServer.2019.Developer}
-  # - { kind: winget-app, id: "*Microsoft.SQLServer.2022.Developer*"}
-  # - { kind: winget-app, id: Hesan.He3}
-  # - { kind: winget-app, id: TorProject.TorBrowser}
-  # - { kind: winget-app, id: nilesoft.shell}
-  # - { kind: winget-app, id: voidtools.Everything}
-  # - { kind: winget-app, id: stnkl.EverythingToolbar}
-  # - { kind: winget-app, id: "*115.115*"}
-  # - { kind: winget-app, id: "*Muse.MuseHub*"}
-  # - { kind: winget-app, id: "*Musescore.Musescore*"}
-  # - { kind: winget-app, id: Drumstick.dmidiplayer}
-  # - { kind: winget-app, id: Falcosoft.VSTMidiDriver}
-  # - { kind: winget-app, id: CodingWondersSoftware.DISMTools.Stable}
-  # - { kind: winget-app, id: CrystalDewWorld.CrystalDiskMark.ShizukuEdition}
-  # - { kind: winget-app, id: EFDSoftware.HDTunePro}
-  # - { kind: winget-app, id: HDDGURU.HDDLLFTool}
-  - { kind: winget-app, id: MichaelTippach.ASIO4ALL}
-  # - { kind: winget-app, id: VB-Audio.Voicemeeter.Banana}
-  # - { kind: winget-app, id: VB-Audio.Voicemeeter.Potato}
-  # - { kind: winget-app, id: dechamps.FlexASIO}
-  # - { kind: winget-app, id: BandLab.Cakewalk}
-  # - { kind: winget-app, id: GnuPG.Gpg4win}
-  # - { kind: winget-app, id: AOMEI.PartitionAssistant}
-  # - { kind: winget-app, id: "*KeppySoftware.OmniMIDI*"}
-  # - { kind: winget-app, id: Nlitesoft.NTLite}
-  - { kind: winget-app, id: Huawei.HiSuite}
-  # - { kind: winget-app, id: LiTang.QianJi}
-  # - { kind: winget-app, id: Tencent.Yuanbao}
-  # - { kind: winget-app, id: Eusoft.Eudic}
-  # - { kind: winget-app, id: Uzero.ScanScan}
-  # - { kind: winget-app, id: Bandisoft.Honeyview}
-  # - { kind: winget-app, id: GOG.Galaxy}
-  # - { kind: winget-app, id: IdeaMK.CDRViewer}
-  # - { kind: winget-app, id: IdeaMK.AIViewer}
-  # - { kind: winget-app, id: Canva.Affinity}
-  # - { kind: winget-app, id: ONLYOFFICE.DesktopEditors}
-  # - { kind: winget-app, id: ModOrganizer2.modorganizer}
-  - { kind: winget-app, id: dorssel.usbipd-win}
-  - { kind: winget-app, id: namazso.PawnIO}
+  - { kind: winget-app, id: Chocolatey.Chocolatey }
+  - { kind: winget-app, id: Microsoft.VisualStudio.2022.BuildTools } # workloads 见 manifests/vs.yaml
+  - { kind: winget-app, id: Microsoft.EdgeWebView2Runtime }
+  # - { kind: winget-app, id: "*Microsoft.VisualStudio.2022.Community*" }
+  # - { kind: winget-app, id: Microsoft.VisualStudio.2022.Enterprise }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2005.x64 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2008.x64 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2010.x64 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2012.x64 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2013.x64 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2015+.x64 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2005.x86 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2008.x86 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2010.x86 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2012.x86 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2013.x86 }
+  # - { kind: winget-app, id: Microsoft.VCRedist.2015+.x86 }
+  # - { kind: winget-app, id: abbodi1406.vcredist }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.3_1 }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.5 }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.6 }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.7 }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.8 }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.9 }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.10 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.3_1 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.5 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.6 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.7 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.8 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.9 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.10 }
+  # - { kind: winget-app, id: Microsoft.DotNet.Framework.DeveloperPack_4 }
+  - { kind: winget-app, id: Microsoft.XNARedist }
+  # - { kind: winget-app, id: Microsoft.DirectX }
+  # - { kind: winget-app, id: Microsoft.DotNet.SDK.11 }
+  # - { kind: winget-app, id: Microsoft.WindowsSDK }
+  # - { kind: winget-app, id: "*Microsoft.WindowsApplicationDriver*" }
+  # - { kind: winget-app, id: "*Microsoft.WebDeploy*" }
+  # - { kind: winget-app, id: "*Microsoft.WindowsAppRuntime.1.0*" }
+  # - { kind: winget-app, id: "*Microsoft.WindowsAppRuntime.1.1*" }
+  # - { kind: winget-app, id: "*Microsoft.WindowsAppRuntime.1.2*" }
+  - { kind: winget-app, id: Microsoft.WindowsAppRuntime.2 }
+  # - { kind: winget-app, id: "*Microsoft.PowerToys*" }
+  # - { kind: winget-app, id: "*Microsoft.MediaCreationTool*" }
+  # - { kind: winget-app, id: Microsoft.Office }
+  # - { kind: winget-app, id: Microsoft.Edge }
+  # - { kind: winget-app, id: DEVCOM.JetBrainsMonoNerdFont }
+  # - { kind: winget-app, id: "*Nvidia.CUDA*" }
+  # - { kind: winget-app, id: "*Nvidia.GeForceExperience*" }
+  - { kind: winget-app, id: ViGEm.ViGEmBus }
+  # - { kind: winget-app, id: "*MacType.MacType*" }
+  - { kind: winget-app, id: SSHFS-Win.SSHFS-Win }
+  - { kind: winget-app, id: WinFsp.WinFsp }
+  # - { kind: winget-app, id: dokan-dev.Dokany }
+  # - { kind: winget-app, id: DaiyuuNobori.Win10Pcap }
+  - { kind: winget-app, id: Insecure.Npcap }
+  # - { kind: winget-app, id: WiresharkFoundation.Wireshark }
+  # - { kind: winget-app, id: Rime.Weasel }
+  # - { kind: winget-app, id: luolangaga.tubatools }
+  # - { kind: winget-app, id: Brave.Brave }
+  # - { kind: winget-app, id: Tencent.TencentMeeting }
+  # - { kind: winget-app, id: AnyDeskSoftwareGmbH.AnyDesk }
+  # - { kind: winget-app, id: Youqu.ToDesk }
+  # - { kind: winget-app, id: RustDesk.RustDesk }
+  - { kind: winget-app, id: NetEase.UURemote }
+  # - { kind: winget-app, id: AlekseyHoffman.Sigma-File-Manager }
+  # - { kind: winget-app, id: AOMEI.Backupper }
+  # - { kind: winget-app, id: Dell.DisplayManager }
+  - { kind: winget-app, id: Sandboxie.Plus }
+  - { kind: winget-app, id: Oracle.VirtualBox, version: "7.2.22" }
+  # - { kind: winget-app, id: SUSE.RancherDesktop }
+  # - { kind: winget-app, id: Docker.DockerDesktop }
+  # - { kind: winget-app, id: OpenShot.OpenShot }
+  # - { kind: winget-app, id: iSlide.iSlide }
+  # - { kind: winget-app, id: "*ZeroTier.ZeroTierOne*" }
+  # - { kind: winget-app, id: "*Parsec.Parsec*" }
+  # - { kind: winget-app, id: LizardByte.Sunshine }
+  # - { kind: winget-app, id: tailscale.tailscale }
+  # - { kind: winget-app, id: Billfish.Billfish }
+  # - { kind: winget-app, id: WilbertBerendsen.Frescobaldi }
+  # - { kind: winget-app, id: Hitencent.JisuPDF }
+  # - { kind: winget-app, id: XmacsLabs.Mogan }
+  # - { kind: winget-app, id: "*rocksdanister.LivelyWallpaper*" }
+  # - { kind: winget-app, id: IELTSBRO.IELTS-PC }
+  # - { kind: winget-app, id: "*Adobe.Acrobat.Reader.64-bit*" }
+  # - { kind: winget-app, id: RProject.R }
+  # - { kind: winget-app, id: RProject.Rtools }
+  # - { kind: winget-app, id: Posit.RStudio }
+  # - { kind: winget-app, id: Valve.SteamLink }
+  # - { kind: winget-app, id: EpicGames.EpicGamesLauncher }
+  # - { kind: winget-app, id: Stellarium.Stellarium }
+  # - { kind: winget-app, id: "*HeidelbergUniversity.GaiaSky*" }
+  # - { kind: winget-app, id: SURF.eduVPNClient }
+  # - { kind: winget-app, id: MysteriumNetwork.Mysterium }
+  # - { kind: winget-app, id: AOMEI.Backupper }
+  # - { kind: winget-app, id: LamantineSoftware.StickyPassword }
+  # - { kind: winget-app, id: "*Microsoft.SQLServerManagementStudio*" }
+  # - { kind: winget-app, id: Microsoft.SQLServer.2017.Developer }
+  # - { kind: winget-app, id: Microsoft.SQLServer.2019.Developer }
+  # - { kind: winget-app, id: "*Microsoft.SQLServer.2022.Developer*" }
+  # - { kind: winget-app, id: Hesan.He3 }
+  # - { kind: winget-app, id: TorProject.TorBrowser }
+  # - { kind: winget-app, id: nilesoft.shell }
+  # - { kind: winget-app, id: voidtools.Everything }
+  # - { kind: winget-app, id: stnkl.EverythingToolbar }
+  # - { kind: winget-app, id: "*115.115*" }
+  # - { kind: winget-app, id: "*Muse.MuseHub*" }
+  # - { kind: winget-app, id: "*Musescore.Musescore*" }
+  # - { kind: winget-app, id: Drumstick.dmidiplayer }
+  # - { kind: winget-app, id: Falcosoft.VSTMidiDriver }
+  # - { kind: winget-app, id: CodingWondersSoftware.DISMTools.Stable }
+  # - { kind: winget-app, id: CrystalDewWorld.CrystalDiskMark.ShizukuEdition }
+  # - { kind: winget-app, id: EFDSoftware.HDTunePro }
+  # - { kind: winget-app, id: HDDGURU.HDDLLFTool }
+  - { kind: winget-app, id: MichaelTippach.ASIO4ALL }
+  # - { kind: winget-app, id: VB-Audio.Voicemeeter.Banana }
+  # - { kind: winget-app, id: VB-Audio.Voicemeeter.Potato }
+  # - { kind: winget-app, id: dechamps.FlexASIO }
+  # - { kind: winget-app, id: BandLab.Cakewalk }
+  # - { kind: winget-app, id: GnuPG.Gpg4win }
+  # - { kind: winget-app, id: AOMEI.PartitionAssistant }
+  # - { kind: winget-app, id: "*KeppySoftware.OmniMIDI*" }
+  # - { kind: winget-app, id: Nlitesoft.NTLite }
+  - { kind: winget-app, id: Huawei.HiSuite }
+  # - { kind: winget-app, id: LiTang.QianJi }
+  # - { kind: winget-app, id: Tencent.Yuanbao }
+  # - { kind: winget-app, id: Eusoft.Eudic }
+  # - { kind: winget-app, id: Uzero.ScanScan }
+  # - { kind: winget-app, id: Bandisoft.Honeyview }
+  # - { kind: winget-app, id: GOG.Galaxy }
+  # - { kind: winget-app, id: IdeaMK.CDRViewer }
+  # - { kind: winget-app, id: IdeaMK.AIViewer }
+  # - { kind: winget-app, id: Canva.Affinity }
+  # - { kind: winget-app, id: ONLYOFFICE.DesktopEditors }
+  # - { kind: winget-app, id: ModOrganizer2.modorganizer }
+  - { kind: winget-app, id: dorssel.usbipd-win }
+  - { kind: winget-app, id: namazso.PawnIO }
   # === user ===
-  # - { kind: winget-app, id: XPDNH1FMW7NB40}
-  # - { kind: winget-app, id: Microsoft.WindowsTerminal}
-  # - { kind: winget-app, id: Mozilla.SOPS}
-  # - { kind: winget-app, id: commercialhaskell.stack}
-  # - { kind: winget-app, id: JRSoftware.InnoSetup}
-  # - { kind: winget-app, id: Espanso.Espanso}
-  # - { kind: winget-app, id: SublimeHQ.SublimeText.3}
-  # - { kind: winget-app, id: ZedIndustries.Zed}
-  # - { kind: winget-app, id: ByteDance.Trae}
-  # - { kind: winget-app, id: 123.123pan}
-  # - { kind: winget-app, id: 115.115Chrome}
-  # - { kind: winget-app, id: Ollama.Ollama}
-  # - { kind: winget-app, id: ElementLabs.LMStudio}
-  # - { kind: winget-app, id: ChidiWilliams.Buzz}
+  # - { kind: winget-app, id: XPDNH1FMW7NB40 }
+  # - { kind: winget-app, id: Microsoft.WindowsTerminal }
+  # - { kind: winget-app, id: Mozilla.SOPS }
+  # - { kind: winget-app, id: commercialhaskell.stack }
+  # - { kind: winget-app, id: JRSoftware.InnoSetup }
+  # - { kind: winget-app, id: Espanso.Espanso }
+  # - { kind: winget-app, id: SublimeHQ.SublimeText.3 }
+  # - { kind: winget-app, id: ZedIndustries.Zed }
+  # - { kind: winget-app, id: ByteDance.Trae }
+  # - { kind: winget-app, id: 123.123pan }
+  # - { kind: winget-app, id: 115.115Chrome }
+  # - { kind: winget-app, id: Ollama.Ollama }
+  # - { kind: winget-app, id: ElementLabs.LMStudio }
+  # - { kind: winget-app, id: ChidiWilliams.Buzz }
   # - { kind: winget-app, id: kangfenmao.CherryStudio, version: "1.9.13" }
-  # - { kind: winget-app, id: Pencil.Desktop}
-  # - { kind: winget-app, id: kapitainsky.RcloneBrowser}
-  # - { kind: winget-app, id: FastCopy.FastCopy}
-  # - { kind: winget-app, id: Falcosoft.SoundfontMidiPlayer}
-  # - { kind: winget-app, id: Python.PythonInstallManager}
-  # - { kind: winget-app, id: Anaconda.Miniconda3}
-  # - { kind: winget-app, id: Mamba.Micromamba}
-  # - { kind: winget-app, id: Python.Python.3.13}
-  # - { kind: winget-app, id: Canonical.Ubuntu.2204}
-  # - { kind: winget-app, id: jtroo.kanata_gui}
-  # - { kind: winget-app, id: Xmarmalade.AlistHelper}
-  # - { kind: winget-app, id: Powerformer.OpenDesign}
-  # - { kind: winget-app, id: Anthropic.ClaudeCode}
-  # - { kind: winget-app, id: Codeium.Windsurf}
-  # - { kind: winget-app, id: WEIFENG2333.VideoCaptioner}
-  # - { kind: winget-app, id: ItchIo.Itch}
+  # - { kind: winget-app, id: Pencil.Desktop }
+  # - { kind: winget-app, id: kapitainsky.RcloneBrowser }
+  # - { kind: winget-app, id: FastCopy.FastCopy }
+  # - { kind: winget-app, id: Falcosoft.SoundfontMidiPlayer }
+  # - { kind: winget-app, id: Python.PythonInstallManager }
+  # - { kind: winget-app, id: Anaconda.Miniconda3 }
+  # - { kind: winget-app, id: Mamba.Micromamba }
+  # - { kind: winget-app, id: Python.Python.3.13 }
+  # - { kind: winget-app, id: Canonical.Ubuntu.2204 }
+  # - { kind: winget-app, id: jtroo.kanata_gui }
+  # - { kind: winget-app, id: Xmarmalade.AlistHelper }
+  # - { kind: winget-app, id: Powerformer.OpenDesign }
+  # - { kind: winget-app, id: Anthropic.ClaudeCode }
+  # - { kind: winget-app, id: Codeium.Windsurf }
+  # - { kind: winget-app, id: WEIFENG2333.VideoCaptioner }
+  # - { kind: winget-app, id: ItchIo.Itch }
   # === msstore ===
-  # - { kind: winget-app, id: XPDNH1FMW7NB40, source: msstore}
-  # - { kind: winget-app, id: 9nb0h051m4v4, source: msstore}
+  # - { kind: winget-app, id: XPDNH1FMW7NB40, source: msstore }
+  # - { kind: winget-app, id: 9nb0h051m4v4, source: msstore }
