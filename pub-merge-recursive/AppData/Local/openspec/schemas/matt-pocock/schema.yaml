@@ -357,7 +357,7 @@ artifacts:
       Specs should be testable - each scenario is a potential test case.
 
 apply:
-  requires: [ tickets ]
+  requires: [ spec ]
   instruction: |
     Implement the work described by the user in the spec or tickets.
 
