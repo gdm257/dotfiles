@@ -1,6 +1,19 @@
 {
   "version": 1,
   "entries": {
+    "android-cli": {
+      "source": "https://github.com/android/skills.git/devtools/android-cli",
+      "type": "github-subdir",
+      "installed_at": "2026-12-05T06:18:57.1788467+08:00",
+      "repo_url": "https://github.com/android/skills.git",
+      "subdir": "devtools/android-cli",
+      "version": "34c494c",
+      "tree_hash": "a9a541f499a91c566870b20b31f99b1aa5290354",
+      "commit": "34c494c3338b336e14c8b7af7f64da7c119a7884",
+      "file_hashes": {
+        "SKILL.md": "sha256:d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c"
+      }
+    },
     "arena": {
       "source": "https://github.com/backnotprop/pstack.git/skills/arena",
       "type": "github-subdir",
@@ -1250,6 +1263,20 @@
       "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
       "file_hashes": {
         "SKILL.md": "sha256:36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c"
+      }
+    },
+    "mobilecli": {
+      "source": "https://github.com/mobile-next/mobilecli.git/skills/mobilecli",
+      "type": "github-subdir",
+      "installed_at": "2026-12-05T06:12:03.6849832+08:00",
+      "repo_url": "https://github.com/mobile-next/mobilecli.git",
+      "subdir": "skills/mobilecli",
+      "version": "713f38b",
+      "tree_hash": "7f0491e830619ad599f75283a00753f6be1785ed",
+      "commit": "713f38b23e690d3bb84af8ae5909e8498444bb67",
+      "file_hashes": {
+        "SKILL.md": "sha256:8451d3cacc0e3ff6f3db208745e46950efac6e4866ec81a74e7189f07908fa6f",
+        "reference.md": "sha256:13e9937231665112b17b5e1a42df25a502fda1a2259abefc5c9ca27e5d51c8a4"
       }
     },
     "obscura": {

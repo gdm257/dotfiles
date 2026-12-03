@@ -17,3 +17,4 @@ python.uv_venv_auto = true
 "npm:@fission-ai/openspec" = { version = "latest", os = ["windows"] }
 
 "pipx:browser-harness" = { version = "latest", os = ["windows"] }
+"pipx:phone-harness" = { version = "latest", os = ["windows"] }
