@@ -17,12 +17,9 @@ importers:
       '@gdm257/dsh-cc-prompt':
         specifier: github:gdm257/cc-plugins#path:plugins/dsh-cc-prompt
         version: https://codeload.github.com/gdm257/cc-plugins/tar.gz/1cf2e02ec9277bc5c47f405f46fcc5f8846948bc#path:plugins/dsh-cc-prompt
-      '@jiyr0119/dsh-workspace-explorer':
-        specifier: 0.18.0
-        version: 0.18.0
       '@xmanrui/dsh-im':
-        specifier: 5.10.0
-        version: 5.10.0(debug@4.4.3)
+        specifier: 5.11.0
+        version: 5.11.0(debug@4.4.3)
       dsh-better-edit:
         specifier: 1.3.1
         version: 1.3.1
@@ -279,13 +276,6 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@jiyr0119/dsh-workspace-explorer@0.18.0':
-    resolution: {integrity: sha512-4Lzo6dM/3D3lJ7Z6UszTFbaZZOkj3ZH8uHzOowuyAk8Is+cYbH9qp4PFVqflq+WQ6oXtrb63RG1bKdjkYgD9Sw==}
-    engines: {dsh: '>=0.2.2-rc.5 <0.3.0-0'}
-    peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
-      react: ^18.2.0
-
   '@matrix-org/olm@3.2.15':
     resolution: {integrity: sha512-S7lOrndAK9/8qOtaTq/WhttJC/o4GAzdfK0MUPpo8ApzsJEC0QjtwrkC3KBXdFP1cD1MXi/mlKR7aaoVMKgs6Q==}
 
@@ -377,8 +367,8 @@ packages:
   '@wecom/aibot-node-sdk@1.0.7':
     resolution: {integrity: sha512-51w+sTqunry6GD3HFvmuh0gArMSJDFE418vyvR1wMJHj1N6DaFuGD3HuaY2fazZs3mb9FWeQFX3+vU5t0Qhwmw==}
 
-  '@xmanrui/dsh-im@5.10.0':
-    resolution: {integrity: sha512-gWM3D3Rq6z3Plh1nFFfrV1FKKGm1OWpjWGSgUZXjqbmt/xQ+AVT/M6YFV3hpnMjXTKxzDvrPUo01Nl1FarDdkQ==}
+  '@xmanrui/dsh-im@5.11.0':
+    resolution: {integrity: sha512-iVEpOxSRMXvTjednyAfU1zqIcwUyFVOE83yZDzpI0yy0nmNKqWCO7IViG8OP3D+wRpEvuli81T/AXN7HfLXhcQ==}
     engines: {node: '>=22.19'}
     hasBin: true
 
@@ -900,8 +890,8 @@ packages:
   ieee754@1.2.1:
     resolution: {integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==}
 
-  imapflow@2.12.1:
-    resolution: {integrity: sha512-mM0FAU13CU1DMZG9ylow3GgyU+rs0UvWcoZuLpYXWNq3tie0MGNqE/aJqOnNb25kJgeNVtU/spfJ0I0qCYxbpQ==}
+  imapflow@2.12.2:
+    resolution: {integrity: sha512-GnccN3rytpmsbEriYi3R1gLqWnXH2Dp4iAWYcY3sAUNRZ2zpBz8qSB0YSDTa58NSeTA6VGlAPMfbauQo0gnUGA==}
     engines: {node: '>=20.0.0'}
 
   inherits@2.0.4:
@@ -965,8 +955,8 @@ packages:
     peerDependencies:
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc
 
-  mailparser@3.14.5:
-    resolution: {integrity: sha512-GVX8bONBtUW7FaakHZX2yUIxzWFAseKltj7GaoFnbwWEf8/+0a5WrjCH+WPJEyaNPFTf5tosEuKPwGkd5LpO6A==}
+  mailparser@3.15.1:
+    resolution: {integrity: sha512-88WQ6MfDw9HNEs3LylYFGf7IrKulLt5ErmLxybwrnGIoK+ZUhUDbfNCzkVcMXpfdyrTcvB9S+APC4IyzlqGPEQ==}
     engines: {node: '>=20.0.0'}
 
   math-intrinsics@1.1.0:
@@ -1004,8 +994,8 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  nodemailer@10.6.0:
-    resolution: {integrity: sha512-jWanL7D9GD3jvUDYKmoC5rWTiG8MnBgnN2yV68bgMKip1zUJhiSTyz7Eg+18y8sk5OvdVDzws5nZK5arSI4f5Q==}
+  nodemailer@10.6.2:
+    resolution: {integrity: sha512-YZFYjE+wUnu1/lCmB/maoHrU2S1WEsHX+1+91CBX4YCEuvr+Gh/ZJ0GWlaaUJ0iMfzKwYEBXfOK4YO5QLEbRMw==}
     engines: {node: '>=20.0.0'}
 
   object-assign@4.1.1:
@@ -1219,8 +1209,8 @@ packages:
     resolution: {integrity: sha512-94hK0Hh8rPqQl2xXc3HsaBoOXKV20MToPkcXvwbISWLEs+64sBq5kFgn2kJDHb1Pry9yrP0dxrCI9RRci7RXKg==}
     engines: {node: '>= 6.0.0', npm: '>= 3.0.0'}
 
-  socks@2.8.10:
-    resolution: {integrity: sha512-e0VyvkVTwVYViNovRkZ9aodhxVlyoMn7eJhVUPxZ+eK9P/7CBkxvvsBOHqFPEH416726W8tLXXXjKwqgTErrCQ==}
+  socks@2.8.11:
+    resolution: {integrity: sha512-2H/uQ7+SNP0hK16RorTak0mWrFoqo4AnAVGSUl2dT07obgWdWt9grml+VDl1LklgUOPWM4Abo0u86Cvp8vFjYw==}
     engines: {node: '>= 10.0.0', npm: '>= 3.0.0'}
 
   sonic-boom@4.2.1:
@@ -1511,10 +1501,6 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@jiyr0119/dsh-workspace-explorer@0.18.0':
-    dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
-
   '@matrix-org/olm@3.2.15': {}
 
   '@modelcontextprotocol/sdk@1.32.2':
@@ -1613,16 +1599,16 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@xmanrui/dsh-im@5.10.0(debug@4.4.3)':
+  '@xmanrui/dsh-im@5.11.0(debug@4.4.3)':
     dependencies:
       '@matrix-org/olm': 3.2.15
       '@tencent-connect/qqbot-connector': 1.2.0
       '@tencent-connect/qqbot-nodejs': 1.0.4
       '@wecom/aibot-node-sdk': 1.0.7(debug@4.4.3)
       dingtalk-stream: 2.1.4
-      imapflow: 2.12.1
-      mailparser: 3.14.5
-      nodemailer: 10.6.0
+      imapflow: 2.12.2
+      mailparser: 3.15.1
+      nodemailer: 10.6.2
       qrcode: 1.5.4
       undici: 7.30.1
     optionalDependencies:
@@ -2123,7 +2109,7 @@ snapshots:
 
   ieee754@1.2.1: {}
 
-  imapflow@2.12.1:
+  imapflow@2.12.2:
     dependencies:
       '@zone-eu/mailsplit': 5.4.31
       encoding-japanese: 2.5.0
@@ -2132,7 +2118,7 @@ snapshots:
       libmime: 5.6.5
       libqp: 3.0.2
       pino: 10.3.1
-      socks: 2.8.10
+      socks: 2.8.11
 
   inherits@2.0.4: {}
 
@@ -2179,14 +2165,15 @@ snapshots:
 
   lucide-react@0.454.0: {}
 
-  mailparser@3.14.5:
+  mailparser@3.15.1:
     dependencies:
       '@zone-eu/mailsplit': 5.4.31
       he: 1.2.0
       html-to-text: 10.0.1
+      htmlparser2: 10.1.0
       libmime: 5.6.5
       linkify-it: 6.1.0
-      nodemailer: 10.6.0
+      nodemailer: 10.6.2
       punycode.js: 2.3.1
       tlds: 1.261.0
 
@@ -2214,7 +2201,7 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  nodemailer@10.6.0: {}
+  nodemailer@10.6.2: {}
 
   object-assign@4.1.1: {}
 
@@ -2451,7 +2438,7 @@ snapshots:
 
   smart-buffer@4.2.0: {}
 
-  socks@2.8.10:
+  socks@2.8.11:
     dependencies:
       ip-address: 10.7.6
       smart-buffer: 4.2.0
