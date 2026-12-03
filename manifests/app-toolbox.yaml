@@ -9,9 +9,9 @@ groups:
 
   game-manager:
   - { kind: scoop-app, name: ludusavi, labels: [dotfiles.gdm.us.ci/data-source=xaas] }
-  - { kind: scoop-app, name: playnite, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
+  - { kind: scoop-app, name: playnite, labels: [dotfiles.gdm.us.ci/data-source=webdav] }
   # - { kind: scoop-app, name: steam-rom-manager }
-  - { kind: scoop-app, name: gdm257/ReinaManager, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
+  - { kind: scoop-app, name: gdm257/ReinaManager, labels: [dotfiles.gdm.us.ci/data-source=kopia], alternatives: [playnite], state: absent }
   # - { kind: scoop-app, name: gdm257/vnite }
   # - { kind: scoop-app, name: gdm257/WinDeckHelper }
   - { kind: scoop-app, name: thprac }
