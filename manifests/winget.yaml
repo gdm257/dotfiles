@@ -25,6 +25,7 @@ items:
   - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.8 }
   - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.9 }
   - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.10 }
+  - { kind: winget-app, id: Microsoft.DotNet.DesktopRuntime.11 }
   - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.3_1 }
   - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.5 }
   - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.6 }
@@ -32,6 +33,7 @@ items:
   - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.8 }
   - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.9 }
   - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.10 }
+  - { kind: winget-app, id: Microsoft.DotNet.AspNetCore.11 }
   # - { kind: winget-app, id: Microsoft.DotNet.Framework.DeveloperPack_4 }
   - { kind: winget-app, id: Microsoft.XNARedist }
   # - { kind: winget-app, id: Microsoft.DirectX }
