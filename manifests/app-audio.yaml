@@ -23,7 +23,8 @@ groups:
   # - { kind: scoop-app, name: foobar2000-asion-cn-plus }
   # - { kind: scoop-app, name: musicbee }
   # - { kind: scoop-app, name: ampcast }
-  - { kind: scoop-app, name: yesplaymusic }
+  # - { kind: scoop-app, name: yesplaymusic }
+  - { kind: scoop-app, name: gdm257/yesplaymusic, alternatives: [feishin], state: absent }
   # - { kind: scoop-app, name: feeluown }
   - { kind: scoop-app, name: feishin }
   # - { kind: scoop-app, name: supersonic }
