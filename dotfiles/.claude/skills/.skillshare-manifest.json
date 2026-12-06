@@ -52,7 +52,10 @@
     "triage": "9c6b69d13831d354c1a62eaa047e3160617f9b035d411555268a343b51e96a0c",
     "wait-what": "82411ac35ae46b622eea94b9780f346c53c999a2c496ea113de11919798aa52a",
     "wayfinder": "62a0ab7262d40119da048328a71aeadaeaa21a4049ee9268d14500921bb6e257",
-    "writing-for-agents": "dc53f07d1f662137317789b9b5d74cfcc26dbcfc15038a7faf676c844d8638e8"
+    "writing-beats": "72f5a763b2f22caaa8752d17cfda4348f3ea858a617a80fd48041d157d0e7608",
+    "writing-for-agents": "dc53f07d1f662137317789b9b5d74cfcc26dbcfc15038a7faf676c844d8638e8",
+    "writing-fragments": "8e1db53eb63bb8859da8838356353f0f3fc0e328c61537557a7b3bbf3a2d8f32",
+    "writing-shape": "993da7a7ab4f92c0746d0261165271773bc3d253ec78871a22af4e6f42272e2e"
   },
   "mtimes": {
     "arena": 1795213455730264400,
@@ -107,7 +110,10 @@
     "triage": 1794750192870046400,
     "wait-what": 1794750192871248200,
     "wayfinder": 1794750192872140100,
-    "writing-for-agents": 1794750192874209300
+    "writing-beats": 1796573033324785900,
+    "writing-for-agents": 1794750192874209300,
+    "writing-fragments": 1796573033726962800,
+    "writing-shape": 1796573034028204600
   },
   "naming": {
     "arena": "flat",
@@ -162,7 +168,10 @@
     "triage": "flat",
     "wait-what": "flat",
     "wayfinder": "flat",
-    "writing-for-agents": "flat"
+    "writing-beats": "flat",
+    "writing-for-agents": "flat",
+    "writing-fragments": "flat",
+    "writing-shape": "flat"
   },
   "origins": {
     "arena": "arena",
@@ -217,7 +226,10 @@
     "triage": "triage",
     "wait-what": "wait-what",
     "wayfinder": "wayfinder",
-    "writing-for-agents": "writing-for-agents"
+    "writing-beats": "writing-beats",
+    "writing-for-agents": "writing-for-agents",
+    "writing-fragments": "writing-fragments",
+    "writing-shape": "writing-shape"
   },
-  "updated_at": "2026-12-06T23:14:18.3310387+08:00"
+  "updated_at": "2026-12-07T01:04:20.0351167+09:00"
 }

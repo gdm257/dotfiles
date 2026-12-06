@@ -2938,6 +2938,20 @@
         "SKILL.md": "sha256:65ed7445bf561a5e5199ac77478d2691c05019e0dc32fdddc23db9e45bd9d135"
       }
     },
+    "writing-beats": {
+      "source": "https://github.com/mattpocock/skills.git/skills/in-progress/writing-beats",
+      "type": "github-subdir",
+      "installed_at": "2026-12-07T01:03:53.3561208+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/in-progress/writing-beats",
+      "version": "c31e169",
+      "tree_hash": "3a28fb076fdaaec0927080718abb98fc0f340011",
+      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "file_hashes": {
+        "SKILL.md": "sha256:a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e",
+        "agents/openai.yaml": "sha256:ddaef01da61d8e3c5f482c4403033c20cf5823f08a1dbf1d4c871670831d01e2"
+      }
+    },
     "writing-for-agents": {
       "source": "https://github.com/mattpocock/skills.git/skills/productivity/writing-for-agents",
       "type": "github-subdir",
@@ -2952,6 +2966,81 @@
         "SKILL.md": "sha256:551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
         "agents/openai.yaml": "sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b"
       }
+    },
+    "writing-fragments": {
+      "source": "https://github.com/mattpocock/skills.git/skills/in-progress/writing-fragments",
+      "type": "github-subdir",
+      "installed_at": "2026-12-07T01:03:53.747932+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/in-progress/writing-fragments",
+      "version": "c31e169",
+      "tree_hash": "98e500e0097ec80f52f6a024c5a2ff6d15235bdb",
+      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "file_hashes": {
+        "SKILL.md": "sha256:298b0edd23df229183630de592ed8aa4289233560f2040691f6eb77caeaad4ea",
+        "agents/openai.yaml": "sha256:81167f25ee8ea1bb4b4958f12b6702ea972ad31b05e03ec91e39fa4bae0c2641"
+      }
+    },
+    "writing-shape": {
+      "source": "https://github.com/mattpocock/skills.git/skills/in-progress/writing-shape",
+      "type": "github-subdir",
+      "installed_at": "2026-12-07T01:03:54.0487752+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/in-progress/writing-shape",
+      "version": "c31e169",
+      "tree_hash": "ac92229646fccf7315ae139c37b479b3790617f2",
+      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "file_hashes": {
+        "SKILL.md": "sha256:f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72",
+        "agents/openai.yaml": "sha256:56de45430e23104ff178415f5ecf7821d51a9cfabd8814b1607ebf39da2ef5cd"
+      }
     }
-  }
+  },
+  "source_baselines": [
+    {
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "skills": [
+        "skills/engineering/ask-matt",
+        "skills/engineering/code-review",
+        "skills/engineering/codebase-design",
+        "skills/engineering/diagnosing-bugs",
+        "skills/engineering/domain-modeling",
+        "skills/engineering/grill-with-docs",
+        "skills/engineering/implement",
+        "skills/engineering/implement-spec",
+        "skills/engineering/improve-codebase-architecture",
+        "skills/engineering/pr",
+        "skills/engineering/prototype",
+        "skills/engineering/research",
+        "skills/engineering/retro",
+        "skills/engineering/setup-matt-pocock-skills",
+        "skills/engineering/tdd",
+        "skills/engineering/to-spec",
+        "skills/engineering/to-tickets",
+        "skills/engineering/triage",
+        "skills/engineering/wayfinder",
+        "skills/engineering/wizard",
+        "skills/in-progress/chief-of-staff",
+        "skills/in-progress/claude-handoff",
+        "skills/in-progress/loop-me",
+        "skills/in-progress/perfect-docs",
+        "skills/in-progress/setup-ts-deep-modules",
+        "skills/in-progress/software-factory",
+        "skills/in-progress/writing-beats",
+        "skills/in-progress/writing-fragments",
+        "skills/in-progress/writing-shape",
+        "skills/misc/git-guardrails-claude-code",
+        "skills/misc/migrate-to-shoehorn",
+        "skills/misc/scaffold-exercises",
+        "skills/misc/setup-pre-commit",
+        "skills/productivity/grill-me",
+        "skills/productivity/grilling",
+        "skills/productivity/handoff",
+        "skills/productivity/teach",
+        "skills/productivity/to-questionnaire",
+        "skills/productivity/wait-what",
+        "skills/productivity/writing-for-agents"
+      ]
+    }
+  ]
 }
