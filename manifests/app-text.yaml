@@ -88,7 +88,9 @@ groups:
   # - { kind: scoop-app, name: gdm257/yibiao }
 
   office-cli:
-  - { kind: scoop-app, name: pandoc }
+  - { kind: scoop-app, name: pandoc, alternatives: [weavon], state: absent }
+  - { kind: scoop-app, name: gdm257/weavon }
+  - { kind: scoop-app, name: gdm257/shim-pandoc }
   - { kind: scoop-app, name: main/officecli }
 
   openapi:
