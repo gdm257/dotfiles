@@ -264,3 +264,13 @@ Used by `/wayfinder`. The **map** is a file with one **child** file per ticket.
 - Create git worktrees under `<repo-root>/.agents/worktrees/<name>/` by default, e.g. `git worktree add .agents/worktrees/<branch-or-task-slug> -b <branch>`. Add `.agents/worktrees/` to the repo's `.git/info/exclude` if not already there.
 - Fill in `description` on every tool call that accepts one, at both levels: `run_code` itself and the tools called inside its script (`pwsh`, `subagent`, ...). A missing `description` fails with `missing required property "description"`.
 <!-- rule-dsh:end -->
+
+<!-- rule-phone-harness:start -->
+- Android ≤ 8.1 上 `doctor` 的 `adb did not answer` 与脚本的 `no-adb` 都是误诊：`dumpsys window` 无 `isKeyguardShowing`，锁屏探针抛错被折叠成 `no-adb`。agent workspace 的 `agent_helpers.py` 已装 `_screen_status` override（改读 `isStatusBarKeyguard`），脚本直接可用；`doctor` 不走该路径仍 FAIL，以脚本 `connection_state()` 为准。
+- Windows 上调用前设 `PYTHONIOENCODING=utf-8`，否则 stdout 按 GBK 编码，中文 UI 文本乱码，`tap_text("设置")` 必败。
+- 读屏用 `screen()` / `ui()`，Flutter 应用同样暴露 semantics 树；`screen_info()` 在 Windows 必崩（`import Quartz`）。
+- `shell()` 遇非零退出码抛 `RuntimeError`，管道末尾是 `grep` 时追加 `|| true`。
+- `tap_ui()` 只按 text / content-desc / resource-id 匹配；空的 Flutter `EditText` 从 `ui()` 取 bounds，用 `tap(x, y)`。
+- 本地手机没有 install / push / pull / 录屏 helper，走 `shell()` 或宿主 `adb`；`push_file` / `open_url` 仅云机。
+- PowerShell 没有 heredoc，脚本用单引号 here-string 管道：`@'...'@ | phone-harness`，结束符 `'@` 顶格。
+<!-- rule-phone-harness:end -->

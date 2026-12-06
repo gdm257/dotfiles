@@ -100,5 +100,6 @@
 !.gitkeep
 !.kopiaignore
 
+__pycache__
 *.log
 task.exe
