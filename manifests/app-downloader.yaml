@@ -62,6 +62,8 @@ groups:
   # - { kind: scoop-app, name: winget-preview }
   # - { kind: scoop-app, name: wingetcreate }
   # - { kind: scoop-app, name: wingetui }
+  - { kind: scoop-app, name: gdm257/msucat, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: gdm257/ms-patch-downloader, alternatives: [gdm257/msucat], state: absent }
   - { kind: scoop-app, name: UniGetUI }
   - { kind: scoop-app, name: pkgx }
   # - { kind: scoop-app, name: eget }

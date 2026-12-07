@@ -84,6 +84,7 @@ groups:
   # - { kind: scoop-app, name: mpv-lazy, alternatives: [mpv-lazy_hu3rror] }
   - { kind: scoop-app, name: mpv.net-dw, alternatives: [mpv-lazy_hu3rror], state: absent }
   - { kind: scoop-app, name: gdm257/vestra-player, alternatives: [mpv-lazy_hu3rror], state: absent }
+  - { kind: scoop-app, name: gdm257/rpv, labels: [dotfiles.gdm.us.ci/data-source=dotfiles], alternatives: [mpv-lazy_hu3rror], state: absent }
   # - { kind: scoop-app, name: gdm257/mpv-AnimeJaNai }
   # - { kind: scoop-app, name: mpv.net-cm, alternatives: [mpv.net-dw] }
   - { kind: scoop-app, name: mpv-easy-player, alternatives: [mpv.net-dw], state: absent }

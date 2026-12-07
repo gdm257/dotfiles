@@ -60,8 +60,14 @@ groups:
   # - { kind: scoop-app, name: clementine }
   # - { kind: scoop-app, name: spleeter-gui }
   # - { kind: scoop-app, name: polyglot }
-  # - { kind: scoop-app, name: keyfinder }
   # - { kind: scoop-app, name: navidrome }
+
+  music-transcription:
+  - { kind: scoop-app, name: gdm257/keyfinder, alternatives: [keysh] }
+  - { kind: scoop-app, name: gdm257/wavetone, alternatives: ["https://madderscientist.github.io/noteDigger/"], state: absent }
+
+  optical-music-recognition:
+  - { kind: scoop-app, name: audiveris }
 
   osu:
   - { kind: scoop-app, name: osulazer, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
@@ -81,10 +87,6 @@ groups:
   - { kind: scoop-app, name: gdm257/viena, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   - { kind: scoop-app, name: gdm257/polyphone, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
 
-  transcription:
-  - { kind: scoop-app, name: gdm257/keyfinder }
-  - { kind: scoop-app, name: gdm257/wavetone }
-
   voice-converter:
   - { kind: scoop-app, name: retrieval-based-voice-conversion-webui }
   # - { kind: scoop-app, name: Buzz_dodorz }
@@ -100,7 +102,8 @@ items:
   - { state: absent, group: vocaloid }
   - { state: absent, group: black-midi-sheet }
   # - { group: music-sheet }
-  # - { group: transcription }
+  - { group: music-transcription }
+  - { group: optical-music-recognition }
   - { state: absent, group: recording }
   - { state: absent, group: voice-converter }
   - { state: absent, group: audio-editor }

@@ -86,6 +86,8 @@ groups:
   - { kind: scoop-app, name: lunacy, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
 
   picture-processor:
+  - { kind: scoop-app, name: comfyui }
+  - { kind: scoop-app, name: gdm257/stable-diffusion-webui-forge }
   - { kind: scoop-app, name: affinity, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   - { kind: scoop-app, name: gimp, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   - { kind: scoop-app, name: gdm257/photocraft, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
@@ -104,7 +106,8 @@ groups:
   - { kind: scoop-app, name: gdm257/rapidraw, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
 
   screenshot:
-  - { kind: scoop-app, name: gdm257/snowshot, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: gdm257/snowshot, labels: [dotfiles.gdm.us.ci/data-source=dotfiles], alternatives: [snowair] }
+  - { kind: scoop-app, name: gdm257/snowair, labels: [dotfiles.gdm.us.ci/data-source=dotfiles], alternatives: [snowshot], state: absent }
   # - { kind: scoop-app, name: pixpin }
   # - { kind: scoop-app, name: esearch }
   # - { kind: scoop-app, name: flameshot }
