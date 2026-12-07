@@ -16,6 +16,33 @@ ProxyCrab syntax-checks every saved script and runs it in a fresh sandbox.
 Do not depend on filesystem or process APIs. Upload immutable workspace Assets through the
 management HTTP API and resolve them in interceptors with `get_asset(id)`.
 
+## Standard pseudorandom numbers
+
+The Lua 5.4 `math` library remains available in the sandbox, including:
+
+| API | Result |
+| --- | --- |
+| `math.random()` | Pseudorandom number in `[0, 1)` |
+| `math.random(n)` | Integer in `[1, n]` |
+| `math.random(m, n)` | Integer in the inclusive range `[m, n]` |
+| `math.random(0)` | Integer using all bits of a Lua integer |
+| `math.randomseed(x, y?)` | Seed the generator; `y` defaults to zero. Identical seeds reproduce a sequence. With no arguments Lua chooses its seeds. |
+
+These are standard **pseudorandom**, not cryptographic random APIs. Do not use them for passwords,
+API keys or security tokens. `os.time` is unavailable because the `os` library is disabled.
+For repeatable per-capture values, explicitly seed from capture data:
+
+```lua
+math.randomseed(entry.id, 0)
+return math.random(1, 1000)
+```
+
+The main table shares cached results between duplicate columns referencing the same saved script,
+including scripts using `math.random`. Moving/resizing columns does not rerun the script. A missing
+cache entry, changed capture or script invalidation can recalculate it, so an unseeded random value
+is not guaranteed to remain stable. Direct `logs/views` queries still evaluate their requested
+columns separately; inline `script_content` columns remain independent.
+
 ## Script display names
 
 All six script kinds (custom columns, filters, routing, request interceptors, response
@@ -181,6 +208,61 @@ numbers outside the finite `f64` range. Output is compact JSON, not pretty-print
 
 Interceptor bodies and persisted capture bodies expose the same decoded JSON representation through
 `body:as_json()`.
+
+## Protobuf without a schema
+
+Every sandbox provides the read-only global `protobuf` module. It decodes raw protobuf message
+bytes without a `.proto` file; field names and semantic types are not inferred.
+
+| API | Result |
+| --- | --- |
+| `protobuf.decode(data)` | Ordered, mutable array of `{field, wire, value}` tables; accepts a binary string or bytes view |
+| `protobuf.get(message, number, index?)` | Field table for the 1-based occurrence (default 1), or `nil` when absent |
+| `protobuf.as(field, type)` | Explicit interpretation: `uint64`, `string`, `bytes`, or `message` |
+
+`decode` preserves duplicate fields and their original order. It parses one complete message;
+empty input returns an empty table. Values depend only on the wire type:
+
+| Wire | Lua value |
+| --- | --- |
+| 0: varint | Unsigned 64-bit decimal string, without loss of precision |
+| 1: fixed64 | Unsigned 64-bit decimal string, little-endian interpretation |
+| 2: length-delimited | Independent bytes view containing the payload, without tag or length |
+| 3: group | Ordered array of child field tables |
+| 5: fixed32 | Nonnegative Lua integer, little-endian interpretation |
+
+Wire 4 closes its matching group and is not returned as a separate field. Wire 2 is always bytes,
+even if its payload is valid UTF-8 or another valid message. No string/message/packed guessing or
+implicit recursion is performed.
+
+`as(field, "uint64")` requires wire 0 and returns a decimal string. `string`, `bytes`, and
+`message` require wire 2: `string` strictly validates UTF-8 (including valid control characters),
+`bytes` returns a separate editable snapshot, and `message` explicitly decodes the complete payload.
+Other scalar interpretations, packed arrays, encoding and field-name schemas are unavailable.
+`get` requires integer field numbers in 1..536870911 and positive integer occurrence indices;
+it does not merge repeats or apply last-value semantics.
+
+```lua
+local message = protobuf.decode(entry.resp.body:as_bytes())
+local user_field = protobuf.get(message, 3)
+if user_field == nil then return nil end
+local user = protobuf.as(user_field, "message")
+local name_field = protobuf.get(user, 1)
+return name_field and protobuf.as(name_field, "string") or nil
+```
+
+Inputs are limited to 16 MiB, including file-backed views. Each decode allows at most 10,000 field
+entries across the message and all groups, and at most 64 nested groups. Native parsing and `get`
+searches count toward the sandbox execution budget (one unit per visited wire tag/field); UTF-8
+conversion charges one unit per started KiB. Lua tables and bytes metadata share the 16 MiB memory
+budget, so these are upper bounds rather than guaranteed allocatable sizes. File payloads are
+read through bounded windows and retained as ranges instead of being fully materialized.
+
+Errors raise a Lua runtime error; no partial result is returned. Malformed wire-data errors include
+a 1-based byte offset relative to the message being decoded. Use `pcall` for expected failures.
+Edits to the input or a returned bytes snapshot do not change other snapshots or submit a body
+replacement. There is no `body:as_protobuf()` or protobuf encoder. HTTP `as_bytes()` handles its
+normal content decoding; gRPC framing/compression must be handled separately before `decode`.
 
 ## Routing scripts
 
@@ -666,6 +748,14 @@ availability. Unloaded fields are nil. URI built-in filtering and URI-only summa
 `req.uri`; `req.headers`, `req.body`, `req.method`, and `resp` are nil. Other built-in filters and
 empty filters do not execute redaction. Custom-column filters and filter scripts operate on the
 redacted input, with bodies loaded only when accessed.
+
+HTTP redaction flows whose capture outcome is `in_progress` never load either body: both body
+states remain `unloaded` and `req.body` / `resp.body` are nil. URI and header redaction still runs.
+Redacted details return empty bodies, and standalone Body reads report body unavailable using
+the existing endpoint error. This also applies to snapshot/breakpoint reads for in-progress captures.
+A later read after completion resumes normal body loading/redaction; completed or failed captures
+retain ordinary decoding and policy failures. This guard does not expose `outcome` to Lua or add
+per-side completeness tracking, and does not change complete WebSocket message redaction.
 
 Within a redactor, getters always return the original value for this record/snapshot, including
 reads after writes and reads of already-redacted parts. Only parts `loaded` at invocation start

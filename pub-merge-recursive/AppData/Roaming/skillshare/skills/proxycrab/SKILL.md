@@ -111,6 +111,14 @@ including historical captures. Unrelated columns retain their cache. Shared view
 invalidations over SSE; reconnection triggers a full refresh without exposing script source. Verify API results by rendering the same
 capture without `updated_at`; capture timestamps do not change when a script is edited.
 
+The main table caches results by column content identity, not position: duplicate builtin/saved-script
+columns share values and errors while retaining independent widths. Reorder/resize does not rerun
+columns; adding new content fetches only missing keys, and removing its last reference immediately
+reclaims cached cells. A named script change invalidates only that script's cells, not unrelated
+content or row metadata. Duplicate random-script columns therefore show the same cached result.
+Standard Lua `math.random`/`math.randomseed` are available but are not cryptographic random APIs; see
+`references/lua-api.md#standard-pseudorandom-numbers`. Direct inline query columns remain independent.
+
 Share defaults are enforced by the backend. New shares with an omitted redaction field inherit
 local dynamically. Keys bound to a script must omit the field and shares follow their Key binding;
 unconfigured Keys must also omit it. Only a Key explicitly bound to `""` may supply a share policy.
@@ -238,6 +246,26 @@ separately authorized management identity and the ordinary management workflow.
    lookaround such as `^(?!.*xxx).*$` to exclude values containing `xxx`, and backreferences.
    Matching runtime errors, including backtracking-limit errors, count as non-matches.
 
+   Prefer `--dsl` for combined conditions, for example:
+
+   ```bash
+   node <skill-dir>/scripts/log-query.mjs --session-id 3 \
+     --dsl "@code(ext'504') & @method(ext'POST') & @uri(reg'^https://.*')"
+   ```
+
+   DSL uses `filter: {option: {kind: "dsl"}, input: expression}`. Builtin column IDs start with
+   `@`; custom IDs are full script paths. Top-level `#business/filter('argument')` calls an
+   existing named Lua filter, and `#filter()` passes empty input. Arguments are one quoted string;
+   filter compile/runtime errors or non-Boolean returns are false and may be negated. Missing
+   scripts fail validation. Unquoted `error` matches a failed column computation,
+   not a failed HTTP exchange. Negation is ordinary Boolean negation; use `!'aaa' & !error`
+   to exclude failed columns. Do not combine `--dsl` with other selectors, `--input` or `--regex`.
+   Only `@id`, `@created_at`, `@updated_at` support numeric `> >= < <= == !=` comparisons.
+   Use non-negative integer literals; time integers are Unix milliseconds, or use an explicit-GMT
+   `timestamp'2026-12-01 20:36:11 GMT+08:00'` literal for time fields. It means the exact `.000`
+   instant, not the whole second. Code and custom columns remain string predicates.
+   See [DSL grammar and error semantics](references/filter-dsl.md) before constructing queries.
+
 4. Fetch only the candidate captures needed for diagnosis:
 
    ```bash
@@ -289,6 +317,11 @@ each script's `--help` output for supported options.
 
 Read `references/lua-api.md` before creating Lua. Write source to a local `.lua` file so quoting and
 newlines remain exact.
+
+For raw protobuf without a schema, use `protobuf.decode(body:as_bytes())`,
+`protobuf.get(message, field_number, occurrence?)` and `protobuf.as(field, type)`.
+Only `uint64/string/bytes/message` interpretations are available; explicitly decode nested messages
+and keep 64-bit values as decimal strings. The Lua reference documents limits and wire values.
 
 For multiple values of one header, use `req.headers:set(name, {"first", "second"})` or the same
 method on `resp.headers`. This replaces existing values; `{}` deletes the header. Every array
@@ -419,6 +452,7 @@ proxy connections, tunnels, upgrades, and upstream pools; identical updates do n
 
 - Read `references/http-api.md` for every HTTP endpoint, envelope, DTO, validation rule, pagination
   behavior, and error code.
+- Read `references/filter-dsl.md` for combined column queries, quoting and error semantics.
 - Read `references/lua-api.md` for the sandbox, globals, fields, methods, return contracts, examples,
   and interceptor execution semantics.
 - Read `references/best-practices.md` when planning a longer investigation or writing a diagnostic
@@ -429,6 +463,10 @@ proxy connections, tunnels, upgrades, and upstream pools; identical updates do n
 Management reads may be transformed by the selected identity's bound Lua redaction script. An
 unbound identity normally returns original data; a failed/missing bound script refuses the read. Do not retry
 with another credential or remove a binding to bypass that failure. Ordinary captures are unchanged.
+For HTTP captures still `in_progress`, read-time redaction keeps both bodies unloaded/nil (details
+show empty bodies; standalone Body reads report unavailable), while URI/header redaction still runs.
+Read again after completion for body content; this guard does not suppress final decoding or script
+errors and does not affect complete WebSocket messages.
 
 Use `scripts/redaction-upsert.mjs --name NAME --file SCRIPT.lua` to create/update an authorized
 redaction script. Use `scripts/share-redaction-set.mjs --session ID --kind page --name NAME`
