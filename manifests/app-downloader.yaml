@@ -95,14 +95,14 @@ groups:
   - { kind: scoop-app, name: yt-dlp }
 
 items:
-  - { state: absent, group: bilibili }
-  - { group: bt }
-  - { state: absent, group: downloader }
-  - { group: cloud-storage }
-  - { group: file-transfer }
-  - { state: absent, group: ipfs }
-  - { state: absent, group: pixiv }
-  - { group: package-manager }
-  - { state: absent, group: sync }
-  - { state: absent, group: windows }
-  - { state: absent, group: youtube }
+  - { state: absent, group: bilibili, hold: true }
+  - { group: bt, hold: true }
+  - { state: absent, group: downloader, hold: true }
+  - { group: cloud-storage, hold: true }
+  - { group: file-transfer, hold: true }
+  - { state: absent, group: ipfs, hold: true }
+  - { state: absent, group: pixiv, hold: true }
+  - { group: package-manager, hold: true }
+  - { state: absent, group: sync, hold: true }
+  - { state: absent, group: windows, hold: true }
+  - { state: absent, group: youtube, hold: true }

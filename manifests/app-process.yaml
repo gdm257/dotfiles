@@ -50,10 +50,10 @@ groups:
 
 
 items:
-  - { group: defender, state: absent }
-  - { group: file-unlocker }
-  - { group: ps }
-  - { group: service-manager }
-  - { group: time-tracker }
-  - { group: watch, state: absent }
-  - { group: window-manager, state: absent }
+  - { group: defender, state: absent, hold: true }
+  - { group: file-unlocker, hold: true }
+  - { group: ps, hold: true }
+  - { group: service-manager, hold: true }
+  - { group: time-tracker, hold: true }
+  - { group: watch, state: absent, hold: true }
+  - { group: window-manager, state: absent, hold: true }

@@ -86,14 +86,14 @@ groups:
 
 
 items:
-  - { group: activation }
-  - { group: boot, state: absent }
-  - { group: oobe, state: absent }
-  - { group: driver }
-  - { group: envvars }
-  - { group: hardware, state: absent }
-  - { group: os-info, state: absent }
-  - { group: registry }
-  - { group: settings }
-  - { group: uninstaller, state: absent }
-  - { group: vcpp, state: absent }
+  - { group: activation, hold: true }
+  - { group: boot, state: absent, hold: true }
+  - { group: oobe, state: absent, hold: true }
+  - { group: driver, hold: true }
+  - { group: envvars, hold: true }
+  - { group: hardware, state: absent, hold: true }
+  - { group: os-info, state: absent, hold: true }
+  - { group: registry, hold: true }
+  - { group: settings, hold: true }
+  - { group: uninstaller, state: absent, hold: true }
+  - { group: vcpp, state: absent, hold: true }

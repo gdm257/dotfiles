@@ -140,19 +140,19 @@ groups:
 
 
 items:
-  - { group: book, state: absent }
-  - { group: graph, state: absent }
-  - { group: geo, state: absent }
-  - { group: image-explorer }
-  - { group: image-viewer }
-  - { group: image-hosting, state: absent }
-  - { group: manga, state: absent }
-  - { group: monitor }
-  - { group: ocr, state: absent }
-  - { group: picture-processor }
-  - { group: paint, state: absent }
-  - { group: raw-editor, state: absent }
-  - { group: svg, state: absent }
-  - { group: screenshot }
-  - { group: upscale }
-  - { group: wallpaper, state: absent }
+  - { group: book, state: absent, hold: true }
+  - { group: graph, state: absent, hold: true }
+  - { group: geo, state: absent, hold: true }
+  - { group: image-explorer, hold: true }
+  - { group: image-viewer, hold: true }
+  - { group: image-hosting, state: absent, hold: true }
+  - { group: manga, state: absent, hold: true }
+  - { group: monitor, hold: true }
+  - { group: ocr, state: absent, hold: true }
+  - { group: picture-processor, hold: true }
+  - { group: paint, state: absent, hold: true }
+  - { group: raw-editor, state: absent, hold: true }
+  - { group: svg, state: absent, hold: true }
+  - { group: screenshot, hold: true }
+  - { group: upscale, hold: true }
+  - { group: wallpaper, state: absent, hold: true }

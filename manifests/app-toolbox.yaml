@@ -69,10 +69,10 @@ groups:
 
 
 items:
-  - { group: go }
-  - { group: toolbox }
-  - { group: utils, state: absent }
-  - { group: games }
-  - { group: game-manager }
-  - { group: mod, state: absent }
-  - { group: controller, state: absent }
+  - { group: go, hold: true }
+  - { group: toolbox, hold: true }
+  - { group: utils, state: absent, hold: true }
+  - { group: games, hold: true }
+  - { group: game-manager, hold: true }
+  - { group: mod, state: absent, hold: true }
+  - { group: controller, state: absent, hold: true }

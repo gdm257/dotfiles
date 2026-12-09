@@ -243,29 +243,29 @@ groups:
 
 
 items:
-  - { group: browser }
-  - { group: curl }
-  - { group: dns, state: absent }
-  - { group: im }
-  - { group: remote }
-  - { group: proxy }
-  - { group: ping, state: absent }
-  - { group: port-scanner, state: absent }
-  - { group: trace, state: absent }
-  - { group: reverse-proxy }
-  - { group: cert, state: absent }
-  - { group: chatgpt }
-  - { group: port-forward, state: absent }
-  - { group: tunnel }
-  - { group: vlan-nas, state: absent }
-  - { group: vlan-game, state: absent }
-  - { group: irc, state: absent }
-  - { group: mail, state: absent }
-  - { group: benchmark, state: absent }
-  - { group: benchmark-api, state: absent }
-  - { group: oauth, state: absent }
-  - { group: packet }
-  - { group: network }
-  - { group: tcp, state: absent }
-  - { group: ip, state: absent }
-  - { group: speedtest, state: absent }
+  - { group: browser, hold: true }
+  - { group: curl, hold: true }
+  - { group: dns, state: absent, hold: true }
+  - { group: im, hold: true }
+  - { group: remote, hold: true }
+  - { group: proxy, hold: true }
+  - { group: ping, state: absent, hold: true }
+  - { group: port-scanner, state: absent, hold: true }
+  - { group: trace, state: absent, hold: true }
+  - { group: reverse-proxy, hold: true }
+  - { group: cert, state: absent, hold: true }
+  - { group: chatgpt, hold: true }
+  - { group: port-forward, state: absent, hold: true }
+  - { group: tunnel, hold: true }
+  - { group: vlan-nas, state: absent, hold: true }
+  - { group: vlan-game, state: absent, hold: true }
+  - { group: irc, state: absent, hold: true }
+  - { group: mail, state: absent, hold: true }
+  - { group: benchmark, state: absent, hold: true }
+  - { group: benchmark-api, state: absent, hold: true }
+  - { group: oauth, state: absent, hold: true }
+  - { group: packet, hold: true }
+  - { group: network, hold: true }
+  - { group: tcp, state: absent, hold: true }
+  - { group: ip, state: absent, hold: true }
+  - { group: speedtest, state: absent, hold: true }

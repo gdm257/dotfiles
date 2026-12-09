@@ -116,9 +116,9 @@ groups:
   - { kind: scoop-app, name: virtualbox-extension, version: "7.2.22" }
 
 items:
-  - { group: pe }
-  - { group: vm-manager, state: absent }
-  - { group: image-builder, state: absent }
-  - { group: k8s, state: absent }
-  - { group: docker }
-  - { group: emulator }
+  - { group: pe, hold: true }
+  - { group: vm-manager, state: absent, hold: true }
+  - { group: image-builder, state: absent, hold: true }
+  - { group: k8s, state: absent, hold: true }
+  - { group: docker, hold: true }
+  - { group: emulator, hold: true }

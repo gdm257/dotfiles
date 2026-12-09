@@ -101,12 +101,12 @@ groups:
 
 
 items:
-  - { group: sudo }
-  - { group: cheetsheet, state: absent }
-  - { group: dotenv, state: absent }
-  - { group: keybinding }
-  - { group: launcher }
-  - { group: shell }
-  - { group: ssh-client }
-  - { group: terminal-emulator }
-  - { group: x11, state: absent }
+  - { group: sudo, hold: true }
+  - { group: cheetsheet, state: absent, hold: true }
+  - { group: dotenv, state: absent, hold: true }
+  - { group: keybinding, hold: true }
+  - { group: launcher, hold: true }
+  - { group: shell, hold: true }
+  - { group: ssh-client, hold: true }
+  - { group: terminal-emulator, hold: true }
+  - { group: x11, state: absent, hold: true }

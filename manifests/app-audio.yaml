@@ -96,17 +96,17 @@ groups:
   - { kind: scoop-app, name: utsu, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
 
 items:
-  - { group: osu }
-  # - { group: music-player }
-  - { state: absent, group: soundfont-maker }
-  - { state: absent, group: vocaloid }
-  - { state: absent, group: black-midi-sheet }
-  # - { group: music-sheet }
-  - { group: music-transcription }
-  - { group: optical-music-recognition }
-  - { state: absent, group: recording }
-  - { state: absent, group: voice-converter }
-  - { state: absent, group: audio-editor }
-  - { state: absent, group: daw-dj }
-  - { state: absent, group: daw-drum-kit }
-  # - { group: daw }
+  - { group: osu, hold: true }
+  # - { group: music-player, hold: true }
+  - { state: absent, group: soundfont-maker, hold: true }
+  - { state: absent, group: vocaloid, hold: true }
+  - { state: absent, group: black-midi-sheet, hold: true }
+  # - { group: music-sheet, hold: true }
+  - { group: music-transcription, hold: true }
+  - { group: optical-music-recognition, hold: true }
+  - { state: absent, group: recording, hold: true }
+  - { state: absent, group: voice-converter, hold: true }
+  - { state: absent, group: audio-editor, hold: true }
+  - { state: absent, group: daw-dj, hold: true }
+  - { state: absent, group: daw-drum-kit, hold: true }
+  # - { group: daw, hold: true }

@@ -342,44 +342,44 @@ groups:
   - { kind: scoop-app, name: main/ytt }
 
 items:
-  - { state: absent, group: ai-gateway }
-  - { state: absent, group: algorithm }
-  - { state: absent, group: auth }
-  - { state: absent, group: bash }
-  - { state: absent, group: ci-cd }
-  - { state: absent, group: coding-agent-tui }
-  - { state: absent, group: cpp }
-  - { state: absent, group: exe }
-  - { state: absent, group: git-stats }
-  - { state: absent, group: git-mirror }
-  - { state: absent, group: git-changelog }
-  - { state: absent, group: haskell }
-  - { state: absent, group: ide }
-  - { state: absent, group: json }
-  - { state: absent, group: macro }
-  - { state: absent, group: mirror }
-  - { state: absent, group: mongodb }
-  - { state: absent, group: re }
-  - { state: absent, group: sql-dump }
-  - { state: absent, group: unity }
-  - { group: coding-agent }
-  - { group: csharp }
-  - { group: gcc }
-  - { group: git }
-  - { group: go }
-  - { group: java }
-  - { group: js }
-  - { group: kotlin }
-  - { group: lua }
-  - { group: package-manager }
-  - { group: php }
-  - { group: python }
-  - { group: redis }
-  - { group: ruby }
-  - { group: rust }
-  - { group: sql-client }
-  - { group: sql-migrations }
-  - { group: mysql }
-  - { group: postgreql }
-  - { group: task-runner }
-  - { group: templating }
+  - { state: absent, group: ai-gateway, hold: true }
+  - { state: absent, group: algorithm, hold: true }
+  - { state: absent, group: auth, hold: true }
+  - { state: absent, group: bash, hold: true }
+  - { state: absent, group: ci-cd, hold: true }
+  - { state: absent, group: coding-agent-tui, hold: true }
+  - { state: absent, group: cpp, hold: true }
+  - { state: absent, group: exe, hold: true }
+  - { state: absent, group: git-stats, hold: true }
+  - { state: absent, group: git-mirror, hold: true }
+  - { state: absent, group: git-changelog, hold: true }
+  - { state: absent, group: haskell, hold: true }
+  - { state: absent, group: ide, hold: true }
+  - { state: absent, group: json, hold: true }
+  - { state: absent, group: macro, hold: true }
+  - { state: absent, group: mirror, hold: true }
+  - { state: absent, group: mongodb, hold: true }
+  - { state: absent, group: re, hold: true }
+  - { state: absent, group: sql-dump, hold: true }
+  - { state: absent, group: unity, hold: true }
+  - { group: coding-agent, hold: true }
+  - { group: csharp, hold: true }
+  - { group: gcc, hold: true }
+  - { group: git, hold: true }
+  - { group: go, hold: true }
+  - { group: java, hold: true }
+  - { group: js, hold: true }
+  - { group: kotlin, hold: true }
+  - { group: lua, hold: true }
+  - { group: package-manager, hold: true }
+  - { group: php, hold: true }
+  - { group: python, hold: true }
+  - { group: redis, hold: true }
+  - { group: ruby, hold: true }
+  - { group: rust, hold: true }
+  - { group: sql-client, hold: true }
+  - { group: sql-migrations, hold: true }
+  - { group: mysql, hold: true }
+  - { group: postgreql, hold: true }
+  - { group: task-runner, hold: true }
+  - { group: templating, hold: true }

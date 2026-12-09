@@ -23,5 +23,5 @@ groups:
   - { kind: scoop-app, name: gdm257/path-globolize-user-scoop, global: true, elevated: true }
 
 items:
-  - { group: fonts, global: true, elevated: true }
-  - { group: path }
+  - { group: fonts, global: true, elevated: true, hold: true }
+  - { group: path, hold: true }

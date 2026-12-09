@@ -135,14 +135,14 @@ groups:
 
 
 items:
-  - { group: archive }
-  - { group: disk, state: absent }
-  - { group: diff, state: absent }
-  - { group: dotfiles, state: absent }
-  - { group: encrypt }
-  - { group: file-manager }
-  - { group: fs, state: absent }
-  - { group: image, state: absent }
-  - { group: renamer, state: absent }
-  - { group: search }
-  - { group: watch, state: absent }
+  - { group: archive, hold: true }
+  - { group: disk, state: absent, hold: true }
+  - { group: diff, state: absent, hold: true }
+  - { group: dotfiles, state: absent, hold: true }
+  - { group: encrypt, hold: true }
+  - { group: file-manager, hold: true }
+  - { group: fs, state: absent, hold: true }
+  - { group: image, state: absent, hold: true }
+  - { group: renamer, state: absent, hold: true }
+  - { group: search, hold: true }
+  - { group: watch, state: absent, hold: true }

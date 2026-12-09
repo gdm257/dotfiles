@@ -152,7 +152,7 @@ groups:
   text-editor:
   # - { kind: scoop-app, name: zed, alternatives: [gvim] }
   # - { kind: scoop-app, name: zed-opengl }
-  - { kind: scoop-app, name: vim, hold: true, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: vim, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   # - { kind: scoop-app, name: vimtutor }
   # - { kind: scoop-app, name: neovim, optional-deps: [main/tree-sitter], alternatives: [vim] }
   # - { kind: scoop-app, name: neovide, alternatives: [zed] }
@@ -177,26 +177,26 @@ groups:
 
 
 items:
-  - { group: accounting, state: absent }
-  - { group: book, state: absent }
-  - { group: text-processing }
-  - { group: json }
-  - { group: spreadsheet, state: absent }
-  - { group: openapi, state: absent }
-  - { group: hash, state: absent }
-  - { group: dict }
-  - { group: clipboard }
-  - { group: note }
-  - { group: ime }
-  - { group: markdown, state: absent }
-  - { group: tex, state: absent }
-  - { group: text-viewer, state: absent }
-  - { group: text-editor }
-  - { group: pdf-cli, state: absent }
-  - { group: pdf-viewer }
-  - { group: pdf-editor, state: absent }
-  - { group: font, state: absent }
-  - { group: read-it-later, state: absent }
-  - { group: office, state: absent }
-  - { group: office-cli }
-  - { group: rss, state: absent }
+  - { group: accounting, state: absent, hold: true }
+  - { group: book, state: absent, hold: true }
+  - { group: text-processing, hold: true }
+  - { group: json, hold: true }
+  - { group: spreadsheet, state: absent, hold: true }
+  - { group: openapi, state: absent, hold: true }
+  - { group: hash, state: absent, hold: true }
+  - { group: dict, hold: true }
+  - { group: clipboard, hold: true }
+  - { group: note, hold: true }
+  - { group: ime, hold: true }
+  - { group: markdown, state: absent, hold: true }
+  - { group: tex, state: absent, hold: true }
+  - { group: text-viewer, state: absent, hold: true }
+  - { group: text-editor, hold: true }
+  - { group: pdf-cli, state: absent, hold: true }
+  - { group: pdf-viewer, hold: true }
+  - { group: pdf-editor, state: absent, hold: true }
+  - { group: font, state: absent, hold: true }
+  - { group: read-it-later, state: absent, hold: true }
+  - { group: office, state: absent, hold: true }
+  - { group: office-cli, hold: true }
+  - { group: rss, state: absent, hold: true }

@@ -129,15 +129,15 @@ groups:
 
 
 items:
-  - { group: bilibili, state: absent }
-  - { group: cad, state: absent }
-  - { group: emby, state: absent }
-  - { group: mmd, state: absent }
-  - { group: video-recording, state: absent }
-  - { group: subtitle, state: absent }
-  - { group: upscale, state: absent }
-  - { group: video-explorer, state: absent }
-  - { group: video-player }
-  - { group: video-editor, state: absent }
-  - { group: video-processor, state: absent }
-  - { group: youtube, state: absent }
+  - { group: bilibili, state: absent, hold: true }
+  - { group: cad, state: absent, hold: true }
+  - { group: emby, state: absent, hold: true }
+  - { group: mmd, state: absent, hold: true }
+  - { group: video-recording, state: absent, hold: true }
+  - { group: subtitle, state: absent, hold: true }
+  - { group: upscale, state: absent, hold: true }
+  - { group: video-explorer, state: absent, hold: true }
+  - { group: video-player, hold: true }
+  - { group: video-editor, state: absent, hold: true }
+  - { group: video-processor, state: absent, hold: true }
+  - { group: youtube, state: absent, hold: true }
