@@ -1,0 +1,7 @@
+# ci:check:taskfile 的正常样本，没有 include
+version: "3"
+
+tasks:
+  ok:
+    cmds:
+      - echo ok

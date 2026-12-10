@@ -1,0 +1,11 @@
+# ci:check:taskfile 的坏样本，include 未声明 internal: true
+version: "3"
+
+includes:
+  public:
+    taskfile: "./public.yml"
+
+tasks:
+  ok:
+    cmds:
+      - echo ok

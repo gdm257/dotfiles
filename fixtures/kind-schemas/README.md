@@ -5,7 +5,7 @@
 从仓库根运行：
 
 ```sh
-python fixtures/kind-schemas/check.py
+task ci:test:kinds
 ```
 
 场景：

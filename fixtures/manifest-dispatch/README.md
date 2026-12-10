@@ -45,9 +45,9 @@
 
 ## 最小接收方检查
 
-先运行 `bash fixtures/manifest-dispatch/check-dispatch.sh` 重放全部引擎 fixture，断言输出、退出码与结构错误路径和 `#N`。新增 `group-coe-false.yaml` 验证 group false 覆盖 global true 并硬停；`group-coe-member-override.yaml` 验证成员显式 true 优先；`group-coe-repeated.yaml` 验证重复引用 true / false / 未声明互不污染。三份 `structure/empty-platform-arch-*.yaml` 分别覆盖内联、成员和引用的空 arch，均期望 `item #2 invalid platform 'windows/'` 与 fixture 路径、exit 1。未知顶层键定位固定为 `#1`，未知 group 定位到下一展开位置，嵌套 group 定位到该成员位置。非空 arch 仍仅按当前 ARCH 匹配，不新增枚举。新增 `group-state-propagation.yaml` / `group-state-member-override.yaml` 验证组引用 `state: absent` 传播与成员显式优先（断言整段输出相等）；新增 `group-field-propagation.yaml` / `group-field-repeated.yaml` 验证中性字段（`tier`）逐键下传与重复引用互不污染（引擎模板不点名任何声明字段，断言整段输出相等）；`filtering.yaml` / `all-filtered.yaml` 收敛为纯 platforms 用例（全部过滤以恒不匹配的 arch 表达）。
+先运行 `task ci:test:dispatch` 重放全部引擎 fixture，断言输出、退出码与结构错误路径和 `#N`。新增 `group-coe-false.yaml` 验证 group false 覆盖 global true 并硬停；`group-coe-member-override.yaml` 验证成员显式 true 优先；`group-coe-repeated.yaml` 验证重复引用 true / false / 未声明互不污染。三份 `structure/empty-platform-arch-*.yaml` 分别覆盖内联、成员和引用的空 arch，均期望 `item #2 invalid platform 'windows/'` 与 fixture 路径、exit 1。未知顶层键定位固定为 `#1`，未知 group 定位到下一展开位置，嵌套 group 定位到该成员位置。非空 arch 仍仅按当前 ARCH 匹配，不新增枚举。新增 `group-state-propagation.yaml` / `group-state-member-override.yaml` 验证组引用 `state: absent` 传播与成员显式优先（断言整段输出相等）；新增 `group-field-propagation.yaml` / `group-field-repeated.yaml` 验证中性字段（`tier`）逐键下传与重复引用互不污染（引擎模板不点名任何声明字段，断言整段输出相等）；`filtering.yaml` / `all-filtered.yaml` 收敛为纯 platforms 用例（全部过滤以恒不匹配的 arch 表达）。
 
-在仓库根运行 `bash fixtures/manifest-dispatch/check-receivers.sh`，Windows 使用 Git Bash，不使用 WSL 的 bash。检查只依赖 task CLI 与 bash builtins，不新增测试框架。
+在仓库根运行 `task ci:test:receivers`（内部调用 `bash fixtures/manifest-dispatch/check-receivers.sh`），Windows 使用 Git Bash，不使用 WSL 的 bash。检查只依赖 task CLI 与 bash builtins，不新增测试框架。
 
 `receivers.taskfile.yaml` 仅提供非 dispatch 调用 seam；检查断言实际输出与退出码，覆盖全局 true 的显式 false 反向覆盖、未声明字段继承全局、独立 shell 的成功与容错，以及带空格的传入 FAIL_LOG。只实跑 shell / echo 与 registry:set（经 `fixtures/manifest-runtimes/stubs/reg.bat` PATH stub，`REG_STUB_STATE` 文件即注册表）；其余安装接收方仅用 `task --dry` 渲染，禁止执行安装。
 

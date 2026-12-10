@@ -26,6 +26,11 @@ includes:
     dir: "."
     optional: false
     internal: true
+  ci_impl:
+    taskfile: "./taskfile.d/ci.yaml"
+    dir: "."
+    optional: false
+    internal: true
 
 tasks:
   default:
@@ -80,6 +85,52 @@ tasks:
         vars:
           MANIFESTS: "{{ .MANIFESTS }}"
           KINDS_DIR: "{{ .KINDS_DIR }}"
+
+  ci:
+    desc: "run every ci:check:* and ci:test:* task"
+    cmds:
+      - task: ci:check:kinds
+      - task: ci:check:taskfile
+      - task: ci:test:taskfile
+      - task: ci:test:kinds
+      - task: ci:test:dispatch
+      - task: ci:test:receivers
+      - task: ci:test:runtimes
+
+  ci:check:kinds:
+    desc: "check kinds/<kind>.json is in sync with manifests"
+    cmds:
+      - task: kinds:check
+
+  ci:check:taskfile:
+    desc: "check every include of taskfile.yaml is internal"
+    cmds:
+      - task: ci_impl:check:taskfile
+
+  ci:test:taskfile:
+    desc: "test the include check against a public include fixture"
+    cmds:
+      - task: ci_impl:test:taskfile
+
+  ci:test:kinds:
+    desc: "test kind schema generation fixtures"
+    cmds:
+      - task: ci_impl:test:kinds
+
+  ci:test:dispatch:
+    desc: "test manifest dispatch fixtures"
+    cmds:
+      - task: ci_impl:test:dispatch
+
+  ci:test:receivers:
+    desc: "test receiver fixtures"
+    cmds:
+      - task: ci_impl:test:receivers
+
+  ci:test:runtimes:
+    desc: "test runtime fixtures"
+    cmds:
+      - task: ci_impl:test:runtimes
 
   manifests:ansible-collection:install:
     desc: "install ansible collections"

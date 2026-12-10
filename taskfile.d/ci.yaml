@@ -1,0 +1,50 @@
+version: "3"
+
+vars:
+  PYTHON: '{{ if eq OS "windows" }}python{{ else }}python3{{ end }}'
+
+tasks:
+  check:taskfile:
+    silent: true
+    vars:
+      _FILE: '{{ .TASKFILE_YAML | default (replace "\\" "/" .ROOT_TASKFILE) }}'
+      _YAML:
+        sh: 'printf "%s" "$(< "{{ ._FILE }}")"'
+      _REPORT: >-
+        {{- $tf := fromYaml ._YAML }}
+        {{- $includes := $tf.includes | default dict }}
+        {{- $bad := list }}
+        {{- range $name, $include := $includes }}
+        {{-   if not $include.internal }}{{ $bad = append $bad $name }}{{ end }}
+        {{- end }}
+        {{- if $bad }}{{ fail (printf "non-internal includes in %s: %s" ._FILE (join ", " $bad)) }}{{ end }}
+        {{- printf "%d includes internal" (len $includes) }}
+    cmds:
+      - cmd: 'printf "ci:check:taskfile: %s\n" "{{ ._REPORT }}"'
+
+  test:taskfile:
+    silent: true
+    cmds:
+      - cmd: |-
+          [ "$(task ci:check:taskfile TASKFILE_YAML=fixtures/ci/ok/no-includes.yaml 2>&1)" = "ci:check:taskfile: 0 includes internal" ] || { echo "FAIL: no-includes taskfile rejected" >&2; exit 1; }
+          out=$(task ci:check:taskfile TASKFILE_YAML=fixtures/ci/broken/public-include.yaml 2>&1) && { echo "FAIL: public include accepted" >&2; exit 1; }
+          case "$out" in
+            *": public"*) echo "PASS: public include rejected" ;;
+            *) printf 'FAIL: unexpected output\n%s\n' "$out" >&2; exit 1 ;;
+          esac
+
+  test:kinds:
+    cmds:
+      - cmd: '{{ .PYTHON }} fixtures/kind-schemas/check.py'
+
+  test:dispatch:
+    cmds:
+      - cmd: bash fixtures/manifest-dispatch/check-dispatch.sh
+
+  test:receivers:
+    cmds:
+      - cmd: bash fixtures/manifest-dispatch/check-receivers.sh
+
+  test:runtimes:
+    cmds:
+      - cmd: '{{ .PYTHON }} fixtures/manifest-runtimes/check.py'
