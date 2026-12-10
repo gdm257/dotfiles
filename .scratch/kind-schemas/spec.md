@@ -76,7 +76,7 @@ Schema 由 `task kinds:generate` 从 manifests 生成，由 `task kinds:check` �
 
 ### Generate, check, and sync
 
-- 新增两个顶层任务入口：`task kinds:generate` 写入 `kinds/`，`task kinds:check` 校验同步性并以退出码表达结果。
+- 新增两个顶层任务入口：`task kinds:generate` 写入 `kinds/`，`task kinds:check` 校验同步性并以退出码表达结果。实现任务放在 `internal: true` 的 include 中，顶层 `taskfile.yaml` 在 manifest 任务之前显式定义 `kinds:generate` / `kinds:check` wrapper，与 `manifests:*` 对 `manifest:dispatch` 的模式一致。
 - `check` 重新推导并与磁盘比对；发现漂移、缺失 Kind、或 `kinds/` 中存在当前 manifest 不使用的 `*.json` 时报错退出非 0，错误信息列出涉及的 Kind 与文件。
 - `generate` 是收敛操作：删除当前 Kind 集合之外的 `kinds/*.json`，保留 `kinds/README.md` 等非 `*.json` 文件。
 - 输出确定：顶层键与 `properties` 按键排序，2 空格缩进，文件尾换行，UTF-8；内容未变化的文件不重写。

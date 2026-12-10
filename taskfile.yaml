@@ -21,10 +21,11 @@ includes:
     dir: "."
     optional: false
     internal: true
-  kinds:
+  kinds_impl:
     taskfile: "./taskfile.d/kinds.yaml"
     dir: "."
     optional: false
+    internal: true
 
 tasks:
   default:
@@ -63,6 +64,22 @@ tasks:
     desc: "run dotbot with test-plugins config"
     cmds:
       - dotbot -v -d . -c ./dotbot-configs/test-plugins.yaml
+
+  kinds:generate:
+    desc: "generate kinds/<kind>.json JSON schemas from manifests"
+    cmds:
+      - task: kinds_impl:generate
+        vars:
+          MANIFESTS: "{{ .MANIFESTS }}"
+          KINDS_DIR: "{{ .KINDS_DIR }}"
+
+  kinds:check:
+    desc: "check kinds/<kind>.json is in sync with manifests"
+    cmds:
+      - task: kinds_impl:check
+        vars:
+          MANIFESTS: "{{ .MANIFESTS }}"
+          KINDS_DIR: "{{ .KINDS_DIR }}"
 
   manifests:ansible-collection:install:
     desc: "install ansible collections"
