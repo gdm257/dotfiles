@@ -10,6 +10,9 @@ items:
     name: DiagTrack
     state: disabled
   - kind: windows-service
+    name: HuaweiHiSuiteService
+    state: manual
+  - kind: windows-service
     name: MapsBroker
     state: disabled
   - kind: windows-service
