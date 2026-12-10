@@ -1,0 +1,2 @@
+items:
+  - { kind: alpha, name: bad-platform, platforms: [bsd] }

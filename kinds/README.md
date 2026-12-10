@@ -1,23 +1,20 @@
 # Kind JSON Schemas
 
-`kinds/<kind>.json` are JSON Schemas for Manifest Items, one file per Kind in use. They are
-generated from `manifests/`; do not edit them by hand.
+`kinds/<kind>.json` 是 Manifest Item 的 JSON Schema，每个当前使用的 Kind 一份，由 `manifests/` 生成。禁止手改。
 
 ```sh
-task kinds:generate   # write kinds/*.json from manifests
-task kinds:check      # fail when kinds/*.json drift from manifests
+task kinds:generate   # 从 manifests 写入 kinds/*.json
+task kinds:check      # kinds/*.json 与 manifests 漂移时失败
 ```
 
-Every schema contains these common fields:
+每份 schema 固定包含这些通用字段：
 
-| field | shape |
+| 字段 | 形状 |
 |---|---|
-| `kind` | `const`, the only required field |
+| `kind` | `const`，唯一结构必填 |
 | `name` | string |
-| `labels` | array of `key=value` strings |
-| `annotations` | array of free-form strings |
-| `platforms` | string or string array (engine-reserved) |
+| `labels` | `key=value` 字符串数组 |
+| `annotations` | 自由字符串数组 |
+| `platforms` | 引擎保留键，string 或 string 数组 |
 
-Kind-specific fields and their types come from the Items that currently use the Kind. Nested
-objects are not expanded, and `additionalProperties: true` keeps the open declaration-field
-model: Receivers remain the authority for field requiredness and value domains.
+Kind 专属字段与类型来自当前使用该 Kind 的 Item。嵌套对象不展开，`additionalProperties: true` 保持开放声明字段模型：字段必填性与值域仍由 Receiver 决定。

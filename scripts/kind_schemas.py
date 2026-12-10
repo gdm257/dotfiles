@@ -1,11 +1,6 @@
-"""Generate per-Kind JSON Schemas from manifest Items.
-
-Schemas are derived, not authored: a Kind's field set and types come from the Items that
-currently use it. Run via `task kinds:generate` / `task kinds:check`.
-"""
+"""Generate per-Kind JSON Schemas from the Items that currently use each Kind."""
 import argparse
 import json
-import re
 import shutil
 import subprocess
 import sys
@@ -13,15 +8,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TASK = shutil.which("task")
-KIND = re.compile(r"^[a-z0-9][a-z0-9-]*$")
-RESERVED = {"kind", "group", "platforms"}
-COMMON = {"kind", "name", "labels", "annotations", "platforms"}
+ENGINE_KEYS = {"kind", "group", "platforms"}
+COMMON_FIELDS = {"kind", "name", "labels", "annotations", "platforms"}
 SCHEMA = "https://json-schema.org/draft/2020-12/schema"
 TYPE_ORDER = ["string", "integer", "number", "boolean", "array", "object", "null"]
 
 
 def fail(message):
-    print(f"kind_schemas: {message}", file=sys.stderr)
+    print(f"kinds: {message}", file=sys.stderr)
     raise SystemExit(1)
 
 
@@ -33,7 +27,7 @@ def render_all(manifests_dir):
             TASK,
             "--silent",
             "--taskfile",
-            str(ROOT / "taskfile.d" / "kinds.yaml"),
+            str(ROOT / "taskfile.d" / "kinds-dump.yaml"),
             "--dir",
             str(ROOT),
             "dump",
@@ -57,14 +51,36 @@ def render_all(manifests_dir):
             data = json.loads(payload)
         except json.JSONDecodeError as error:
             fail(f"cannot parse {path}: {error}")
+        # fromYaml returns nil for empty manifests; the engine treats that as empty.
         if data is None:
-            fail(f"cannot parse {path}")
+            data = {}
         rendered[path] = data
     if not rendered:
         fail(f"no manifest found in {manifests_dir}")
     return rendered
 
 
+def validate_platforms(manifest, number, value):
+    if isinstance(value, str):
+        values = [value]
+    elif isinstance(value, list):
+        for entry in value:
+            if not isinstance(entry, str):
+                fail(f"{manifest}: item #{number} invalid platform '{entry}'")
+        values = value
+    else:
+        fail(f"{manifest}: item #{number} invalid platform '{value}'")
+    for platform in values:
+        parts = platform.split("/")
+        if (
+            parts[0] not in ("windows", "linux", "darwin")
+            or len(parts) > 2
+            or (len(parts) == 2 and parts[1] == "")
+        ):
+            fail(f"{manifest}: item #{number} invalid platform '{platform}'")
+
+
+# Mirrors manifest:dispatch expansion and validation; schemas must match engine output.
 def walk(manifest, data):
     if not isinstance(data, dict):
         fail(f"{manifest}: manifest is not a map")
@@ -88,7 +104,9 @@ def walk(manifest, data):
             members = groups[name] or []
             if not isinstance(members, list):
                 fail(f"{manifest}: group '{name}' is not a list")
-            defaults = {key: value for key, value in raw.items() if key not in RESERVED}
+            if "platforms" in raw:
+                validate_platforms(manifest, number + 1, raw["platforms"])
+            defaults = {key: value for key, value in raw.items() if key not in ENGINE_KEYS}
             for member in members:
                 number += 1
                 if not isinstance(member, dict):
@@ -97,6 +115,8 @@ def walk(manifest, data):
                     fail(f"{manifest}: item #{number} nested group '{member['group']}'")
                 if not isinstance(member.get("kind"), str):
                     fail(f"{manifest}: item #{number} missing or non-scalar kind")
+                if "platforms" in member:
+                    validate_platforms(manifest, number, member["platforms"])
                 item = dict(member)
                 for key, value in defaults.items():
                     item.setdefault(key, value)
@@ -105,6 +125,8 @@ def walk(manifest, data):
             number += 1
             if not isinstance(raw.get("kind"), str):
                 fail(f"{manifest}: item #{number} missing or non-scalar kind")
+            if "platforms" in raw:
+                validate_platforms(manifest, number, raw["platforms"])
             yield raw
 
 
@@ -131,7 +153,7 @@ def type_expr(types):
     return ordered[0] if len(ordered) == 1 else ordered
 
 
-def typed(types):
+def type_schema(types):
     schema = {"type": type_expr(types)}
     if "object" in types:
         schema["additionalProperties"] = True
@@ -139,9 +161,9 @@ def typed(types):
 
 
 def field_schema(record):
-    schema = typed(record["types"])
+    schema = type_schema(record["types"])
     if "array" in record["types"]:
-        schema["items"] = typed(record["items"]) if record["items"] else {}
+        schema["items"] = type_schema(record["items"]) if record["items"] else {}
     return schema
 
 
@@ -150,11 +172,11 @@ def collect(manifests):
     for manifest, data in manifests.items():
         for item in walk(manifest, data):
             kind = item["kind"]
-            if not KIND.match(kind):
-                fail(f"{manifest}: invalid kind '{kind}'")
+            if not kind or kind in {".", ".."} or any(ch in '<>:"/\\|?*' for ch in kind):
+                fail(f"{manifest}: unsafe kind '{kind}' for a schema filename")
             fields = kinds.setdefault(kind, {})
             for key, value in item.items():
-                if key in COMMON:
+                if key in COMMON_FIELDS:
                     continue
                 record = fields.setdefault(key, {"types": set(), "items": set()})
                 record["types"].add(type_name(value))
@@ -194,39 +216,46 @@ def dump(schema):
     return json.dumps(schema, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
 
 
+def stale_paths(out, expected):
+    if not out.exists():
+        return []
+    return [path for path in sorted(out.glob("*.json")) if path.stem not in expected]
+
+
+def payloads(schemas):
+    return {kind: dump(schema).encode("utf-8") for kind, schema in schemas.items()}
+
+
 def generate(schemas, out):
     out.mkdir(parents=True, exist_ok=True)
-    expected = set(schemas)
-    written = unchanged = removed = 0
-    for kind, schema in schemas.items():
+    expected = payloads(schemas)
+    written = unchanged = 0
+    for kind, payload in expected.items():
         path = out / f"{kind}.json"
-        payload = dump(schema).encode("utf-8")
         if path.exists() and path.read_bytes() == payload:
             unchanged += 1
         else:
             path.write_bytes(payload)
             written += 1
-    for path in out.glob("*.json"):
-        if path.stem not in expected:
-            path.unlink()
-            removed += 1
+    removed = 0
+    for path in stale_paths(out, expected):
+        path.unlink()
+        removed += 1
     print(f"kinds:generate: {written} written, {unchanged} unchanged, {removed} removed")
     return 0
 
 
 def check(schemas, out):
+    expected = payloads(schemas)
     problems = []
-    expected = set(schemas)
-    for kind, schema in schemas.items():
+    for kind, payload in expected.items():
         path = out / f"{kind}.json"
         if not path.exists():
             problems.append(f"missing {path}")
-        elif path.read_bytes() != dump(schema).encode("utf-8"):
+        elif path.read_bytes() != payload:
             problems.append(f"out of date {path}")
-    if out.exists():
-        for path in sorted(out.glob("*.json")):
-            if path.stem not in expected:
-                problems.append(f"stale {path}")
+    for path in stale_paths(out, expected):
+        problems.append(f"stale {path}")
     for problem in problems:
         print(f"kinds:check: {problem}", file=sys.stderr)
     if problems:

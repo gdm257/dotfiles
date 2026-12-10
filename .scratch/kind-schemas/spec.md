@@ -42,13 +42,13 @@ Schema 由 `task kinds:generate` 从 manifests 生成，由 `task kinds:check` �
 
 ## Implementation Decisions
 
-### 交付物与文件形状
+### Deliverable and file shape
 
 - 在仓库根的 `kinds/` 下生成 `<kind-name>.json`，一个 Kind 一份，文件名与 Kind 标量完全一致（Kind 约定小写 kebab-case）。
 - 每份文件自包含：JSON Schema draft 2020-12（`$schema` 指向 `https://json-schema.org/draft/2020-12/schema`），不设 `$id`，不用 `$ref` 拆分公共片段，`title` 为 Kind 名。
 - 顶层为 `type: object`，`additionalProperties: true`，`required` 仅含 `kind`。
 
-### 通用字段
+### Common fields
 
 - 每份 schema 的 `properties` 固定包含：
   - `kind`：`{ "const": "<kind-name>" }`，结构必填。
@@ -59,10 +59,10 @@ Schema 由 `task kinds:generate` 从 manifests 生成，由 `task kinds:check` �
 - `group` 只存在于 `items` 的引用条目，展开后的 Item 不携带它，因此不进入 schema。
 - 四个通用元数据字段之外的字段一律可选；Receiver 仍是字段必填性与值域的唯一权威。
 
-### Kind 字段推导
+### Kind field derivation
 
 - 数据源为 `manifests/*.yaml`。按引擎语义展开：处理 `items` 的内联 Item 与 `{group: <name>}` 引用，引用条目上除 `kind`/`platforms`/`group` 外的字段作为 defaults 下传给组内未声明该键的成员。
-- 不应用 `platforms` 过滤：schema 覆盖 Item 在任意平台上的形态。
+- 不应用 `platforms` 过滤：schema 覆盖 Item 在任意平台上的形态；但仍按引擎值域校验 `platforms`（`windows` / `linux` / `darwin`，可带 `/arch`）。
 - 未被任何 `items` 引用的 Group 不参与推导，因为引擎不会迭代它们；被引用的 Group 全部参与。
 - 每个 Kind 的字段集合为其展开后所有 Item 上出现过的非保留字段之并集。
 - 字段类型从观测值推导，规则固定：
@@ -74,24 +74,25 @@ Schema 由 `task kinds:generate` 从 manifests 生成，由 `task kinds:check` �
 - 不生成 `enum`：值域（如 `state`、`scope`、`mode`）由各 Receiver 就地校验，schema 不复制一份会过期的枚举。
 - 不生成除 `kind` 以外的 `required`：字段是否必填由 Receiver 决定，schema 不从"当前恰好都写了"推断必填。
 
-### 生成、检查与同步
+### Generate, check, and sync
 
 - 新增两个顶层任务入口：`task kinds:generate` 写入 `kinds/`，`task kinds:check` 校验同步性并以退出码表达结果。
 - `check` 重新推导并与磁盘比对；发现漂移、缺失 Kind、或 `kinds/` 中存在当前 manifest 不使用的 `*.json` 时报错退出非 0，错误信息列出涉及的 Kind 与文件。
 - `generate` 是收敛操作：删除当前 Kind 集合之外的 `kinds/*.json`，保留 `kinds/README.md` 等非 `*.json` 文件。
 - 输出确定：顶层键与 `properties` 按键排序，2 空格缩进，文件尾换行，UTF-8；内容未变化的文件不重写。
-- 实现用一个仓库内脚本承载推导逻辑，只依赖标准库与仓库既有工具；YAML 解析复用引擎同款解析器（通过一个 internal 的 YAML→JSON helper task），不引入新的 YAML 依赖，并让 `@` 开头标量等宽松语法与引擎行为一致。
+- 实现用一个仓库内脚本承载推导逻辑，只依赖标准库与仓库既有工具；YAML 解析复用引擎同款解析器（通过一个独立的、不加入 task list 的 YAML→JSON helper taskfile），不引入新的 YAML 依赖，并让 `@` 开头标量等宽松语法与引擎行为一致。
 - 脚本接受可选的 manifest 根目录与输出目录覆盖（默认仓库内 `manifests/` 与 `kinds/`），供 fixture 在不触碰真实树的情况下跑 generate/check。
-- 解析或结构错误（未知 group、嵌套 group、非 map Item、缺 kind 等）沿用引擎的失败语义，错误信息带 manifest 路径与展开序号，生成整体失败，不写半套结果。
+- 空 manifest（`fromYaml` 返回 nil）按引擎语义视为空；非法 `platforms`、未知 group、嵌套 group、非 map Item、缺 kind 等结构错误仍响亮失败，错误信息带 manifest 路径与展开序号，生成整体失败，不写半套结果。
 - 在 `kinds/README.md` 写明：schema 由 manifests 派生、不要手改、重新生成与检查命令、以及 `additionalProperties: true` 的开放字段约定。
 
-### 契约边界
+### Contract boundaries
 
 - 不修改引擎或 Receiver；manifest 语义不变。唯一例外是 `manifests/dsh.yaml` 的 `@` 开头标量补引号（10 处）：原先 `fromYaml` 解析失败后被引擎的 `default dict` 静默吞掉，整个 manifest 从未被 dispatch；补引号后该 manifest 首次真正生效。
 - 这些 schema 是派生文档，不是 Kind 注册表；ADR-0002 的"kind 无中心注册表、语义由 Receiver 决定"继续成立。
 - 不把 schema 接入 dispatch 做运行期校验；引擎保持零语义。
+- Kind 值域仍由 Receiver 决定；生成器只为文件名安全拒绝路径分隔符与 Windows 非法字符，不额外要求小写 kebab-case。
 
-### 形状契约（示例，非最终文件）
+### Shape contract (example, not final files)
 
 以当前 `env-var` 为例，schema 内容如下（实际文件按键排序；此处只展示形状）：
 
@@ -124,9 +125,11 @@ Schema 由 `task kinds:generate` 从 manifests 生成，由 `task kinds:check` �
   - 未被引用的 Group 不产生 Kind；
   - 同一 Kind 在多个平台上的 Item 都参与推导；
   - Kind 消失后对应 schema 被删除；
-  - manifest 结构错误时响亮失败。
+  - manifest 结构错误时响亮失败；
+  - 空或仅注释 manifest 按引擎语义视为空；
+  - 非法 `platforms` 响亮失败。
 - 断言方式沿用仓库既有 fixture 风格：shell/标准库断言生成文件的关键事实（文件名集合、`kind` const、通用字段、字段类型、`additionalProperties`），而不是维护整份 golden JSON。
-- 对真实树跑一条端到端检查：`task kinds:generate` 后 `git diff --exit-code kinds/` 干净，且 manifests 中的 Kind 集合与 `kinds/*.json` 文件名集合相等；`task kinds:check` 返回 0。
+- 对真实树跑一条端到端检查：`task kinds:generate` 前后 `kinds/` 内容逐字节一致（等价于 `git diff --exit-code kinds/`），且 manifests 中的 Kind 集合与 `kinds/*.json` 文件名集合相等；`task kinds:check` 返回 0。
 - Prior art：`fixtures/manifest-dispatch/` + `check-dispatch.sh`、`fixtures/manifest-runtimes/check.py`。均为从仓库根手工重放的断言脚本，不接 CI。
 - 编辑器消费是一次性手工冒烟：把某个单 Kind 的 manifest 指向对应 schema，确认补全与类型诊断生效；不落自动化测试。
 

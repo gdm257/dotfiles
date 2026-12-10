@@ -1,0 +1,33 @@
+version: "3"
+
+tasks:
+  dump-one:
+    internal: true
+    silent: true
+    requires:
+      vars: [MANIFEST]
+    vars:
+      _YAML:
+        sh: 'printf "%s" "$(< "{{.MANIFEST}}")"'
+      _MANIFEST:
+        ref: 'fromYaml ._YAML'
+    env:
+      MANIFEST_JSON: '{{ toJson ._MANIFEST }}'
+    cmds:
+      - cmd: 'printf "%s\t%s\n" "{{.MANIFEST}}" "$MANIFEST_JSON"'
+
+  dump:
+    desc: "render manifests as path<TAB>JSON lines for kind schema generation"
+    silent: true
+    requires:
+      vars: [MANIFESTS_DIR]
+    vars:
+      _FILES:
+        sh: 'printf "%s\n" "{{.MANIFESTS_DIR}}"/*.yaml'
+      _LIST:
+        ref: 'splitList "\n" (trimAll "\n" (replace "\\" "/" ._FILES))'
+    cmds:
+      - for: { var: _LIST, as: _F }
+        task: dump-one
+        vars:
+          MANIFEST: '{{ ._F }}'
