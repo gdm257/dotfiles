@@ -43,7 +43,7 @@
     "research": "f2d6425b15cf3100d5c3eb4305a8e817174b8e5fa1fde6e06ad4b61321c32a60",
     "resolving-merge-conflicts": "9072fa5a56004c0c6abfa073dfb2629c9ac49118d38406b65f6313f0b8f45711",
     "retro": "8453fe3cad96ed9bc4914273060fb12bd8e5cce8b186db598a5d73c4271f1e30",
-    "semble": "e9f15e336dcfd7ac0ceed9af94a0e761e0b9f37bbc023b0ccf9bb62dc2f871b6",
+    "semble": "79d63347cba6afbd1f7e0bf615679f63657c09b2073be3f73612985704447866",
     "statechart": "231e6c49dae391fb5266b137c0136f8ad635b26d772c693343c39b651c08d859",
     "tdd": "aaed5857190bc8088332725c9c8deecf560744f6f7ef0bdfccf4bdf3fe678c16",
     "to-spec": "f525dab8b9bd3961aa4813d8568ef6184f6e24aad5a020e129165ca6c220f836",
@@ -100,7 +100,7 @@
     "research": 1794750192781262500,
     "resolving-merge-conflicts": 1794750192782195300,
     "retro": 1796649933235775900,
-    "semble": 1794750192788242700,
+    "semble": 1796904925594088500,
     "statechart": 1796649913793892100,
     "tdd": 1794750192824899600,
     "to-spec": 1794750192828185800,
@@ -227,5 +227,5 @@
     "writing-fragments": "writing-fragments",
     "writing-shape": "writing-shape"
   },
-  "updated_at": "2026-12-07T23:10:05.7711624+09:00"
+  "updated_at": "2026-12-10T21:15:44.5856947+09:00"
 }

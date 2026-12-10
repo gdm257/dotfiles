@@ -1874,14 +1874,14 @@
     "semble": {
       "source": "https://github.com/gdm257/cc-plugins.git/plugins/semble/skills/semble",
       "type": "github-subdir",
-      "installed_at": "2026-11-14T04:16:43.9758041+08:00",
+      "installed_at": "2026-12-10T21:15:24.9908774+09:00",
       "repo_url": "https://github.com/gdm257/cc-plugins.git",
       "subdir": "plugins/semble/skills/semble",
-      "version": "d7236db",
-      "tree_hash": "df3b1a9f32e5fc6c25cc00b08873cc8328436881",
-      "commit": "d7236db3b24fa5a5c997d7d83d96c822320dac74",
+      "version": "c5c91f5",
+      "tree_hash": "f538727844cbe53f244160ca013c41a6b3435885",
+      "commit": "c5c91f5a4f6316990c0ddf379b5f824b06cea7f0",
       "file_hashes": {
-        "SKILL.md": "sha256:f88721dd0c61b4e5a03e62f5b96f006a18e834f29524b16d2902f3e20ccdbfb0"
+        "SKILL.md": "sha256:d810629a92616e61eb5b70d496906a12ea4323d01d8df79606ec2b9a4de10f0e"
       }
     },
     "session-history": {
