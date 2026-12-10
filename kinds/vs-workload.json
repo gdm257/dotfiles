@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "annotations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "include_recommended": {
+      "type": "boolean"
+    },
+    "install_path": {
+      "type": "string"
+    },
+    "kind": {
+      "const": "vs-workload"
+    },
+    "labels": {
+      "items": {
+        "pattern": "^[^=]+=",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "name": {
+      "type": "string"
+    },
+    "platforms": {
+      "items": {
+        "type": "string"
+      },
+      "type": [
+        "string",
+        "array"
+      ]
+    },
+    "workload": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind"
+  ],
+  "title": "vs-workload",
+  "type": "object"
+}

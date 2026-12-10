@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "annotations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "feature": {
+      "type": "string"
+    },
+    "kind": {
+      "const": "windows-feature"
+    },
+    "labels": {
+      "items": {
+        "pattern": "^[^=]+=",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "name": {
+      "type": "string"
+    },
+    "platforms": {
+      "items": {
+        "type": "string"
+      },
+      "type": [
+        "string",
+        "array"
+      ]
+    }
+  },
+  "required": [
+    "kind"
+  ],
+  "title": "windows-feature",
+  "type": "object"
+}

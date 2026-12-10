@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "alternaives": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "alternatives": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "annotations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "deps": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "elevated": {
+      "type": "boolean"
+    },
+    "global": {
+      "type": "boolean"
+    },
+    "hold": {
+      "type": "boolean"
+    },
+    "kind": {
+      "const": "scoop-app"
+    },
+    "labels": {
+      "items": {
+        "pattern": "^[^=]+=",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "name": {
+      "type": "string"
+    },
+    "platforms": {
+      "items": {
+        "type": "string"
+      },
+      "type": [
+        "string",
+        "array"
+      ]
+    },
+    "state": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind"
+  ],
+  "title": "scoop-app",
+  "type": "object"
+}

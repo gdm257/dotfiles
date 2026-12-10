@@ -1,0 +1,3 @@
+items:
+  - { kind: gamma, platforms: windows, n: 1 }
+  - { kind: gamma, platforms: [linux], n: 2.5 }

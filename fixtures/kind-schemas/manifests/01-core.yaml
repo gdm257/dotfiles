@@ -1,0 +1,13 @@
+groups:
+  shared:
+    - { kind: alpha, name: group-a }
+    - { kind: alpha, name: group-b, mode: slow }
+  unused:
+    - { kind: ghost, name: never }
+
+items:
+  - { kind: alpha, name: inline-a, mode: fast, count: 2 }
+  - { group: shared, tier: gold }
+  - { kind: beta, tokens: [x, y], enabled: true }
+  - { kind: beta, tokens: [] }
+  - { kind: delta, labels: [k=v], annotations: [free] }

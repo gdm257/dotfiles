@@ -21,6 +21,10 @@ includes:
     dir: "."
     optional: false
     internal: true
+  kinds:
+    taskfile: "./taskfile.d/kinds.yaml"
+    dir: "."
+    optional: false
 
 tasks:
   default:
