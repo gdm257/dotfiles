@@ -18,3 +18,4 @@ python.uv_venv_auto = true
 
 "pipx:browser-harness" = { version = "latest", os = ["windows"] }
 "pipx:phone-harness" = { version = "latest", os = ["windows"] }
+"pipx:dettato" = { version = "latest", os = ["windows"] }
