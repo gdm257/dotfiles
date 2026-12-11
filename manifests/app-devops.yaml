@@ -238,8 +238,8 @@ groups:
   - { kind: scoop-app, name: protobuf }
 
   kotlin:
-  - { kind: scoop-app, name: main/android-cli, alternatives: [gdm257/mobilecli], state: absent }
-  - { kind: scoop-app, name: main/android-clt }
+  - { kind: scoop-app, name: main/android-cli, alternatives: [gdm257/mobilecli] }
+  - { kind: scoop-app, name: main/android-clt, alternatives: [main/android-cli], state: absent }
   - { kind: scoop-app, name: adb }
   - { kind: scoop-app, name: gdm257/mobilecli, alternatives: [phone-harness], state: absent }
   # - { kind: scoop-app, name: kotlin }
