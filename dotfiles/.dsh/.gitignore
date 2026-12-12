@@ -1,6 +1,7 @@
 # secrets
 .credentials.yaml
 .anonymous-user-id
+telemetry.json
 
 # runtime state
 sessions/
@@ -24,3 +25,4 @@ node_modules/
 integrations/**/group-history.sqlite*
 integrations/**/group-files/
 integrations/**/bots/*/state.json
+integrations/
