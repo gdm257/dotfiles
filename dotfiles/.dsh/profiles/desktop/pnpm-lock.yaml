@@ -10,25 +10,25 @@ importers:
     dependencies:
       '@dingyi222666/dsh-wakatime':
         specifier: 0.2.10
-        version: 0.2.10(@deepseek-ai/schemastery@3.19.0)
+        version: 0.2.10(@deepseek-ai/schemastery@3.20.0)
       '@gdm257/dsh-browser-use-playwright-bundle':
         specifier: github:gdm257/cc-plugins#path:plugins/dsh-browser-use-playwright-bundle
-        version: https://codeload.github.com/gdm257/cc-plugins/tar.gz/78b016cdd70034f3b2c23d528e0c90b51daf9b6e#path:plugins/dsh-browser-use-playwright-bundle
+        version: https://codeload.github.com/gdm257/cc-plugins/tar.gz/7ded9be2b972baa199af3cbf46a34ecc091df33d#path:plugins/dsh-browser-use-playwright-bundle
       '@gdm257/dsh-cc-prompt':
         specifier: github:gdm257/cc-plugins#path:plugins/dsh-cc-prompt
         version: https://codeload.github.com/gdm257/cc-plugins/tar.gz/1cf2e02ec9277bc5c47f405f46fcc5f8846948bc#path:plugins/dsh-cc-prompt
       '@xmanrui/dsh-im':
-        specifier: 5.11.0
-        version: 5.11.0(debug@4.4.3)
+        specifier: 5.13.1
+        version: 5.13.1(debug@4.4.3)
       dsh-better-edit:
         specifier: 1.3.1
         version: 1.3.1
       dsh-better-sidebar:
-        specifier: 0.33.0
-        version: 0.33.0(@deepseek-ai/schemastery@3.19.0)
+        specifier: 0.34.0
+        version: 0.34.0(@deepseek-ai/schemastery@3.20.0)
       dsh-cc-ecosystem:
         specifier: 0.7.2
-        version: 0.7.2(@deepseek-ai/schemastery@3.19.0)
+        version: 0.7.2(@deepseek-ai/schemastery@3.20.0)
       dsh-lantern:
         specifier: 0.1.5
         version: 0.1.5
@@ -39,44 +39,49 @@ importers:
         specifier: 1.1.6
         version: 1.1.6
       dshmarket:
-        specifier: 1.85.1
-        version: 1.85.1(@deepseek-ai/schemastery@3.19.0)
+        specifier: 1.88.1
+        version: 1.88.1(@deepseek-ai/schemastery@3.20.0)
 
 packages:
 
   '@borewit/text-codec@0.2.3':
     resolution: {integrity: sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw==}
 
-  '@deepseek-ai/cosmokit@1.9.0':
-    resolution: {integrity: sha512-5O1S53mZiJyZYcvxxD0Qv1EY7qFPSxbGyD8CbVK6gw7W9FvcXZj2YIX1ZkOqyQQ3Xt2rFkZDHJv0+V3Zmmp8CA==}
+  '@deepseek-ai/cosmokit@1.10.0':
+    resolution: {integrity: sha512-VsMEVAWWunVrksLYkVQAsfi/HXRswXaxzW3uP2ChLbTE6KWWXC9TbLYab3mYH2Mjrt10eIpN/+8HjhK22FQ8EQ==}
 
-  '@deepseek-ai/dsh-browser-use@0.2.2-rc.5':
-    resolution: {integrity: sha512-Y1YHV6RS2YSPpYYHsIvmnR/Kk1wFJg7w4NXKorMd5lJKXKQqlAlGH1mUFWo8oi7VX6ACW5ecOaCZNWVYKoFlMA==}
+  '@deepseek-ai/dsh-brand@0.3.0-rc.1':
+    resolution: {integrity: sha512-/O7mqWbsgWvI2MsQ/AHmrfNselNz5uh3cETGGXsM4DGAo1lhCVpYvPOBtiAml9K36C6lRQkuOURTibaRs5M+dA==}
     peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
-      '@deepseek-ai/dsh-brand': 0.2.2-rc.5
+      '@deepseek-ai/cordis': ~4.2.0
 
-  '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp@0.2.2-rc.5':
-    resolution: {integrity: sha512-TIj07mpdLw040M8ZM0yZ2kWgJH4vk/1CzoCxMRBoazu5wwSBT9btIRNLJgZL3+HPwpTqIGiplZvwYt5ZjrAcdw==}
+  '@deepseek-ai/dsh-browser-use@0.3.0-rc.1':
+    resolution: {integrity: sha512-O3hW/FDyNvDI7dinlh0a+i+Zg/x4Kl8OR/r5TdAecQUBo1xTmv9TXD+JKaEW7rERBKhVLI080A3z9bjerP/Tdw==}
     peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
-      '@deepseek-ai/dsh-agent': 0.2.2-rc.5
-      '@deepseek-ai/dsh-browser-use': 0.2.2-rc.5
-      '@deepseek-ai/dsh-system-prompt': 0.2.2-rc.5
-      '@deepseek-ai/dsh-tools': 0.2.2-rc.5
-      '@deepseek-ai/dsh-working-directory': 0.2.2-rc.5
+      '@deepseek-ai/cordis': ~4.2.0
 
-  '@deepseek-ai/dsh-experimental-browser-use-runtime@0.2.2-rc.5':
-    resolution: {integrity: sha512-vQET+79eBEjWpHH5U+OlpRlasrObvcuW6I907xYYN1aQ2yR85XtzmcmXXZ0ahc1xGBzK7MGLvBKjtq/+WzDpjg==}
+  '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp@0.3.0-rc.1':
+    resolution: {integrity: sha512-YGAderIjhQV5Kd9TgDy1R5DRnr3apWLUILmLY7F1soL2lRZbyAqqRx/xvHdNIRPSHJAtRASyJq0vZPUAa7jKig==}
     peerDependencies:
-      '@deepseek-ai/cordis': ~4.1.0
-      '@deepseek-ai/dsh-agent': 0.2.2-rc.5
-      '@deepseek-ai/dsh-browser-use': 0.2.2-rc.5
-      '@deepseek-ai/dsh-mcp-client': 0.2.2-rc.5
-      '@deepseek-ai/dsh-scope': 0.2.2-rc.5
-      '@deepseek-ai/dsh-system-prompt': 0.2.2-rc.5
-      '@deepseek-ai/dsh-tools': 0.2.2-rc.5
-      '@deepseek-ai/dsh-working-directory': 0.2.2-rc.5
+      '@deepseek-ai/cordis': ~4.2.0
+      '@deepseek-ai/dsh-agent': 0.3.0-rc.1
+      '@deepseek-ai/dsh-browser-use': 0.3.0-rc.1
+      '@deepseek-ai/dsh-system-prompt': 0.3.0-rc.1
+      '@deepseek-ai/dsh-tools': 0.3.0-rc.1
+      '@deepseek-ai/dsh-working-directory': 0.3.0-rc.1
+
+  '@deepseek-ai/dsh-experimental-browser-use-runtime@0.3.0-rc.1':
+    resolution: {integrity: sha512-8jxNDmga7usksOiJzq65dNrUVfipAPkPMQJr3CmnscbaWJnokEnHCt9FXYCcJcpX303cGUV6LmfWXQ1XvVeFEw==}
+    peerDependencies:
+      '@deepseek-ai/cordis': ~4.2.0
+      '@deepseek-ai/dsh-agent': 0.3.0-rc.1
+      '@deepseek-ai/dsh-browser-use': 0.3.0-rc.1
+      '@deepseek-ai/dsh-error': 0.3.0-rc.1
+      '@deepseek-ai/dsh-mcp-client': 0.3.0-rc.1
+      '@deepseek-ai/dsh-scope': 0.3.0-rc.1
+      '@deepseek-ai/dsh-system-prompt': 0.3.0-rc.1
+      '@deepseek-ai/dsh-tools': 0.3.0-rc.1
+      '@deepseek-ai/dsh-working-directory': 0.3.0-rc.1
 
   '@deepseek-ai/dsh-hook-protocol@0.1.5-rc.3':
     resolution: {integrity: sha512-Sfnwzsoa30wyCZs79J3dULjQjUIoufgtAYXkvmq5DH+oXAZxxqZLP/MXAHhNxR6HEGzqx3JCuKqQsUnzFQPfaQ==}
@@ -86,8 +91,8 @@ packages:
       '@deepseek-ai/dsh-session': ^0.1.5-rc.3
       '@deepseek-ai/dsh-shell': ^0.1.5-rc.3
 
-  '@deepseek-ai/schemastery@3.19.0':
-    resolution: {integrity: sha512-bDXoYQa7ghAhmdYD5VPlzKxEzJV/aKkz5l4V5h1u06z8GAPN1ROewSjvR9WiXhpa52E9fng8lpH5QdCRIQgnyQ==}
+  '@deepseek-ai/schemastery@3.20.0':
+    resolution: {integrity: sha512-5jjK2uORfj3SK+mcoK+4gBCIDxuoL1mI3BQ5IDoAgRBQE98Znuxg6CBsyJAebuQY5iVbRfACFzggUg7qVW9B+Q==}
 
   '@dingyi222666/dsh-wakatime@0.2.10':
     resolution: {integrity: sha512-hqksDmzKOqPN+BgORLhK/QcKDEPdtLFp99jU0g1BHzg9eP6cJHzFWMoc7Wur7/xAgqoZsUAU0iR++6PDvfDoRg==}
@@ -100,9 +105,9 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@gdm257/dsh-browser-use-playwright-bundle@https://codeload.github.com/gdm257/cc-plugins/tar.gz/78b016cdd70034f3b2c23d528e0c90b51daf9b6e#path:plugins/dsh-browser-use-playwright-bundle':
-    resolution: {gitHosted: true, integrity: sha512-zXLhOznLv8rAKNeF8mZcEO2Z28oKJ7JrS+Y+E2LjCKozLj5s4v+gZhymbmcKCA2CRS+lj/TlvkCO2PhGC+gHiQ==, path: plugins/dsh-browser-use-playwright-bundle, tarball: https://codeload.github.com/gdm257/cc-plugins/tar.gz/78b016cdd70034f3b2c23d528e0c90b51daf9b6e}
-    version: 1.0.2
+  '@gdm257/dsh-browser-use-playwright-bundle@https://codeload.github.com/gdm257/cc-plugins/tar.gz/7ded9be2b972baa199af3cbf46a34ecc091df33d#path:plugins/dsh-browser-use-playwright-bundle':
+    resolution: {gitHosted: true, integrity: sha512-B5jj97iWvV0torJAvyDSFAsXWe1RHLA04nkcZAil1nGx1JAFksCDF2ZXiy5u1Ak4EE5iqHLhI48QaqpjeuJwBQ==, path: plugins/dsh-browser-use-playwright-bundle, tarball: https://codeload.github.com/gdm257/cc-plugins/tar.gz/7ded9be2b972baa199af3cbf46a34ecc091df33d}
+    version: 1.0.3
 
   '@gdm257/dsh-cc-prompt@https://codeload.github.com/gdm257/cc-plugins/tar.gz/1cf2e02ec9277bc5c47f405f46fcc5f8846948bc#path:plugins/dsh-cc-prompt':
     resolution: {gitHosted: true, integrity: sha512-lOpp7HZSkxlDFsmObidAt+9Gw3sJ43PQ+5EqCCg68OfpX7Zj7RyAukFmVTHeI6LFPWt0YCAJQvSKfSnMO/O+qg==, path: plugins/dsh-cc-prompt, tarball: https://codeload.github.com/gdm257/cc-plugins/tar.gz/1cf2e02ec9277bc5c47f405f46fcc5f8846948bc}
@@ -320,38 +325,38 @@ packages:
       silk-wasm:
         optional: true
 
-  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.18':
-    resolution: {integrity: sha512-E0ZbTUNj6d28yA+bWQmQSOi5AWjDrP9jPmEDtQBnAzMaNwyl8Hc5oIS+Oczx/1Z7941XVwLBvs8pi7N/9D1Veg==}
+  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.19':
+    resolution: {integrity: sha512-LDattNmiIrBg1tBDegXxCBXp7aLwsZUdFS3w7CM/tisoqOFgwzUSVKomrznq+n7Xb1s9p8fYvBG+e/gOtI+caA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@tencent-qqmail/agently-cli-darwin-x64@1.0.18':
-    resolution: {integrity: sha512-Z/SWqEUGy6in3zXl8VKckLy+MvsK0D9JhmBvQOkkGMw7lcw4lMxxmKuSXeH1A3ILhxlWaIBvuJ8Y70XLssZGMw==}
+  '@tencent-qqmail/agently-cli-darwin-x64@1.0.19':
+    resolution: {integrity: sha512-H1moZc7RZI3w64zn9zkZ//k+l9idwy8W1XvLjXhVtug828NjtWKZD4XSdnvsEkTRyQIwHGxMPtpICcEJTjeueA==}
     cpu: [x64]
     os: [darwin]
 
-  '@tencent-qqmail/agently-cli-linux-arm64@1.0.18':
-    resolution: {integrity: sha512-RFc3un1wk4S2e64mqniAeNxBNnnFNW1+JnFntw3sEdxE5l2Uj8lbbi5kuunnZ9aEPj+tfdsshdb5Rl8qfTBvog==}
+  '@tencent-qqmail/agently-cli-linux-arm64@1.0.19':
+    resolution: {integrity: sha512-+CaOoO+dbo/KjkGNVLV6RpuX1HaQ633Bz4xQQ5Vahn2l5a7aeiKWfqUKSvOS7OntrQsppyJ7McD/OjijudLdvQ==}
     cpu: [arm64]
     os: [linux]
 
-  '@tencent-qqmail/agently-cli-linux-x64@1.0.18':
-    resolution: {integrity: sha512-6+5aBFFoPtscK3jafN1jZ/OK3f4HK0dAKdmHnja71O7BiTGRAGIUe6Ygd/ysiqouPXkvedZpVbLlHxoykNgpgA==}
+  '@tencent-qqmail/agently-cli-linux-x64@1.0.19':
+    resolution: {integrity: sha512-L1vJUJGPtu+/V+EVGa73kJFUt+CTuobGBrGKkoARJTheUwTUmjJcM5dV6jhu+BI5BKQdRvCVvSI5U9uoyNDX1Q==}
     cpu: [x64]
     os: [linux]
 
-  '@tencent-qqmail/agently-cli-win32-arm64@1.0.18':
-    resolution: {integrity: sha512-jy/N+h3rkJgo27FtfIf83H189dAyhtfnhrEtzREP7oPKsQT2dpOQWn2iy8wOKX0lDVHFyKiXAm5iRRzxc0mztw==}
+  '@tencent-qqmail/agently-cli-win32-arm64@1.0.19':
+    resolution: {integrity: sha512-h1jK2rJSGMFJYVMqNNJpF8DIEZiI6l3tqdfd0qvpRzFZhEPVSsl9sLgMKBlrlf2kuPQrtielBGZ228ZUf1K/mg==}
     cpu: [arm64]
     os: [win32]
 
-  '@tencent-qqmail/agently-cli-win32-x64@1.0.18':
-    resolution: {integrity: sha512-LNFFyWOm3lE53ux9jpxSdzhbjceUk0mIb2Q314y4mkWR0Q1lP2IFRPlDdwPqSmI0Y7MphuH6AwHQeAojzsfJmQ==}
+  '@tencent-qqmail/agently-cli-win32-x64@1.0.19':
+    resolution: {integrity: sha512-qwIKfkOlbomWsw/5nA2m5LN8XYskFzSowRM9U4A4i2Z+JmqQE/yNZQNYqyCe/3bBILGY4z6iMnYAMnZG9mYQMg==}
     cpu: [x64]
     os: [win32]
 
-  '@tencent-qqmail/agently-cli@1.0.18':
-    resolution: {integrity: sha512-z4Ps7+X6LWY5P8ZO1vU/sfbqLsaqDfeM4Kot1/UX98ZJuQ80HJMH9cVGghySZNgThiwRABhyh9TLDeG1fYAnFg==}
+  '@tencent-qqmail/agently-cli@1.0.19':
+    resolution: {integrity: sha512-mXb2F7/gXZtOc/fT1J1ZM3f9gyhgI24I3iGD7i1F8vjDR1ED1Fmf7/q+Q0QKGbfbj/90Idu2amTg+/TjJd4sNQ==}
     engines: {node: '>=16'}
     cpu: [x64, arm64]
     os: [darwin, linux, win32]
@@ -367,8 +372,8 @@ packages:
   '@wecom/aibot-node-sdk@1.0.7':
     resolution: {integrity: sha512-51w+sTqunry6GD3HFvmuh0gArMSJDFE418vyvR1wMJHj1N6DaFuGD3HuaY2fazZs3mb9FWeQFX3+vU5t0Qhwmw==}
 
-  '@xmanrui/dsh-im@5.11.0':
-    resolution: {integrity: sha512-iVEpOxSRMXvTjednyAfU1zqIcwUyFVOE83yZDzpI0yy0nmNKqWCO7IViG8OP3D+wRpEvuli81T/AXN7HfLXhcQ==}
+  '@xmanrui/dsh-im@5.13.1':
+    resolution: {integrity: sha512-YkfWgUa62gUKIuqbDmT2Cc1fDjwKRm58OQ7+r6MEiCmjQWaTCt/aNeDQZmTQJd0M//u8SfpYRYTEwNeBvOxPjQ==}
     engines: {node: '>=22.19'}
     hasBin: true
 
@@ -408,8 +413,8 @@ packages:
     resolution: {integrity: sha512-kNOjDqAh7px0XWNI+4QbzoiR/nTkHAWNud2uvnJquD1/x5a7EQZMJT0AczqK0Qn67oY/TTQ1LbUKajZpp3I9tQ==}
     engines: {node: '>=8.0.0'}
 
-  axios@1.21.1:
-    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   body-parser@2.4.0:
     resolution: {integrity: sha512-Ifk1KcLrxaGt1occQagQNFNNOqRt1LFuehEnHHzB8Z6cRgIxRU1TBaiIsUiCdA+gy5PL7Y1IX31DNKkRmxtXjQ==}
@@ -540,33 +545,30 @@ packages:
     resolution: {integrity: sha512-W1+aN8QRSIgz/91+sDoEpgvQ+WcnumvYxVLDPdlkIrbmpJShsdaPXLpJLM8WJuChIClLObGfhHySQqQfRHlcAw==}
     engines: {node: '>=24'}
 
-  dsh-better-sidebar@0.33.0:
-    resolution: {integrity: sha512-ZWiFCkFe9dgl9YvzQSACs+N0stvdyx5SmDFeVrVSs7xQnbtEX78Z/55tmBDvcluBzNPiM5SS4hfa7Q8DgQDxsQ==}
-    engines: {dsh: '>=0.2.2-rc.3 <0.3.0', node: '>=20'}
+  dsh-better-sidebar@0.34.0:
+    resolution: {integrity: sha512-ebDLTS4/0RpIzBivwcPiHXw52S65NYrmjEB364gKCyqVFIbDL8/pcsATMZTChdTga/3sL79KEoCwk1yswRF2sA==}
+    engines: {dsh: '>=0.3.0-rc.1 <0.4.0', node: '>=20'}
     peerDependencies:
-      '@deepseek-ai/cordis': ^4.1.0
-      '@deepseek-ai/dsh-agent': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-client-locale': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-client-ui-conversation': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-client-ui-input-trigger': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-client-ui-primitives': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-client-ui-settings': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-client-ui-sidebar-right': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-client-ui-slots': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-host-webserver': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-llm': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-session': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-settings': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-subagent': ^0.2.2-rc.2
-      '@deepseek-ai/dsh-tools': ^0.2.2-rc.2
-      '@deepseek-ai/schemastery': '>=3.18.5 <4'
-      '@huanlin/dsh-plugin-better-locale': ^0.1.0
+      '@deepseek-ai/cordis': ^4.2.0
+      '@deepseek-ai/dsh-agent': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-client-locale': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-client-ui-conversation': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-client-ui-input-trigger': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-client-ui-primitives': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-client-ui-settings': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-client-ui-sidebar-right': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-client-ui-slots': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-host-webserver': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-llm': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-session': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-settings': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-subagent': ^0.3.0-rc.1
+      '@deepseek-ai/dsh-tools': ^0.3.0-rc.1
+      '@deepseek-ai/schemastery': '>=3.20.0 <4'
       react: ^18.2.0
       react-dom: ^18.2.0
     peerDependenciesMeta:
       '@deepseek-ai/dsh-client-ui-sidebar-right':
-        optional: true
-      '@huanlin/dsh-plugin-better-locale':
         optional: true
 
   dsh-cc-agents@0.7.2:
@@ -704,11 +706,11 @@ packages:
       cordis:
         optional: true
 
-  dshmarket@1.85.1:
-    resolution: {integrity: sha512-hUFnHiqtZiyCctT+E/3WIGsvhL/B9xkj3kVyVEFLMvK4cTevUDtuGdttzRgCoHeDPhAtmQIbUQ2XZWaDFIZUnQ==}
+  dshmarket@1.88.1:
+    resolution: {integrity: sha512-OFog5T8jn+Nf8WjiLTBHBfR2QuIgLSOe1Opn3ywA8IeiquKKjNixdESzt9g6kxo5JD7MVYvD0efK9SdPpfUBsQ==}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
-      '@deepseek-ai/dsh-settings': ^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-settings': ^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1
       '@deepseek-ai/schemastery': ^3.18.1
     peerDependenciesMeta:
       '@deepseek-ai/dsh-settings':
@@ -813,8 +815,8 @@ packages:
       debug:
         optional: true
 
-  form-data@4.0.6:
-    resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
+  form-data@4.0.7:
+    resolution: {integrity: sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g==}
     engines: {node: '>= 6'}
 
   forwarded@0.2.0:
@@ -918,8 +920,8 @@ packages:
   jose@6.2.18:
     resolution: {integrity: sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   json-schema-traverse@1.0.0:
@@ -955,8 +957,8 @@ packages:
     peerDependencies:
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc
 
-  mailparser@3.15.1:
-    resolution: {integrity: sha512-88WQ6MfDw9HNEs3LylYFGf7IrKulLt5ErmLxybwrnGIoK+ZUhUDbfNCzkVcMXpfdyrTcvB9S+APC4IyzlqGPEQ==}
+  mailparser@3.15.4:
+    resolution: {integrity: sha512-Nw1DNeA/jOrfezW5l2trZP4T1p8uCdZdA1wyD2magUIAyyKYp4ZkX/YSQ1g1rCq6oVBpmtNYK8ew5smRBj4+yg==}
     engines: {node: '>=20.0.0'}
 
   math-intrinsics@1.1.0:
@@ -994,8 +996,8 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  nodemailer@10.6.2:
-    resolution: {integrity: sha512-YZFYjE+wUnu1/lCmB/maoHrU2S1WEsHX+1+91CBX4YCEuvr+Gh/ZJ0GWlaaUJ0iMfzKwYEBXfOK4YO5QLEbRMw==}
+  nodemailer@10.6.6:
+    resolution: {integrity: sha512-ExGtgSByaI7csV6iLLlyFGMRo8c9xvVR+p8zvnguI4/ndjIHpAiSlA3mK7G6GGzl6IkCUvdt2ibUnf4SBDOHoA==}
     engines: {node: '>=20.0.0'}
 
   object-assign@4.1.1:
@@ -1084,10 +1086,6 @@ packages:
   proxy-addr@2.0.8:
     resolution: {integrity: sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==}
     engines: {node: '>= 0.10'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   punycode.js@2.3.1:
     resolution: {integrity: sha512-uxFIHU0YlHYhDQtV4R9J6a52SLx28BCjT+4ieh7IGbgwVJWO+km431c4yRlREUAsAmt/uMjQUyQHNEPf0M39CA==}
@@ -1270,8 +1268,8 @@ packages:
     resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
     engines: {node: '>=20.18.1'}
 
-  undici@7.30.2:
-    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   unpipe@1.0.0:
@@ -1340,48 +1338,52 @@ snapshots:
 
   '@borewit/text-codec@0.2.3': {}
 
-  '@deepseek-ai/cosmokit@1.9.0': {}
+  '@deepseek-ai/cosmokit@1.10.0': {}
 
-  '@deepseek-ai/dsh-browser-use@0.2.2-rc.5': {}
+  '@deepseek-ai/dsh-brand@0.3.0-rc.1': {}
 
-  '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp@0.2.2-rc.5(@deepseek-ai/dsh-browser-use@0.2.2-rc.5)':
+  '@deepseek-ai/dsh-browser-use@0.3.0-rc.1': {}
+
+  '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp@0.3.0-rc.1(@deepseek-ai/dsh-browser-use@0.3.0-rc.1)':
     dependencies:
-      '@deepseek-ai/dsh-browser-use': 0.2.2-rc.5
-      '@deepseek-ai/dsh-experimental-browser-use-runtime': 0.2.2-rc.5(@deepseek-ai/dsh-browser-use@0.2.2-rc.5)
+      '@deepseek-ai/dsh-browser-use': 0.3.0-rc.1
+      '@deepseek-ai/dsh-experimental-browser-use-runtime': 0.3.0-rc.1(@deepseek-ai/dsh-browser-use@0.3.0-rc.1)
       '@playwright/mcp': 0.0.80
     transitivePeerDependencies:
+      - '@deepseek-ai/dsh-error'
       - '@deepseek-ai/dsh-mcp-client'
       - '@deepseek-ai/dsh-scope'
 
-  '@deepseek-ai/dsh-experimental-browser-use-runtime@0.2.2-rc.5(@deepseek-ai/dsh-browser-use@0.2.2-rc.5)':
+  '@deepseek-ai/dsh-experimental-browser-use-runtime@0.3.0-rc.1(@deepseek-ai/dsh-browser-use@0.3.0-rc.1)':
     dependencies:
-      '@deepseek-ai/dsh-browser-use': 0.2.2-rc.5
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/dsh-brand': 0.3.0-rc.1
+      '@deepseek-ai/dsh-browser-use': 0.3.0-rc.1
+      '@deepseek-ai/schemastery': 3.20.0
 
   '@deepseek-ai/dsh-hook-protocol@0.1.5-rc.3': {}
 
-  '@deepseek-ai/schemastery@3.19.0':
+  '@deepseek-ai/schemastery@3.20.0':
     dependencies:
-      '@deepseek-ai/cosmokit': 1.9.0
+      '@deepseek-ai/cosmokit': 1.10.0
       '@standard-schema/spec': 1.1.0
 
-  '@dingyi222666/dsh-wakatime@0.2.10(@deepseek-ai/schemastery@3.19.0)':
+  '@dingyi222666/dsh-wakatime@0.2.10(@deepseek-ai/schemastery@3.20.0)':
     dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
 
   '@emnapi/runtime@1.11.3':
     dependencies:
       tslib: 2.9.1
     optional: true
 
-  '@gdm257/dsh-browser-use-playwright-bundle@https://codeload.github.com/gdm257/cc-plugins/tar.gz/78b016cdd70034f3b2c23d528e0c90b51daf9b6e#path:plugins/dsh-browser-use-playwright-bundle':
+  '@gdm257/dsh-browser-use-playwright-bundle@https://codeload.github.com/gdm257/cc-plugins/tar.gz/7ded9be2b972baa199af3cbf46a34ecc091df33d#path:plugins/dsh-browser-use-playwright-bundle':
     dependencies:
-      '@deepseek-ai/dsh-browser-use': 0.2.2-rc.5
-      '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp': 0.2.2-rc.5(@deepseek-ai/dsh-browser-use@0.2.2-rc.5)
+      '@deepseek-ai/dsh-browser-use': 0.3.0-rc.1
+      '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp': 0.3.0-rc.1(@deepseek-ai/dsh-browser-use@0.3.0-rc.1)
     transitivePeerDependencies:
       - '@deepseek-ai/cordis'
       - '@deepseek-ai/dsh-agent'
-      - '@deepseek-ai/dsh-brand'
+      - '@deepseek-ai/dsh-error'
       - '@deepseek-ai/dsh-mcp-client'
       - '@deepseek-ai/dsh-scope'
       - '@deepseek-ai/dsh-system-prompt'
@@ -1551,32 +1553,32 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.18':
+  '@tencent-qqmail/agently-cli-darwin-arm64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-darwin-x64@1.0.18':
+  '@tencent-qqmail/agently-cli-darwin-x64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-linux-arm64@1.0.18':
+  '@tencent-qqmail/agently-cli-linux-arm64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-linux-x64@1.0.18':
+  '@tencent-qqmail/agently-cli-linux-x64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-win32-arm64@1.0.18':
+  '@tencent-qqmail/agently-cli-win32-arm64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli-win32-x64@1.0.18':
+  '@tencent-qqmail/agently-cli-win32-x64@1.0.19':
     optional: true
 
-  '@tencent-qqmail/agently-cli@1.0.18':
+  '@tencent-qqmail/agently-cli@1.0.19':
     optionalDependencies:
-      '@tencent-qqmail/agently-cli-darwin-arm64': 1.0.18
-      '@tencent-qqmail/agently-cli-darwin-x64': 1.0.18
-      '@tencent-qqmail/agently-cli-linux-arm64': 1.0.18
-      '@tencent-qqmail/agently-cli-linux-x64': 1.0.18
-      '@tencent-qqmail/agently-cli-win32-arm64': 1.0.18
-      '@tencent-qqmail/agently-cli-win32-x64': 1.0.18
+      '@tencent-qqmail/agently-cli-darwin-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-darwin-x64': 1.0.19
+      '@tencent-qqmail/agently-cli-linux-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-linux-x64': 1.0.19
+      '@tencent-qqmail/agently-cli-win32-arm64': 1.0.19
+      '@tencent-qqmail/agently-cli-win32-x64': 1.0.19
     optional: true
 
   '@tokenizer/inflate@0.4.1':
@@ -1590,7 +1592,7 @@ snapshots:
 
   '@wecom/aibot-node-sdk@1.0.7(debug@4.4.3)':
     dependencies:
-      axios: 1.21.1(debug@4.4.3)
+      axios: 1.22.0(debug@4.4.3)
       eventemitter3: 5.0.4
       ws: 8.23.0
     transitivePeerDependencies:
@@ -1599,7 +1601,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@xmanrui/dsh-im@5.11.0(debug@4.4.3)':
+  '@xmanrui/dsh-im@5.13.1(debug@4.4.3)':
     dependencies:
       '@matrix-org/olm': 3.2.15
       '@tencent-connect/qqbot-connector': 1.2.0
@@ -1607,12 +1609,12 @@ snapshots:
       '@wecom/aibot-node-sdk': 1.0.7(debug@4.4.3)
       dingtalk-stream: 2.1.4
       imapflow: 2.12.2
-      mailparser: 3.15.1
-      nodemailer: 10.6.2
+      mailparser: 3.15.4
+      nodemailer: 10.6.6
       qrcode: 1.5.4
       undici: 7.30.1
     optionalDependencies:
-      '@tencent-qqmail/agently-cli': 1.0.18
+      '@tencent-qqmail/agently-cli': 1.0.19
       sharp: 0.35.5
     transitivePeerDependencies:
       - '@types/node'
@@ -1663,12 +1665,11 @@ snapshots:
 
   atomic-sleep@1.0.0: {}
 
-  axios@1.21.1(debug@4.4.3):
+  axios@1.22.0(debug@4.4.3):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3)
-      form-data: 4.0.6
+      form-data: 4.0.7
       https-proxy-agent: 5.0.1
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -1768,7 +1769,7 @@ snapshots:
 
   dingtalk-stream@2.1.4:
     dependencies:
-      axios: 1.21.1(debug@4.4.3)
+      axios: 1.22.0(debug@4.4.3)
       debug: 4.4.3
       ws: 8.23.0
     transitivePeerDependencies:
@@ -1806,29 +1807,28 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  dsh-better-sidebar@0.33.0(@deepseek-ai/schemastery@3.19.0):
+  dsh-better-sidebar@0.34.0(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
       ws: 8.23.0
-      yaml: 2.9.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  dsh-cc-agents@0.7.2(@deepseek-ai/schemastery@3.19.0):
+  dsh-cc-agents@0.7.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
       dsh-cc-loader: 0.7.2
 
-  dsh-cc-ecosystem@0.7.2(@deepseek-ai/schemastery@3.19.0):
+  dsh-cc-ecosystem@0.7.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      dsh-cc-agents: 0.7.2(@deepseek-ai/schemastery@3.19.0)
-      dsh-cc-hooks: 0.7.2(@deepseek-ai/schemastery@3.19.0)
+      dsh-cc-agents: 0.7.2(@deepseek-ai/schemastery@3.20.0)
+      dsh-cc-hooks: 0.7.2(@deepseek-ai/schemastery@3.20.0)
       dsh-cc-loader: 0.7.2
-      dsh-cc-mcp: 0.7.2(@deepseek-ai/schemastery@3.19.0)
-      dsh-cc-memory: 0.3.2(@deepseek-ai/schemastery@3.19.0)
-      dsh-cc-permissions: 0.8.2(@deepseek-ai/schemastery@3.19.0)
-      dsh-cc-skills: 0.7.2(@deepseek-ai/schemastery@3.19.0)
+      dsh-cc-mcp: 0.7.2(@deepseek-ai/schemastery@3.20.0)
+      dsh-cc-memory: 0.3.2(@deepseek-ai/schemastery@3.20.0)
+      dsh-cc-permissions: 0.8.2(@deepseek-ai/schemastery@3.20.0)
+      dsh-cc-skills: 0.7.2(@deepseek-ai/schemastery@3.20.0)
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - '@deepseek-ai/cordis'
@@ -1843,10 +1843,10 @@ snapshots:
       - '@deepseek-ai/schemastery'
       - supports-color
 
-  dsh-cc-hooks@0.7.2(@deepseek-ai/schemastery@3.19.0):
+  dsh-cc-hooks@0.7.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
       '@deepseek-ai/dsh-hook-protocol': 0.1.5-rc.3
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
       chokidar: 4.0.3
       dsh-cc-loader: 0.7.2
     transitivePeerDependencies:
@@ -1858,28 +1858,28 @@ snapshots:
     dependencies:
       yaml: 2.9.1
 
-  dsh-cc-mcp@0.7.2(@deepseek-ai/schemastery@3.19.0):
+  dsh-cc-mcp@0.7.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
       '@modelcontextprotocol/sdk': 1.32.2
       dsh-cc-loader: 0.7.2
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - supports-color
 
-  dsh-cc-memory@0.3.2(@deepseek-ai/schemastery@3.19.0):
+  dsh-cc-memory@0.3.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
       dsh-cc-loader: 0.7.2
 
-  dsh-cc-permissions@0.8.2(@deepseek-ai/schemastery@3.19.0):
+  dsh-cc-permissions@0.8.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
       dsh-cc-loader: 0.7.2
 
-  dsh-cc-skills@0.7.2(@deepseek-ai/schemastery@3.19.0):
+  dsh-cc-skills@0.7.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
       dsh-cc-loader: 0.7.2
       yaml: 2.9.1
 
@@ -1893,12 +1893,12 @@ snapshots:
       lucide-react: 0.454.0
       zod: 4.6.7
 
-  dshmarket@1.85.1(@deepseek-ai/schemastery@3.19.0):
+  dshmarket@1.88.1(@deepseek-ai/schemastery@3.20.0):
     dependencies:
-      js-yaml: 4.3.2
-      undici: 7.30.2
+      js-yaml: 4.3.3
+      undici: 7.30.5
     optionalDependencies:
-      '@deepseek-ai/schemastery': 3.19.0
+      '@deepseek-ai/schemastery': 3.20.0
 
   dunder-proto@1.0.1:
     dependencies:
@@ -2019,7 +2019,7 @@ snapshots:
     optionalDependencies:
       debug: 4.4.3
 
-  form-data@4.0.6:
+  form-data@4.0.7:
     dependencies:
       asynckit: 0.4.0
       combined-stream: 1.0.8
@@ -2134,7 +2134,7 @@ snapshots:
 
   jose@6.2.18: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -2165,7 +2165,7 @@ snapshots:
 
   lucide-react@0.454.0: {}
 
-  mailparser@3.15.1:
+  mailparser@3.15.4:
     dependencies:
       '@zone-eu/mailsplit': 5.4.31
       he: 1.2.0
@@ -2173,7 +2173,7 @@ snapshots:
       htmlparser2: 10.1.0
       libmime: 5.6.5
       linkify-it: 6.1.0
-      nodemailer: 10.6.2
+      nodemailer: 10.6.6
       punycode.js: 2.3.1
       tlds: 1.261.0
 
@@ -2201,7 +2201,7 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  nodemailer@10.6.2: {}
+  nodemailer@10.6.6: {}
 
   object-assign@4.1.1: {}
 
@@ -2278,8 +2278,6 @@ snapshots:
     dependencies:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
-
-  proxy-from-env@2.1.0: {}
 
   punycode.js@2.3.1: {}
 
@@ -2494,7 +2492,7 @@ snapshots:
 
   undici@7.30.1: {}
 
-  undici@7.30.2: {}
+  undici@7.30.5: {}
 
   unpipe@1.0.0: {}
 

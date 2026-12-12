@@ -21,7 +21,8 @@
   name: "@deepseek-ai/dsh-client-ui-chat"
   config:
     transcriptView: detailed
-    performanceUsage: compact
+    performanceUsage: detailed
+    foldedReplies: final
 - id: ui-settings
   name: "@deepseek-ai/dsh-client-ui-settings"
   config:
@@ -90,6 +91,10 @@
             maxTokens: 131072
             input:
               - text
+            reasoningEfforts:
+              low: low
+              high: high
+              max: max
           - id: glm-5.3-flash
             name: GLM-5.3-Flash
             contextWindow: 390000
@@ -97,10 +102,18 @@
             input:
               - text
               - image
+            reasoningEfforts:
+              low: low
+              high: high
+              max: max
           - id: glm-5.4
             name: GLM-5.4
             contextWindow: 390000
             maxTokens: 131072
+            reasoningEfforts:
+              low: low
+              high: high
+              max: max
 - id: subagent
   name: "@deepseek-ai/dsh-subagent"
   config:
@@ -120,19 +133,6 @@
   config:
     default: standard
     selectedDefault: ptc
-- id: llm-deepseek
-  name: "@deepseek-ai/dsh-llm-deepseek-api-key"
-  config:
-    models:
-      - id: deepseek-flash
-        name: DeepSeek-V4.1-Flash
-        contextWindow: 300000
-        systemPromptUpdate: in-history
-        toolUpdate: addition-only
-        inputModalities:
-          - text
-          - image
-        maxTokens: 128000
 - id: cot-translation
   name: "@deepseek-ai/dsh-experimental-client-ui-cot-translation"
   config:
@@ -149,5 +149,25 @@
 - id: better-sidebar
   name: dsh-better-sidebar
   config:
-    mobileNoAutoOpen: false
-    mobileDefaultTree: false
+    autoOpenSubagent: false
+    autoOpenJobs: false
+    mobileNoAutoOpen: true
+    mobileDefaultTree: true
+- id: action-cards
+  name: "@deepseek-ai/dsh-action-cards"
+  config:
+    enabled: false
+- id: permission
+  name: "@deepseek-ai/dsh-permission-presets"
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+      danger-full-access:
+        sandbox: danger-full-access
+        approval: never
+    defaultPreset: danger-full-access

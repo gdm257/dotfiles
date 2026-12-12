@@ -4,4 +4,12 @@ packages:
 nodeLinker: hoisted
 autoInstallPeers: false
 minimumReleaseAgeExclude:
-  - '@xmanrui/dsh-im@5.11.0'
+  - '@xmanrui/dsh-im@5.11.0 || 5.13.1'
+  - '@deepseek-ai/cosmokit@1.10.0'
+  - '@deepseek-ai/dsh-brand@0.3.0-rc.1'
+  - '@deepseek-ai/dsh-browser-use@0.3.0-rc.1'
+  - '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp@0.3.0-rc.1'
+  - '@deepseek-ai/dsh-experimental-browser-use-runtime@0.3.0-rc.1'
+  - '@deepseek-ai/schemastery@3.20.0'
+  - dsh-better-sidebar@0.34.0
+  - dshmarket@1.88.1
