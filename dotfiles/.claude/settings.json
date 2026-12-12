@@ -331,6 +331,7 @@
     ],
     "deny": [
       "Agent(Explore)",
+      "Bash(openspec init *)",
       "Bash(scoop install *)",
       "Bash(trellis init *)"
     ]

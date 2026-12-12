@@ -52,289 +52,1318 @@
     "reserved": 80000
   },
   "mcp": {
-    "semble": {
-      "type": "local",
-      "command": [
-        "uvx",
-        "--from",
-        "semble[mcp]",
-        "semble"
-      ],
-      "enabled": true
+    "servers": {
+      "semble": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "--from",
+          "semble[mcp]",
+          "semble"
+        ]
+      }
     }
   },
-  "permission": {
-    "bash": {
-      "trellis init *": "deny",
-      "git push *": "ask",
-      "jj git push *": "ask",
-      "xmake push *": "ask",
-      "xmake publish *": "ask",
-      "xmake release *": "ask",
-      "make push *": "ask",
-      "make publish *": "ask",
-      "make release *": "ask",
-      "task push *": "ask",
-      "task publish *": "ask",
-      "task release *": "ask",
-      "just push *": "ask",
-      "just publish *": "ask",
-      "just release *": "ask",
-      "uv push *": "ask",
-      "uv publish *": "ask",
-      "uv release *": "ask",
-      "poetry push *": "ask",
-      "poetry publish *": "ask",
-      "poetry release *": "ask",
-      "pdm push *": "ask",
-      "pdm publish *": "ask",
-      "pdm release *": "ask",
-      "npm publish *": "ask",
-      "pnpm publish *": "ask",
-      "bun publish *": "ask",
-      "yarn publish *": "ask",
-      "cargo publish *": "ask",
-      "go doc *": "allow",
-      "pydoc *": "allow",
-      "cargo doc *": "allow",
-      "tldx *": "allow",
-      "tldr *": "allow",
-      "curl *": "allow",
-      "wget *": "allow",
-      "http *": "allow",
-      "https *": "allow",
-      "curlie *": "allow",
-      "hurl *": "allow",
-      "xh *": "allow",
-      "grpcurl *": "allow",
-      "ipconfig *": "allow",
-      "ifconfig *": "allow",
-      "ping *": "allow",
-      "dig *": "allow",
-      "dog *": "allow",
-      "doggo *": "allow",
-      "nmap *": "allow",
-      "naabu *": "allow",
-      "tlsx *": "allow",
-      "whosip *": "allow",
-      "whois *": "allow",
-      "hostctl *": "allow",
-      "date *": "allow",
-      "sleep *": "allow",
-      "timeout *": "allow",
-      "cd *": "allow",
-      "pwd *": "allow",
-      "ls *": "allow",
-      "du *": "allow",
-      "dir *": "allow",
-      "test *": "allow",
-      "tree *": "allow",
-      "fd *": "allow",
-      "find *": "allow",
-      "file *": "allow",
-      "codebase-memory-mcp cli *": "allow",
-      "semble *": "allow",
-      "uvx semble *": "allow",
-      "awk *": "allow",
-      "grep *": "allow",
-      "egrep *": "allow",
-      "ugrep *": "allow",
-      "rg *": "allow",
-      "ag *": "allow",
-      "ug *": "allow",
-      "grex *": "allow",
-      "findstr *": "allow",
-      "sttr *": "allow",
-      "cat *": "allow",
-      "less *": "allow",
-      "head *": "allow",
-      "tail *": "allow",
-      "wc *": "allow",
-      "mediainfo *": "allow",
-      "mkdir *": "allow",
-      "touch *": "allow",
-      "ln *": "allow",
-      "cp *": "allow",
-      "echo *": "allow",
-      "atac *": "allow",
-      "sort *": "allow",
-      "tr *": "allow",
-      "sed *": "allow",
-      "sd *": "allow",
-      "sad *": "allow",
-      "jq *": "allow",
-      "yq *": "allow",
-      "xidel *": "allow",
-      "miller *": "allow",
-      "pup *": "allow",
-      "q *": "allow",
-      "pandoc *": "allow",
-      "mkcert *": "allow",
-      "step *": "allow",
-      "oauth2l *": "allow",
-      "oauth2c *": "allow",
-      "clip *": "allow",
-      "xclip *": "allow",
-      "tar *": "allow",
-      "zip *": "allow",
-      "7z *": "allow",
-      "unzip *": "allow",
-      "rmdir *": "allow",
-      "mv *": "allow",
-      "git log *": "allow",
-      "git shortlog *": "allow",
-      "git diff *": "allow",
-      "git status *": "allow",
-      "git submodule status *": "allow",
-      "git submodule sync *": "allow",
-      "git submodule update *": "allow",
-      "git submodule deinit *": "allow",
-      "git fetch *": "allow",
-      "jj help *": "allow",
-      "jj version *": "allow",
-      "jj status *": "allow",
-      "jj diff *": "allow",
-      "jj interdiff *": "allow",
-      "jj log *": "allow",
-      "jj evolog *": "allow",
-      "jj show *": "allow",
-      "jj gerrit *": "allow",
-      "jj sign *": "allow",
-      "jj new *": "allow",
-      "jj commit *": "allow",
-      "jj split *": "allow",
-      "jj root *": "allow",
-      "jj workspace *": "allow",
-      "jj undo *": "allow",
-      "jj redo *": "allow",
-      "gh auth status *": "allow",
-      "gh gist list *": "allow",
-      "gh gist clone *": "allow",
-      "gh gist view *": "allow",
-      "gh issue list *": "allow",
-      "gh issue status *": "allow",
-      "gh issue view *": "allow",
-      "gh pr list *": "allow",
-      "gh pr status *": "allow",
-      "gh pr checks *": "allow",
-      "gh pr diff *": "allow",
-      "gh pr view *": "allow",
-      "gh release list *": "allow",
-      "gh release download *": "allow",
-      "gh release verify *": "allow",
-      "gh release verify-asset *": "allow",
-      "gh release view *": "allow",
-      "gh repo list *": "allow",
-      "gh repo clone *": "allow",
-      "gh repo gitignore *": "allow",
-      "gh repo license *": "allow",
-      "gh repo set-default *": "allow",
-      "gh repo view *": "allow",
-      "gh cache *": "allow",
-      "gh run list *": "allow",
-      "gh run cancel *": "allow",
-      "gh run download *": "allow",
-      "gh run rerun *": "allow",
-      "gh run view *": "allow",
-      "gh run watch *": "allow",
-      "gh workflow list *": "allow",
-      "gh workflow view *": "allow",
-      "gh accessibility *": "allow",
-      "gh actions *": "allow",
-      "gh environment *": "allow",
-      "gh exit-codes *": "allow",
-      "gh formatting *": "allow",
-      "gh mintty *": "allow",
-      "gh reference *": "allow",
-      "gh extension *": "allow",
-      "gh config *": "allow",
-      "gh ruleset *": "allow",
-      "gh search *": "allow",
-      "gh status *": "allow",
-      "cc-sdd *": "allow",
-      "bunx cc-sdd *": "allow",
-      "npx cc-sdd *": "allow",
-      "openspec *": "allow",
-      "bunx @fission-ai/openspec *": "allow",
-      "npx @fission-ai/openspec *": "allow",
-      "openskills *": "allow",
-      "bunx openskills *": "allow",
-      "npx openskills *": "allow",
-      "systemctl status *": "allow",
-      "docker stack config *": "allow",
-      "docker compose config *": "allow",
-      "docker-compose config *": "allow",
-      "gf *": "allow",
-      "ent *": "allow",
-      "go generate *": "allow",
-      "go fmt *": "allow",
-      "gofmt *": "allow",
-      "ruff *": "allow",
-      "biome *": "allow",
-      "prettier *": "allow",
-      "eslint *": "allow",
-      "mypy *": "allow",
-      "pytest *": "allow",
-      "vitest *": "allow",
-      "bunx vitest *": "allow",
-      "npx vitest *": "allow",
-      "flutter test *": "allow",
-      "go test *": "allow",
-      "go build *": "allow",
-      "rustc *": "allow",
-      "cargo build *": "allow",
-      "tsc *": "allow",
-      "vite *": "allow",
-      "esbuild *": "allow",
-      "flutter build *": "allow",
-      "python -m py_compile *": "allow",
-      "py_compile *": "allow",
-      "nix *": "allow",
-      "nix-collect-garbage *": "allow",
-      "nix-store *": "allow",
-      "nix-why-depends *": "allow",
-      "nix-build *": "allow",
-      "nix-env *": "allow",
-      "nixos-rebuild build *": "allow",
-      "nixos-rebuild upgrade *": "allow",
-      "home-manager build *": "allow",
-      "home-manager generations *": "allow",
-      "xmake *": "allow",
-      "cmake *": "allow",
-      "make *": "allow",
-      "task *": "allow",
-      "just *": "allow",
-      "mise run *": "allow",
-      "uv *": "allow",
-      "poetry *": "allow",
-      "rye *": "allow",
-      "pdm *": "allow",
-      "pnpm *": "allow",
-      "bun *": "allow",
-      "deno *": "allow",
-      "yarn *": "allow",
-      "npm *": "allow",
-      "go *": "allow",
-      "cargo *": "allow"
+  "permissions": [
+    {
+      "action": "shell",
+      "resource": "openspec init *",
+      "effect": "deny"
     },
-    "codebase-memory_*": {
-      "*": "allow"
+    {
+      "action": "shell",
+      "resource": "scoop install *",
+      "effect": "deny"
     },
-    "semble_*": {
-      "*": "allow"
+    {
+      "action": "shell",
+      "resource": "trellis init *",
+      "effect": "deny"
     },
-    "open-pencil_*": {
-      "*": "allow"
+    {
+      "action": "shell",
+      "resource": "git push *",
+      "effect": "ask"
     },
-    "codeg_get_session_info": {
-      "*": "allow"
+    {
+      "action": "shell",
+      "resource": "jj git push *",
+      "effect": "ask"
     },
-    "websearch": "deny",
-    "task": {
-      "explore": "deny"
+    {
+      "action": "shell",
+      "resource": "xmake push *",
+      "effect": "ask"
     },
-    "external_directory": {
-      "~/codebase/**": "allow"
+    {
+      "action": "shell",
+      "resource": "xmake publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "xmake release *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "make push *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "make publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "make release *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "task push *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "task publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "task release *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "just push *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "just publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "just release *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "uv push *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "uv publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "uv release *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "poetry push *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "poetry publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "poetry release *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pdm push *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pdm publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pdm release *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "npm publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "bun publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "yarn publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "cargo publish *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "go doc *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pydoc *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cargo doc *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tldx *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tldr *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "curl *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wget *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "http *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "https *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "curlie *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "hurl *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "xh *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "grpcurl *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ipconfig *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ifconfig *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ping *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "dig *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "dog *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "doggo *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nmap *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "naabu *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tlsx *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "whosip *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "whois *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "hostctl *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "date *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "sleep *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "timeout *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cd *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pwd *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ls *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "du *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "dir *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "test *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tree *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "fd *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "find *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "file *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "codebase-memory-mcp cli *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "semble *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "uvx semble *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "awk *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "grep *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "egrep *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ugrep *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "rg *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ag *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ug *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "grex *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "findstr *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "sttr *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cat *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "less *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "head *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tail *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wc *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "mediainfo *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "mkdir *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "touch *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ln *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cp *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "echo *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "atac *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "sort *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tr *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "sed *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "sd *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "sad *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jq *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "yq *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "xidel *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "miller *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pup *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "q *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pandoc *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "mkcert *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "step *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "oauth2l *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "oauth2c *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "clip *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "xclip *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tar *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "zip *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "7z *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "unzip *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "rmdir *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "mv *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git log *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git shortlog *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git submodule status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git submodule sync *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git submodule update *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git submodule deinit *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git fetch *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj help *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj version *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj interdiff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj log *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj evolog *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj gerrit *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj sign *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj new *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj commit *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj split *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj root *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj workspace *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj undo *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "jj redo *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh auth status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh gist list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh gist clone *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh gist view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh issue list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh issue status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh issue view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr checks *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh release list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh release download *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh release verify *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh release verify-asset *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh release view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo clone *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo gitignore *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo license *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo set-default *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh cache *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run cancel *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run download *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run rerun *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run watch *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh workflow list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh workflow view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh accessibility *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh actions *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh environment *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh exit-codes *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh formatting *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh mintty *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh reference *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh extension *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh config *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh ruleset *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh search *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cc-sdd *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "bunx cc-sdd *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx cc-sdd *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "openspec *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "bunx @fission-ai/openspec *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx @fission-ai/openspec *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "openskills *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "bunx openskills *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx openskills *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "systemctl status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "docker stack config *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "docker compose config *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "docker-compose config *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gf *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ent *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "go generate *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "go fmt *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gofmt *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ruff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "biome *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "prettier *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "eslint *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "mypy *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pytest *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "vitest *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "bunx vitest *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx vitest *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "flutter test *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "go test *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "go build *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "rustc *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cargo build *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tsc *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "vite *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "esbuild *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "flutter build *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "python -m py_compile *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "py_compile *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nix *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nix-collect-garbage *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nix-store *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nix-why-depends *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nix-build *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nix-env *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nixos-rebuild build *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nixos-rebuild upgrade *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "home-manager build *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "home-manager generations *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "xmake *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cmake *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "make *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "task *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "just *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "mise run *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "uv *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "poetry *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "rye *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pdm *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "bun *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "deno *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "yarn *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npm *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "go *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "cargo *",
+      "effect": "allow"
+    },
+    {
+      "action": "codebase-memory_*",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "semble_*",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "open-pencil_*",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "codeg_get_session_info",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "websearch",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "subagent",
+      "resource": "explore",
+      "effect": "deny"
+    },
+    {
+      "action": "external_directory",
+      "resource": "~/codebase/**",
+      "effect": "allow"
     }
-  }
+  ]
 }

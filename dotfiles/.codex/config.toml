@@ -9,12 +9,8 @@ model_auto_compact_token_limit = 140000
 model_auto_compact_token_limit_scope = "total"
 model_provider = "custom"
 model_reasoning_effort = "medium"
-project_doc_fallback_filenames = ["CLAUDE.md"]
-project_root_markers = [
-    ".git",
-    ".jj",
-    ".svn",
-]
+project_doc_fallback_filenames = [ "CLAUDE.md" ]
+project_root_markers = [ ".git", ".jj", ".svn" ]
 
 [analytics]
 enabled = false
@@ -36,12 +32,9 @@ hooks = true
 memories = false
 
 [mcp_servers.semble]
-args = [
-    "--from",
-    "semble[mcp]",
-    "semble",
-]
 command = "uvx"
+args = [ "--from", "semble[mcp]", "semble" ]
+default_tools_approval_mode = "approve"
 
 [memories]
 generate_memories = false
