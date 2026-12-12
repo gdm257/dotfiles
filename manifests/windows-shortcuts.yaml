@@ -1,40 +1,36 @@
 # 开始菜单快捷方式清单：Programs 文件夹 .lnk（menu-shortcut），path 相对 Programs 根（system 级相对 CommonPrograms），祖先目录自动创建；scope 缺省 user，system 需管理员；配方固定于 shortcut:apply receiver（幂等收敛，target/args/workdir 漂移即重写，重跑拉回声明值）
 items:
-  - { kind: menu-shortcut, path: 'Scoop Apps\115浏览器', target: 'C:\Users\demo\scoop\apps\115chrome\current\115Chrome\Application\115chrome.exe', workdir: 'C:\Users\demo\scoop\apps\115chrome\current\115Chrome\Application' }
   - { kind: menu-shortcut, path: 'Scoop Apps\115Chrome', target: 'C:\Users\demo\scoop\apps\115chrome\current\115Chrome\Application\115chrome.exe', workdir: 'C:\Users\demo\scoop\apps\115chrome\current\115Chrome\Application' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\115浏览器', target: 'C:\Users\demo\scoop\apps\115chrome\current\115Chrome\Application\115chrome.exe', workdir: 'C:\Users\demo\scoop\apps\115chrome\current\115Chrome\Application' }
   - { kind: menu-shortcut, path: 'Scoop Apps\7-Zip\7-Zip File Manager', target: 'C:\Users\demo\scoop\apps\7zip\current\7zFM.exe', workdir: 'C:\Users\demo\scoop\apps\7zip\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\7-Zip\7-Zip Help', target: 'C:\Users\demo\scoop\apps\7zip\current\7-zip.chm', workdir: 'C:\Users\demo\scoop\apps\7zip\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\光鸭云盘', target: 'C:\Users\demo\scoop\apps\guangyapan\current\guangyapan.exe', workdir: 'C:\Users\demo\scoop\apps\guangyapan\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\果核看图', target: 'C:\Users\demo\scoop\apps\guoheview\current\GuoheView.exe', workdir: 'C:\Users\demo\scoop\apps\guoheview\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\清风输入法', target: 'C:\Users\demo\scoop\apps\windinput\current\wind_portable.exe', workdir: 'C:\Users\demo\scoop\apps\windinput\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\清风输入法 设置', target: 'C:\Users\demo\scoop\apps\windinput\current\wind_setting.exe', workdir: 'C:\Users\demo\scoop\apps\windinput\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\图吧工具箱CE', target: 'C:\Users\demo\scoop\apps\tubatools\current\图吧工具箱WinUI3.exe', workdir: 'C:\Users\demo\scoop\apps\tubatools\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\图吧工具箱PE兼容版', target: 'C:\Users\demo\scoop\apps\tubatools\current\图吧工具箱PE兼容版.exe', workdir: 'C:\Users\demo\scoop\apps\tubatools\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\AIMP', target: 'C:\Users\demo\scoop\apps\aimp\current\AIMP.exe', workdir: 'C:\Users\demo\scoop\apps\aimp\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\AIMP Advanced Tag Editor', target: 'C:\Users\demo\scoop\apps\aimp\current\AIMPate.exe', workdir: 'C:\Users\demo\scoop\apps\aimp\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\AIMP Audio Converter', target: 'C:\Users\demo\scoop\apps\aimp\current\AIMPac.exe', workdir: 'C:\Users\demo\scoop\apps\aimp\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\AIMP', target: 'C:\Users\demo\scoop\apps\aimp\current\AIMP.exe', workdir: 'C:\Users\demo\scoop\apps\aimp\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\AIMP Advanced Tag Editor', target: 'C:\Users\demo\scoop\apps\aimp\current\AIMPate.exe', workdir: 'C:\Users\demo\scoop\apps\aimp\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\AIMP Audio Converter', target: 'C:\Users\demo\scoop\apps\aimp\current\AIMPac.exe', workdir: 'C:\Users\demo\scoop\apps\aimp\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\AliWorkbench', target: 'C:\Program Files\AliWorkbench\AliWorkbench.exe', workdir: 'C:\Program Files\AliWorkbench' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Another Redis Desktop Manager', target: 'C:\Users\demo\scoop\apps\another-redis-desktop-manager\current\Another Redis Desktop Manager.exe', workdir: 'C:\Users\demo\scoop\apps\another-redis-desktop-manager\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Audiveris', target: 'C:\Users\demo\scoop\apps\audiveris\current\Audiveris.exe', workdir: 'C:\Users\demo\scoop\apps\audiveris\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Bethini Pie', target: 'C:\Users\demo\scoop\apps\bethini-pie\current\uv-env.vbs', args: 'uv run Bethini.pyw', workdir: 'C:\Users\demo\scoop\apps\bethini-pie\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Bitwarden', target: 'C:\Users\demo\scoop\apps\bitwarden\current\Bitwarden.exe', workdir: 'C:\Users\demo\scoop\apps\bitwarden\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\BookxNote Pro', target: 'C:\Users\demo\scoop\apps\BookXNotePro\current\BookxNotePro.exe', workdir: 'C:\Users\demo\scoop\apps\BookXNotePro\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Bootice', target: 'C:\Users\demo\scoop\apps\Bootice_kkzzhizhou\current\BOOTICEx64.exe', workdir: 'C:\Users\demo\scoop\apps\Bootice_kkzzhizhou\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Canva Affinity', target: 'C:\Users\demo\scoop\apps\affinity\current\Affinity.exe', workdir: 'C:\Users\demo\scoop\apps\affinity\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Catsxp', target: 'C:\Users\demo\scoop\apps\catsxp\current\catsxp.exe', workdir: 'C:\Users\demo\scoop\apps\catsxp\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Cent Browser', target: 'C:\Users\demo\scoop\apps\centbrowser\current\chrome.exe', workdir: 'C:\Users\demo\scoop\apps\centbrowser\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Cent Browser', target: 'C:\Users\demo\scoop\apps\centbrowser\current\chrome.exe', workdir: 'C:\Users\demo\scoop\apps\centbrowser\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\Cherry Studio', target: 'C:\Users\demo\scoop\apps\cherry-studio-v1\current\Cherry Studio.exe', workdir: 'C:\Users\demo\scoop\apps\cherry-studio-v1\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Clash Party', target: 'C:\Users\demo\scoop\apps\clash-party\current\Clash Party.exe', workdir: 'C:\Users\demo\scoop\apps\clash-party\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\cmake-gui', target: 'C:\Users\demo\scoop\apps\cmake\current\bin\cmake-gui.exe', workdir: 'C:\Users\demo\scoop\apps\cmake\current\bin' }
   - { kind: menu-shortcut, path: 'Scoop Apps\CMWTAT Digital Edition', target: 'C:\Users\demo\scoop\apps\CMWTAT_Digital_Edition\current\CMWTAT_Digital.exe', workdir: 'C:\Users\demo\scoop\apps\CMWTAT_Digital_Edition\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\CNPrintClient', target: 'C:\Program Files (x86)\CNPrintTool\CNPrintClient.exe', workdir: 'C:\Program Files (x86)\CNPrintTool' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Collection Manager', target: 'C:\Users\demo\scoop\apps\collection-manager\current\CollectionManager.App.WinForms.exe', workdir: 'C:\Users\demo\scoop\apps\collection-manager\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\ComfyUI Nvidia', target: 'C:\Users\demo\scoop\apps\comfyui\current\run_nvidia_gpu.bat', workdir: 'C:\Users\demo\scoop\apps\comfyui\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\ContextMenuManager', target: 'C:\Users\demo\scoop\apps\context-menu-manager\current\context-menu-manager.exe', workdir: 'C:\Users\demo\scoop\apps\context-menu-manager\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Corel Capture 2020', target: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current\Corel Capture 2020.exe', workdir: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Corel FontManager 2020', target: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current\Corel FontManager 2020.exe', workdir: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Corel PhotoPaint 2020', target: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current\Corel PhotoPaint 2020.exe', workdir: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\CorelDRAW 2020', target: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current\CorelDRAW 2020 Portable.exe', workdir: 'C:\Users\demo\scoop\apps\coreldraw-graphics-suite-2020\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\CUERipper', target: 'C:\Users\demo\scoop\apps\cuetools\current\CUERipper.exe', workdir: 'C:\Users\demo\scoop\apps\cuetools\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\CUETools', target: 'C:\Users\demo\scoop\apps\cuetools\current\CUETools.exe', workdir: 'C:\Users\demo\scoop\apps\cuetools\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\CUERipper', target: 'C:\Users\demo\scoop\apps\cuetools\current\CUERipper.exe', workdir: 'C:\Users\demo\scoop\apps\cuetools\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\CUETools', target: 'C:\Users\demo\scoop\apps\cuetools\current\CUETools.exe', workdir: 'C:\Users\demo\scoop\apps\cuetools\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\DanmakuFactory', target: 'C:\Users\demo\scoop\apps\danmakufactory\current\DanmakuFactory.exe', workdir: 'C:\Users\demo\scoop\apps\danmakufactory\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\DB Browser for SQLCipher', target: 'C:\Users\demo\scoop\apps\sqlitebrowser\current\DB Browser for SQLCipher.exe', workdir: 'C:\Users\demo\scoop\apps\sqlitebrowser\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\DB Browser for SQLite', target: 'C:\Users\demo\scoop\apps\sqlitebrowser\current\DB Browser for SQLite.exe', workdir: 'C:\Users\demo\scoop\apps\sqlitebrowser\current' }
@@ -51,8 +47,8 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Eudic', target: 'C:\Users\demo\scoop\apps\eudic\current\eudic.exe', workdir: 'C:\Users\demo\scoop\apps\eudic\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Everything', target: 'C:\Users\demo\scoop\apps\everything\current\everything.exe', workdir: 'C:\Users\demo\scoop\apps\everything\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\FastStone Image Viewer', target: 'C:\Users\demo\scoop\apps\fsviewer\current\FSViewer.exe', workdir: 'C:\Users\demo\scoop\apps\fsviewer\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Feishin', target: 'C:\Users\demo\scoop\apps\feishin\current\Feishin.exe', workdir: 'C:\Users\demo\scoop\apps\feishin\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Flyoobe', target: 'C:\Users\demo\scoop\apps\flyoobe\current\Flyoobe.exe', workdir: 'C:\Users\demo\scoop\apps\flyoobe\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Feishin', target: 'C:\Users\demo\scoop\apps\feishin\current\Feishin.exe', workdir: 'C:\Users\demo\scoop\apps\feishin\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Flyoobe', target: 'C:\Users\demo\scoop\apps\flyoobe\current\Flyoobe.exe', workdir: 'C:\Users\demo\scoop\apps\flyoobe\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\Frpc-Desktop', target: 'C:\Users\demo\scoop\apps\frpc-desktop\current\Frpc-Desktop.exe', workdir: 'C:\Users\demo\scoop\apps\frpc-desktop\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Game Cheats Manager', target: 'C:\Users\demo\scoop\apps\game-cheats-manager\current\Game Cheats Manager.exe', workdir: 'C:\Users\demo\scoop\apps\game-cheats-manager\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\GCM', target: 'C:\Users\demo\scoop\apps\git-credential-manager\current\git-credential-manager.exe', workdir: 'C:\Users\demo\scoop\apps\git-credential-manager\current' }
@@ -76,10 +72,10 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Inno Setup', target: 'C:\Users\demo\scoop\apps\innosetup-portapps\current\innosetup-portable.exe', workdir: 'C:\Users\demo\scoop\apps\innosetup-portapps\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\itch', target: 'C:\Users\demo\scoop\apps\itch\current\itch.exe', workdir: 'C:\Users\demo\scoop\apps\itch\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\KaTrain', target: 'C:\Users\demo\scoop\apps\katrain\current\KaTrain.exe', workdir: 'C:\Users\demo\scoop\apps\katrain\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Keppy''s MIDI Converter', target: 'C:\Users\demo\scoop\apps\keppy-midi-converter\current\KeppyMIDIConverter.exe', workdir: 'C:\Users\demo\scoop\apps\keppy-midi-converter\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Keppy''s MIDI Converter', target: 'C:\Users\demo\scoop\apps\keppy-midi-converter\current\KeppyMIDIConverter.exe', workdir: 'C:\Users\demo\scoop\apps\keppy-midi-converter\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\KeyFinder', target: 'C:\Users\demo\scoop\apps\keyfinder\current\KeyFinder.exe', workdir: 'C:\Users\demo\scoop\apps\keyfinder\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\KeySteer', target: 'C:\Users\demo\scoop\apps\keysteer\current\KeySteer.exe', workdir: 'C:\Users\demo\scoop\apps\keysteer\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Kiva-MIDI', target: 'C:\Users\demo\scoop\apps\kiva\current\Kiva.exe', workdir: 'C:\Users\demo\scoop\apps\kiva\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Kiva-MIDI', target: 'C:\Users\demo\scoop\apps\kiva\current\Kiva.exe', workdir: 'C:\Users\demo\scoop\apps\kiva\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\KopiaUI', target: 'C:\Users\demo\scoop\apps\kopiaui\current\KopiaUI.exe', workdir: 'C:\Users\demo\scoop\apps\kopiaui\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Less MSIérables', target: 'C:\Users\demo\scoop\apps\lessmsi\current\lessmsi-gui.exe', workdir: 'C:\Users\demo\scoop\apps\lessmsi\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\LiteMonitor', target: 'C:\Users\demo\scoop\apps\lite-monitor\current\LiteMonitor.exe', workdir: 'C:\Users\demo\scoop\apps\lite-monitor\current' }
@@ -93,9 +89,9 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\MAS', target: 'C:\Users\demo\scoop\apps\microsoft-activation-scripts\current\MAS.cmd', workdir: 'C:\Users\demo\scoop\apps\microsoft-activation-scripts\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\MiTeC System Information X', target: 'C:\Users\demo\scoop\apps\msix\current\MSIX.exe', workdir: 'C:\Users\demo\scoop\apps\msix\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Moonlight', target: 'C:\Users\demo\scoop\apps\moonlight\current\Moonlight.exe', workdir: 'C:\Users\demo\scoop\apps\moonlight\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\mpvnet', target: 'C:\Users\demo\scoop\apps\mpv.net-dw\current\mpvnet.exe', workdir: 'C:\Users\demo\scoop\apps\mpv.net-dw\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\MuseScore', target: 'C:\Users\demo\scoop\apps\musescore\current\bin\MuseScore.exe', workdir: 'C:\Users\demo\scoop\apps\musescore\current\bin' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\MusicLyricApp', target: 'C:\Users\demo\scoop\apps\163MusicLyrics\current\MusicLyricApp.exe', workdir: 'C:\Users\demo\scoop\apps\163MusicLyrics\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\mpvnet', target: 'C:\Users\demo\scoop\apps\mpv.net-dw\current\mpvnet.exe', workdir: 'C:\Users\demo\scoop\apps\mpv.net-dw\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\MuseScore', target: 'C:\Users\demo\scoop\apps\musescore\current\bin\MuseScore.exe', workdir: 'C:\Users\demo\scoop\apps\musescore\current\bin', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\MusicLyricApp', target: 'C:\Users\demo\scoop\apps\163MusicLyrics\current\MusicLyricApp.exe', workdir: 'C:\Users\demo\scoop\apps\163MusicLyrics\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\MyKeymap', target: 'C:\Users\demo\scoop\apps\mykeymap\current\MyKeymap.exe', workdir: 'C:\Users\demo\scoop\apps\mykeymap\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\NanaZip', target: 'C:\Users\demo\scoop\apps\nanazip\current\NanaZip.Modern.FileManager.exe', workdir: 'C:\Users\demo\scoop\apps\nanazip\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\NirSoft\ShellExView - Lists the installed shell extensions', target: 'C:\Users\demo\scoop\apps\shellexview\current\shexview.exe', workdir: 'C:\Users\demo\scoop\apps\shellexview\current' }
@@ -117,11 +113,12 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Photocraft', target: 'C:\Users\demo\scoop\apps\photocraft\current\photocraft.exe', workdir: 'C:\Users\demo\scoop\apps\photocraft\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\PhotoScissors 5', target: 'C:\Users\demo\scoop\apps\photo-scissors\current\PhotoScissors-5.0-64.exe', workdir: 'C:\Users\demo\scoop\apps\photo-scissors\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Playnite', target: 'C:\Users\demo\scoop\apps\playnite\current\Playnite.DesktopApp.exe', workdir: 'C:\Users\demo\scoop\apps\playnite\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\PotPlayer', target: 'C:\Users\demo\scoop\apps\potplayer\current\PotPlayer64.exe', workdir: 'C:\Users\demo\scoop\apps\potplayer\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\PotPlayer Mini', target: 'C:\Users\demo\scoop\apps\potplayer\current\PotPlayerMini64.exe', workdir: 'C:\Users\demo\scoop\apps\potplayer\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\PotPlayer', target: 'C:\Users\demo\scoop\apps\potplayer\current\PotPlayer64.exe', workdir: 'C:\Users\demo\scoop\apps\potplayer\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\PotPlayer Mini', target: 'C:\Users\demo\scoop\apps\potplayer\current\PotPlayerMini64.exe', workdir: 'C:\Users\demo\scoop\apps\potplayer\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\PowerShell', target: 'C:\Users\demo\scoop\apps\powershell\current\pwsh.exe', workdir: 'C:\Users\demo\scoop\apps\powershell\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Project 86', target: 'C:\Users\demo\scoop\apps\project-86\current\Project-86.exe', workdir: 'C:\Users\demo\scoop\apps\project-86\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\ProxyPin', target: 'C:\Users\demo\scoop\apps\proxypin\current\ProxyPin.exe', workdir: 'C:\Users\demo\scoop\apps\proxypin\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\ProxyCrab', target: 'C:\Users\demo\scoop\apps\proxycrab\current\ProxyCrab\proxy-crab-t.exe', workdir: 'C:\Users\demo\scoop\apps\proxycrab\current\ProxyCrab' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\ProxyPin', target: 'C:\Users\demo\scoop\apps\proxypin\current\ProxyPin.exe', workdir: 'C:\Users\demo\scoop\apps\proxypin\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\PYAS', target: 'C:\Users\demo\scoop\apps\pyas\current\PYAS.exe', workdir: 'C:\Users\demo\scoop\apps\pyas\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\qBittorrent Enhanced Edition', target: 'C:\Users\demo\scoop\apps\qbittorrent-enhanced\current\qbittorrent.exe', workdir: 'C:\Users\demo\scoop\apps\qbittorrent-enhanced\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\QQ', target: 'C:\Users\demo\scoop\apps\qq-nt\current\QQ.exe', workdir: 'C:\Users\demo\scoop\apps\qq-nt\current' }
@@ -129,7 +126,7 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Rclone Browser', target: 'C:\Users\demo\scoop\apps\rclone-browser\current\RcloneBrowser.exe', workdir: 'C:\Users\demo\scoop\apps\rclone-browser\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Reaper', target: 'C:\Users\demo\scoop\apps\reaper\current\reaper.exe', workdir: 'C:\Users\demo\scoop\apps\reaper\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Registry Finder', target: 'C:\Users\demo\scoop\apps\registry-finder\current\RegistryFinder.exe', workdir: 'C:\Users\demo\scoop\apps\registry-finder\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\ReinaManager', target: 'C:\Users\demo\scoop\apps\ReinaManager\current\ReinaManager.exe', workdir: 'C:\Users\demo\scoop\apps\reinamanager\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\ReinaManager', target: 'C:\Users\demo\scoop\apps\ReinaManager\current\ReinaManager.exe', workdir: 'C:\Users\demo\scoop\apps\reinamanager\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\Rufus', target: 'C:\Users\demo\scoop\apps\rufus\current\rufus.exe', workdir: 'C:\Users\demo\scoop\apps\rufus\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\ScreenOff', target: 'C:\Users\demo\scoop\apps\screenoff\current\ScreenOff.exe', workdir: 'C:\Users\demo\scoop\apps\screenoff\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\SGDBoop', target: 'C:\Users\demo\scoop\apps\sgdboop\current\SGDBoop.exe', workdir: 'C:\Users\demo\scoop\apps\sgdboop\current' }
@@ -137,6 +134,7 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Snap2IMG', target: 'C:\Users\demo\scoop\apps\snap2img\current\Snap2IMG.exe', workdir: 'C:\Users\demo\scoop\apps\snap2img\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Snappy Driver Installer Origin', target: 'C:\Users\demo\scoop\apps\snappy-driver-installer-origin\current\SDIO.exe', workdir: 'C:\Users\demo\scoop\apps\snappy-driver-installer-origin\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Snow Shot', target: 'C:\Users\demo\scoop\apps\snowshot\current\snow_shot.exe', workdir: 'C:\Users\demo\scoop\apps\snowshot\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\SnowAir', target: 'C:\Users\demo\scoop\apps\snowair\current\snowair.exe', workdir: 'C:\Users\demo\scoop\apps\snowair\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Starward', target: 'C:\Users\demo\scoop\apps\starward\current\Starward.exe', workdir: 'C:\Users\demo\scoop\apps\starward\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Steam', target: 'C:\Users\demo\scoop\apps\steam\current\steam.exe', workdir: 'C:\Users\demo\scoop\apps\steam\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\SumatraPDF', target: 'C:\Users\demo\scoop\apps\sumatrapdf-stable\current\SumatraPDF.exe', workdir: 'C:\Users\demo\scoop\apps\sumatrapdf-stable\current' }
@@ -145,7 +143,7 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Taisei', target: 'C:\Users\demo\scoop\apps\taisei\current\taisei.exe', workdir: 'C:\Users\demo\scoop\apps\taisei\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Telegram', target: 'C:\Users\demo\scoop\apps\telegram\current\Telegram.exe', workdir: 'C:\Users\demo\scoop\apps\telegram\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\thprac', target: 'C:\Users\demo\scoop\apps\thprac\current\thprac.exe', workdir: 'C:\Users\demo\scoop\apps\thprac\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\TMIDI', target: 'C:\Users\demo\scoop\apps\tmidi\current\tmidi.exe', workdir: 'C:\Users\demo\scoop\apps\tmidi\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\TMIDI', target: 'C:\Users\demo\scoop\apps\tmidi\current\tmidi.exe', workdir: 'C:\Users\demo\scoop\apps\tmidi\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\TubaWinUi3 CE', target: 'C:\Users\demo\scoop\apps\tubatools\current\图吧工具箱WinUI3.exe', workdir: 'C:\Users\demo\scoop\apps\tubatools\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\TubaWinUi3 CE for PE', target: 'C:\Users\demo\scoop\apps\tubatools\current\图吧工具箱PE兼容版.exe', workdir: 'C:\Users\demo\scoop\apps\tubatools\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\UniGetUI', target: 'C:\Users\demo\scoop\apps\UniGetUI\current\UniGetUI.exe', workdir: 'C:\Users\demo\scoop\apps\UniGetUI\current' }
@@ -155,10 +153,10 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\ViVeTool GUI', target: 'C:\Users\demo\scoop\apps\vivetool-gui\current\ViVeTool_GUI.exe', workdir: 'C:\Users\demo\scoop\apps\vivetool-gui\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Voltius', target: 'C:\Users\demo\scoop\apps\voltius\current\voltius.exe', workdir: 'C:\Users\demo\scoop\apps\voltius\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\VomiShield', target: 'C:\Users\demo\scoop\apps\VomiShield\current\vomishield.exe', workdir: 'C:\Users\demo\scoop\apps\VomiShield\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\WaveTone', target: 'C:\Users\demo\scoop\apps\wavetone\current\wavetone.exe', workdir: 'C:\Users\demo\scoop\apps\wavetone\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\WaveTone', target: 'C:\Users\demo\scoop\apps\wavetone\current\wavetone.exe', workdir: 'C:\Users\demo\scoop\apps\wavetone\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\WeChat', target: 'C:\Users\demo\scoop\apps\wechat\current\Weixin.exe', workdir: 'C:\Users\demo\scoop\apps\wechat\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\WeCom', target: 'C:\Users\demo\scoop\apps\wecom\current\WXWork.exe', workdir: 'C:\Users\demo\scoop\apps\wecom\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Whistle', target: 'C:\Users\demo\scoop\apps\whistle\current\Whistle.exe', workdir: 'C:\Users\demo\scoop\apps\whistle\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Whistle', target: 'C:\Users\demo\scoop\apps\whistle\current\Whistle.exe', workdir: 'C:\Users\demo\scoop\apps\whistle\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\WindInput', target: 'C:\Users\demo\scoop\apps\windinput\current\wind_portable.exe', workdir: 'C:\Users\demo\scoop\apps\windinput\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\WindInput Settings', target: 'C:\Users\demo\scoop\apps\windinput\current\wind_setting.exe', workdir: 'C:\Users\demo\scoop\apps\windinput\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Windows Terminal', target: 'C:\Users\demo\scoop\apps\windows-terminal\current\WindowsTerminal.exe', workdir: 'C:\Users\demo\scoop\apps\windows-terminal\current' }
@@ -167,6 +165,16 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Wireshark', target: 'C:\Users\demo\scoop\apps\wireshark\current\Wireshark.exe', workdir: 'C:\Users\demo\scoop\apps\wireshark\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\WizTree', target: 'C:\Users\demo\scoop\apps\wiztree\current\WizTree64.exe', workdir: 'C:\Users\demo\scoop\apps\wiztree\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\WPD', target: 'C:\Users\demo\scoop\apps\wpd\current\WPD.exe', workdir: 'C:\Users\demo\scoop\apps\wpd\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\YesPlayMusic', target: 'C:\Users\demo\scoop\apps\yesplaymusic\current\YesPlayMusic.exe', workdir: 'C:\Users\demo\scoop\apps\yesplaymusic\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Zenith', target: 'C:\Users\demo\scoop\apps\zenith\current\Zenith.exe', workdir: 'C:\Users\demo\scoop\apps\zenith\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\YaoPlayer', target: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current\Yaoplayer.exe', workdir: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\YaoPlayer Settings', target: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current\杳知配置助手7.2（MPV）.exe', workdir: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\YesPlayMusic', target: 'C:\Users\demo\scoop\apps\yesplaymusic\current\YesPlayMusic.exe', workdir: 'C:\Users\demo\scoop\apps\yesplaymusic\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Zenith', target: 'C:\Users\demo\scoop\apps\zenith\current\Zenith.exe', workdir: 'C:\Users\demo\scoop\apps\zenith\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\ZTools', target: 'C:\Users\demo\scoop\apps\ztools\current\ZTools.exe', workdir: 'C:\Users\demo\scoop\apps\ztools\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\光鸭云盘', target: 'C:\Users\demo\scoop\apps\guangyapan\current\guangyapan.exe', workdir: 'C:\Users\demo\scoop\apps\guangyapan\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\图吧工具箱CE', target: 'C:\Users\demo\scoop\apps\tubatools\current\图吧工具箱WinUI3.exe', workdir: 'C:\Users\demo\scoop\apps\tubatools\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\图吧工具箱PE兼容版', target: 'C:\Users\demo\scoop\apps\tubatools\current\图吧工具箱PE兼容版.exe', workdir: 'C:\Users\demo\scoop\apps\tubatools\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\杳知MPV', target: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current\Yaoplayer.exe', workdir: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\杳知配置助手', target: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current\杳知配置助手7.2（MPV）.exe', workdir: 'C:\Users\demo\scoop\apps\mpv-yaozhi\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\果核看图', target: 'C:\Users\demo\scoop\apps\guoheview\current\GuoheView.exe', workdir: 'C:\Users\demo\scoop\apps\guoheview\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\清风输入法', target: 'C:\Users\demo\scoop\apps\windinput\current\wind_portable.exe', workdir: 'C:\Users\demo\scoop\apps\windinput\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\清风输入法 设置', target: 'C:\Users\demo\scoop\apps\windinput\current\wind_setting.exe', workdir: 'C:\Users\demo\scoop\apps\windinput\current' }

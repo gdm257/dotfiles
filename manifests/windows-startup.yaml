@@ -10,8 +10,14 @@ items:
     name: KeySteer
     value: '"C:\Users\demo\scoop\apps\keysteer\current\KeySteer.exe"'
   - kind: startup-run
+    name: MicrosoftEdgeAutoLaunch_1330AEC299430D0280EB33AD8D739745
+    state: disabled
+  - kind: startup-run
     name: mihomo-party
     value: '"C:\Users\demo\scoop\apps\clash-party\current\Clash Party.exe"'
+  - kind: startup-run
+    name: OneDrive
+    state: disabled
   - kind: startup-run
     name: Patina
     value: 'C:\Users\demo\scoop\apps\patina\current\Patina.exe --autostart'
