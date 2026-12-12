@@ -1269,120 +1269,120 @@
       }
     },
     "openspec-apply-change": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-apply-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-apply-change",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:53:56.2849612+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-apply-change",
-      "version": "1cf2e02",
-      "tree_hash": "4cc004b1535abb2f792a0269ea7fc194f2850640",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:03.3414608+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-apply-change",
+      "version": "2881824",
+      "tree_hash": "a6d101c33afebfe583f2382acb0d992676e0c7f7",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:ed76b497059613246dfe41edd0bd80f5e8b3655c5a51cb3b4e3078162acdac24"
+        "SKILL.md": "sha256:db257a5123c9552bbc37da1c16bbfd388111d3e11c967d7b734aa05216e08e64"
       }
     },
     "openspec-archive-change": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-archive-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-archive-change",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:53:58.9256769+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-archive-change",
-      "version": "1cf2e02",
-      "tree_hash": "049cc186ce8165b60869c014fde72f0ccd3f383f",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:03.8010962+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-archive-change",
+      "version": "2881824",
+      "tree_hash": "9c820e6e8301620560e480b69289b20a9c94f93d",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:3b52b3a9ff61247af45f7fdaacb7166a224e1c04081ddbc309f353ec01f741b2"
+        "SKILL.md": "sha256:f640747037f784e5efea61d85e6110339035480944513b50ff92301eb97e08c0"
       }
     },
     "openspec-bulk-archive-change": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-bulk-archive-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-bulk-archive-change",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:54:01.6786156+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-bulk-archive-change",
-      "version": "1cf2e02",
-      "tree_hash": "b1dea37501d26385093c3de4d192d0e13b3fbeb7",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:04.1876989+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-bulk-archive-change",
+      "version": "2881824",
+      "tree_hash": "ed5106492e6943a4f2595561ded9f2c67d3732cc",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:27d77c2d6051a18879a6bb7ab66236fc902aa49d4f1fe8c594df432986d5bb87"
+        "SKILL.md": "sha256:3c0f601b335dca8fbe2be006708d2cb5a884706a3f3f92d59b7f747c7f4dda70"
       }
     },
     "openspec-continue-change": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-continue-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-continue-change",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:54:04.3061577+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-continue-change",
-      "version": "1cf2e02",
-      "tree_hash": "30e0fb49428f85b96d5054a0b4f50cc9ba97f181",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:04.5433689+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-continue-change",
+      "version": "2881824",
+      "tree_hash": "95ed59fb56947ac92bbd6bd9d5f9f9a82441a1c7",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:539c3171198f5230c9c0d79bfcc66d3980005b8912f4eced073cf32a7d5fd6f7"
+        "SKILL.md": "sha256:fefdb1d0bf284b22dc7dac270a110b083a905d49d0a9b4e998620c65ced98710"
       }
     },
     "openspec-explore": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-explore",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-explore",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:54:06.8522722+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-explore",
-      "version": "1cf2e02",
-      "tree_hash": "ddc2bcb818011b9faf298aadfe4ee29f49ed15fe",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:04.9238315+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-explore",
+      "version": "2881824",
+      "tree_hash": "a122e25677ac7acd31ea5c973d5c9b5f96db6c36",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:e776f0d8b5e36d2e5fd8149254a95c54008942bd4336d1c67e568c67e45ddcca"
+        "SKILL.md": "sha256:a112b3b8739af80a36c27b678f0d0ebfaa9e55794729b663d7ba5b8c5a59d211"
       }
     },
     "openspec-ff-change": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-ff-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-ff-change",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:54:09.5304283+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-ff-change",
-      "version": "1cf2e02",
-      "tree_hash": "9710046e9d1cde6facbf0e3089173807424f614e",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:05.2835216+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-ff-change",
+      "version": "2881824",
+      "tree_hash": "2968d97d5b677b632a095543a2319f3b0c707d70",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:34e4f252b8b640a4c1f945131fa65a0daad5ebbf12b002c06771fa032ef7c416"
+        "SKILL.md": "sha256:529ca0f084e7081d63f37d1f7f350267e459c0fd2f0aeddba552f153d918268d"
       }
     },
     "openspec-new-change": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-new-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-new-change",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:54:12.2350754+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-new-change",
-      "version": "1cf2e02",
-      "tree_hash": "5734287b50d14ea5065a69ea7bd7b7718c93fbc2",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:05.6287836+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-new-change",
+      "version": "2881824",
+      "tree_hash": "625605f77db34602f631dbb80feb4d06cf53df40",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:cb8c40b50b0c1ad7238c2a7f57def50bea76c2f4218acb15e73f322f78ba713f"
+        "SKILL.md": "sha256:914c8202a299e391b8b29f8e9a9c025e0e8cc9b50f152b8a25a53576ec26202e"
       }
     },
     "openspec-sync-specs": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-sync-specs",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-sync-specs",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:54:14.826711+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-sync-specs",
-      "version": "1cf2e02",
-      "tree_hash": "819c85f7474daf93eff8bcec1d5aa177894c50b5",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:06.0511698+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-sync-specs",
+      "version": "2881824",
+      "tree_hash": "a1fee0ebcb41b64780fd7279eb71ae935bba8d12",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:10616a4935e75bbbe5a4bdc81f19805e648076ba106414ffd361a5ae88f01867"
+        "SKILL.md": "sha256:282d66a928e6548bb70436e3dee129410a4b4a676a614934da84bda1a054a7e4"
       }
     },
     "openspec-update-change": {
-      "source": "https://github.com/gdm257/cc-plugins.git/plugins/openspec-skills/skills/openspec-update-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-update-change",
       "type": "github-subdir",
-      "installed_at": "2026-11-18T04:54:17.4799278+08:00",
-      "repo_url": "https://github.com/gdm257/cc-plugins.git",
-      "subdir": "plugins/openspec-skills/skills/openspec-update-change",
-      "version": "1cf2e02",
-      "tree_hash": "85bd8ea6058efc8e9f34f00d87a9f5e7fff16f11",
-      "commit": "1cf2e02ec9277bc5c47f405f46fcc5f8846948bc",
+      "installed_at": "2026-12-13T06:34:06.4140337+09:00",
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "subdir": "skills/openspec-update-change",
+      "version": "2881824",
+      "tree_hash": "97f98e4e90bcdb707a73e265531bb141a8bdd726",
+      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
       "file_hashes": {
-        "SKILL.md": "sha256:1c2f8d6c270484be6f3ff32f0ad0a2ddabd5fb8eed9c96294a3f596f2285d2d6"
+        "SKILL.md": "sha256:1351cbf78f8662eeab888848a0f210ebddcb0bb3bbf7a94a978b4f93bff9fa6a"
       }
     },
     "output-skill": {
@@ -5624,6 +5624,39 @@
       "repo_url": "https://github.com/Jia-Ethan/pavedpath-code.git",
       "skills": [
         "."
+      ]
+    },
+    {
+      "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
+      "skills": [
+        "skills/openspec",
+        "skills/openspec-apply-change",
+        "skills/openspec-archive-change",
+        "skills/openspec-bulk-archive-change",
+        "skills/openspec-continue-change",
+        "skills/openspec-explore",
+        "skills/openspec-ff-change",
+        "skills/openspec-new-change",
+        "skills/openspec-onboard",
+        "skills/openspec-propose",
+        "skills/openspec-sync-specs",
+        "skills/openspec-update-change",
+        "skills/openspec-verify-change",
+        "test/fixtures/released-output/v1.10.0-amazonq/skills/openspec-explore",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-apply-change",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-archive-change",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-bulk-archive-change",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-continue-change",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-explore",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-ff-change",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-new-change",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-onboard",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-propose",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-sync-specs",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-update-change",
+        "test/fixtures/released-output/v1.16.0-claude-skills/openspec-verify-change",
+        "test/fixtures/released-output/v1.9.0-agents-skills/openspec-propose",
+        "test/fixtures/released-output/v1.9.0-codex-agents-skills/openspec-propose"
       ]
     }
   ]
