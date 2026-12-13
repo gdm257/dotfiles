@@ -1,2 +1,0 @@
-path/one
-path/two
