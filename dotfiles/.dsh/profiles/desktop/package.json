@@ -10,7 +10,7 @@
     "dsh-better-sidebar": "0.34.0",
     "dsh-cc-ecosystem": "0.7.2",
     "dsh-lantern": "0.1.5",
-    "dsh-notify-me": "1.28.5",
+    "dsh-notify-me": "1.28.11",
     "dsh-token-total": "1.1.6",
     "dshmarket": "1.88.1"
   },
@@ -31,13 +31,13 @@
         "dsh-cc-ecosystem",
         "dsh-better-edit",
         "@deepseek-ai/dsh-client-ui-connectors",
-        "@deepseek-ai/dsh-cua-bundle",
         "@deepseek-ai/dsh-experimental-terminal-bundle",
         "@deepseek-ai/dsh-office-frame-forwarding-bundle",
         "@gdm257/dsh-browser-use-playwright-bundle",
         "dsh-better-sidebar",
         "dshmarket",
-        "@xmanrui/dsh-im"
+        "@xmanrui/dsh-im",
+        "dsh-notify-me"
       ]
     }
   }

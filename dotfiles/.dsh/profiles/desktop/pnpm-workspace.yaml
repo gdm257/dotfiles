@@ -13,3 +13,4 @@ minimumReleaseAgeExclude:
   - '@deepseek-ai/schemastery@3.20.0'
   - dsh-better-sidebar@0.34.0
   - dshmarket@1.88.1
+  - dsh-notify-me@1.28.11

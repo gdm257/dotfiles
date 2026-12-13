@@ -4,6 +4,8 @@
 telemetry.json
 
 # runtime state
+attachments/
+cache/
 sessions/
 storages/
 im/

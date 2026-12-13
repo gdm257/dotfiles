@@ -153,6 +153,25 @@
     autoOpenJobs: false
     mobileNoAutoOpen: true
     mobileDefaultTree: true
+    customCss: ""
+    pluginSettings:
+      clues:
+        selection:
+          enabled: true
+          autoRun: true
+          disabled: {}
+          menuOrder:
+            - rewrite
+            - translate
+          rewriteOrder:
+            - expand
+            - humanize
+            - shorten
+            - continue
+          prompts: {}
+          customActions: []
+          translationLanguage: ""
+          translationModel: ""
 - id: action-cards
   name: "@deepseek-ai/dsh-action-cards"
   config:
@@ -171,3 +190,7 @@
         sandbox: danger-full-access
         approval: never
     defaultPreset: danger-full-access
+- id: ui-cua
+  name: "@deepseek-ai/dsh-cua"
+  config:
+    enabled: true
