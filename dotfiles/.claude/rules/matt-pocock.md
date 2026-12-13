@@ -56,6 +56,12 @@ Used by `/wayfinder`. The **map** is a file with one **child** file per ticket.
 - `.scratch/<issue>/` 是草稿，只有当前会话正在进行的 issues、及其显式引用的 other issue (files) 才能参与决策。You MUST ignore 其余未提及的 issues。否则可能会给 codebase 引入错误的或过时的决策。
 - Multi-context MAY be in any descendant directory, which generally keeps same with monorepo like `src/<context>/` `packages/<context>/`.
 - `/implement-spec` 期间 MAY commit，MUST NOT switch branch：禁止在当前 checkout 上执行 `git switch` / `git checkout` 等改变 HEAD 的操作；integration branch 放在独立 git worktree（如 `git worktree add .agents/worktrees/<spec-slug> -b <branch>`）内完成 create / commit / merge / rebase，主 checkout HEAD 保持不动，以便多个 spec 会话并发。
+- `/wayfinder` 补充纪律：
+  - **先 zoom 再问**：认领票后、提问前，按 `map.md` 读完主题相关的已决票原文（不仅看摘要），只以已决票为既定前提。
+  - **先例先行**：机制或选型类 `grilling` 缺少事实依据时，先摆出成熟产品先例与代价（或拆 `research` 票）再请用户拍板。
+  - **清晰提问**：严守 frontier，依赖未决前提的细节留到下一轮；新引入或来自旧草稿的概念先用一句白话交代来源与用途；只把用户明确确认的选项记为已决。
+  - **Pivot 刷新**：推翻既有前提时，把被替代的旧票移入 `Decisions so far` 的「历史留档 / 备选」分区，直接重写受影响 `open` 票的正文与 `Blocked by`；上下文已重时单开短会话做全图 grooming。
+  - **延迟建票**：从草稿或 `Not yet specified` 转化时，只为上游依赖已 `resolved`、即将进入 frontier 的问题建票。
 <!-- rule-matt-pocock-user:end -->
 
 <!-- rule-matt-pocock-domain:start -->
