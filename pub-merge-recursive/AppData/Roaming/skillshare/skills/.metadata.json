@@ -1147,6 +1147,20 @@
         "agents/openai.yaml": "sha256:05758a85e372d079199baadc94c392cddf24d1b85b4b7ee932bc40bbcf58ef9b"
       }
     },
+    "loop-me": {
+      "source": "https://github.com/mattpocock/skills.git/skills/in-progress/loop-me",
+      "type": "github-subdir",
+      "installed_at": "2026-12-14T02:07:47.2002623+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/in-progress/loop-me",
+      "version": "7dd7987",
+      "tree_hash": "a0dfdc3562686d920900973b50289b36e2f7eafe",
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "file_hashes": {
+        "SKILL.md": "sha256:e44d1cc3e760fb86ac42964c2a5f1fcac511715db50fb375f3f7be814de1eaa7",
+        "agents/openai.yaml": "sha256:b66fa10079957051be6a812f45e55b67ac394b71d5ba88349962b4c9205802c3"
+      }
+    },
     "maintain-formal-verification-skill": {
       "source": "https://github.com/backnotprop/pstack.git/skills/maintain-formal-verification-skill",
       "type": "github-subdir",
@@ -1415,6 +1429,26 @@
         "agents/openai.yaml": "sha256:892c9311d307eb4913971222e92dd84ddaffb4a9995208b89d08994f05d0e320",
         "references/extraction-playbook.md": "sha256:1b350d6a9382740fdb1e1e062080d7ae7d4e547b80cb04925b29b721b06e72e1",
         "references/research-rubric.md": "sha256:4d29f009881204dc173e03ad189e7882ee2539c0ac285d05ff0b7ce0df03152e"
+      }
+    },
+    "perfect-docs": {
+      "source": "https://github.com/mattpocock/skills.git/skills/in-progress/perfect-docs",
+      "type": "github-subdir",
+      "installed_at": "2026-12-14T02:19:37.1647487+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/in-progress/perfect-docs",
+      "version": "7dd7987",
+      "tree_hash": "e2bd81a0373198077502fe587598dbf60f1f0f6b",
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "file_hashes": {
+        "SKILL.md": "sha256:77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2",
+        "agents/openai.yaml": "sha256:74ca8cbf9638d07d8b88be028fb5e9435695402f24f6322d58a6fb3e7cb46221",
+        "examples.md": "sha256:97da1794bd3fec31850570c818d5500849f2597ca2ca1aa61d811176b09d2e68",
+        "guides.md": "sha256:e54d633cd0ff3121b221390e6000cd77f1d80eb315756a9c090cb55189ccc58c",
+        "learn.md": "sha256:608a30158ee2fc69342f02939f277eec9cce53f6e4faf9e1dc72e06be76050c7",
+        "links.md": "sha256:8832881e1bb4819351c9da37ba530c68a9b9f83649b5982cc1ac664a0bd6ea5f",
+        "reference.md": "sha256:4b9521bc1ba3d82b004b6949eb1d95ce889c3044a50a8e8b74f93db2efae20ee",
+        "style.md": "sha256:097f7f6b31f9593465f97ee313f9e602846a2e76f35db790b981c4d117fae472"
       }
     },
     "phone-harness": {
@@ -1958,6 +1992,24 @@
       "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
       "file_hashes": {
         "SKILL.md": "sha256:e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc"
+      }
+    },
+    "software-factory": {
+      "source": "https://github.com/mattpocock/skills.git/skills/in-progress/software-factory",
+      "type": "github-subdir",
+      "installed_at": "2026-12-14T02:07:47.7110761+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/in-progress/software-factory",
+      "version": "7dd7987",
+      "tree_hash": "6562f61d6af157b109e7e1f61f670966d62218de",
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "file_hashes": {
+        "EXAMPLE-TASKS.md": "sha256:31c73748cd47b040fb11737f47634bba63b32cc6680000a9b22b6bc898155e49",
+        "GIT-HOSTS.md": "sha256:f6b453cd0b1601c329dcfbffcb4added077683a4b777c819530ff0a940b1147f",
+        "OBSERVABILITY-PLATFORMS.md": "sha256:c3bd68e1bd105ccdda407a7aa909807131a20117bbf510d1ad0cfefffa25cb4c",
+        "RUNNERS.md": "sha256:85aacfb9acac67948c1659562d60b52c2a13936faddd24de26c9094b35ff70e7",
+        "SKILL.md": "sha256:567326e926d5bab0548aad11effaa6aef3d4dfa1ed385af22413628f49a48285",
+        "TICKET-TRACKERS.md": "sha256:4b68a198d6c1a6d47f9ad7eb1f02cc3e60778a2b1610f8b2ac23f72230d575b2"
       }
     },
     "statechart": {
