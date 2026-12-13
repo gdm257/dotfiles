@@ -6,3 +6,5 @@
 *.png binary
 *.jpg binary
 *.pdf binary
+apps/scoop/persist/doublecmd/settings/doublecmd.xml text eol=crlf
+apps/scoop/persist/doublecmd/settings/session.ini text eol=crlf
