@@ -1,4 +1,7 @@
 groups:
+  bangumi:
+  - { kind: scoop-app, name: kazumi, labels: [dotfiles.gdm.us.ci/data-source=webdav] }
+
   bilibili:
   - { kind: scoop-app, name: wiliwili }
 
@@ -129,6 +132,7 @@ groups:
 
 
 items:
+  - { group: bangumi, state: absent, hold: true }
   - { group: bilibili, state: absent, hold: true }
   - { group: cad, state: absent, hold: true }
   - { group: emby, state: absent, hold: true }
