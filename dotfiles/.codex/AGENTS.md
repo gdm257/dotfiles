@@ -17,8 +17,6 @@
 ### Rules for writing artifacts
 
 - **必须使用 LF 换行符、UTF-8 编码**
-- **书写 artifacts 之前，必须先阅读相关 instructions，了解其结构与规则**。例如通过 skills、rules、specs。否则：产生 drift，artifacts 无法使用。
-- **OpenSpec change 必须通过对应 skills 创建与修改**：创建用 `openspec-new-change` 或 `openspec-ff-change`，更新或修改用 `openspec-update-change`。禁止参照已有 changes 猜测创建方式。否则：产生 drift，change 无法使用。
 - **禁止引用绝对路径**。尤其是只适用于本机器的绝对路径。只有 `~/.config` 之类的硬编码在应用功能里的绝对路径才可使用。否则：会误导其他开发者。
 - **禁止引用 git 不追踪的文件**。确信文件已追踪或者即将提交，才允许引用该文件。否则：其他开发者只看到无效路径。
 - **书写正文时以中文为主**
@@ -75,8 +73,6 @@ If you're using codex, follow the instructions.
 ### Rules for writing artifacts
 
 - **必须使用 LF 换行符、UTF-8 编码**
-- **书写 artifacts 之前，必须先阅读相关 instructions，了解其结构与规则**。例如通过 skills、rules、specs。否则：产生 drift，artifacts 无法使用。
-- **OpenSpec change 必须通过对应 skills 创建与修改**：创建用 `openspec-new-change` 或 `openspec-ff-change`，更新或修改用 `openspec-update-change`。禁止参照已有 changes 猜测创建方式。否则：产生 drift，change 无法使用。
 - **禁止引用绝对路径**。尤其是只适用于本机器的绝对路径。只有 `~/.config` 之类的硬编码在应用功能里的绝对路径才可使用。否则：会误导其他开发者。
 - **禁止引用 git 不追踪的文件**。确信文件已追踪或者即将提交，才允许引用该文件。否则：其他开发者只看到无效路径。
 - **书写正文时以中文为主**
@@ -109,8 +105,6 @@ If you're using codex, follow the instructions.
 ### Rules for writing artifacts
 
 - **必须使用 LF 换行符、UTF-8 编码**
-- **书写 artifacts 之前，必须先阅读相关 instructions，了解其结构与规则**。例如通过 skills、rules、specs。否则：产生 drift，artifacts 无法使用。
-- **OpenSpec change 必须通过对应 skills 创建与修改**：创建用 `openspec-new-change` 或 `openspec-ff-change`，更新或修改用 `openspec-update-change`。禁止参照已有 changes 猜测创建方式。否则：产生 drift，change 无法使用。
 - **禁止引用绝对路径**。尤其是只适用于本机器的绝对路径。只有 `~/.config` 之类的硬编码在应用功能里的绝对路径才可使用。否则：会误导其他开发者。
 - **禁止引用 git 不追踪的文件**。确信文件已追踪或者即将提交，才允许引用该文件。否则：其他开发者只看到无效路径。
 - **书写正文时以中文为主**
@@ -196,7 +190,7 @@ Never cut: validation at trust boundaries, error handling that prevents data los
     - 禁止频繁使用多行注释。
     - 禁止使用括号进行说明。
     - 禁止使用冒号进行解释。
-    - 禁止复述代码，要么总结，要么不写。
+    - 禁止复述代码，要么不写，要么像是代码大纲。
 <!-- rule-code-style:end -->
 
 <!-- rule-semble-user:start -->
@@ -264,7 +258,7 @@ Used by `/wayfinder`. The **map** is a file with one **child** file per ticket.
 - **Blocking**: a `Blocked by: NN, NN` line near the top. A ticket is unblocked when every file it lists is `resolved`.
 - **Frontier**: scan `.scratch/<effort>/issues/` for files that are open, unblocked, and unclaimed; first by number wins.
 - **Claim**: set `Status: claimed` and save before any work.
-- **Resolve**: append the answer under an `## Answer` heading, set `Status: resolved`, then append a context pointer (gist + link) to the map's Decisions-so-far in `map.md`.
+- **Resolve**: append the answer under an `## Answer` heading, set `Status: resolved`, then add a context pointer (gist + link) under the `## Decisions so far` heading in `map.md`.
 <!-- rule-matt-pocock-issue-tracker-local:end -->
 
 <!-- rule-matt-pocock-user:start -->
@@ -273,7 +267,6 @@ Used by `/wayfinder`. The **map** is a file with one **child** file per ticket.
 - Use default triage lables if `docs/agents/triage-labels.md` does not exist.
 - `.scratch/<issue>/` 是草稿，只有当前会话正在进行的 issues、及其显式引用的 other issue (files) 才能参与决策。You MUST ignore 其余未提及的 issues。否则可能会给 codebase 引入错误的或过时的决策。
 - Multi-context MAY be in any descendant directory, which generally keeps same with monorepo like `src/<context>/` `packages/<context>/`.
-- When creating an OpenSpec change (/openspec-new-change or openspec new change), default to --schema matt-pocock; if the user explicitly names another schema, follow the user.
 - `/implement-spec` 期间 MAY commit，MUST NOT switch branch：禁止在当前 checkout 上执行 `git switch` / `git checkout` 等改变 HEAD 的操作；integration branch 放在独立 git worktree（如 `git worktree add .agents/worktrees/<spec-slug> -b <branch>`）内完成 create / commit / merge / rebase，主 checkout HEAD 保持不动，以便多个 spec 会话并发。
 <!-- rule-matt-pocock-user:end -->
 
@@ -336,6 +329,7 @@ Default commit convention:
 
 - `type(scope): decription` Angular commit convention.
 - Do NOT use `chore` `build` types except project require them.
+- Do NOT use `style` type for code style, use `refactor` instead.
 - Find scope name from history or context.
 - Use `BREAKING CHANGE` footer or `!` exclamation mark for breaking changes.
 - Do NOT try to find key if you encounter a commit signature error, just skip signing.
@@ -371,3 +365,14 @@ Default commit convention:
 - 本地手机没有 install / push / pull / 录屏 helper，走 `shell()` 或宿主 `adb`；`push_file` / `open_url` 仅云机。
 - PowerShell 没有 heredoc，脚本用单引号 here-string 管道：`@'...'@ | phone-harness`，结束符 `'@` 顶格。
 <!-- rule-phone-harness:end -->
+
+<!-- rule-openspec:start -->
+## OpenSpec
+
+在目标仓库执行任何 `openspec` 操作前，先确认该仓库根目录存在 `openspec/config.yaml`；缺失时 CLI 会向上回退命中父目录的 `openspec/`。
+
+初始化缺失的仓库时，直接创建配置而非运行 `openspec init`（`openspec init` 会生成冗余 skills）：
+
+1. 创建空的 `<repo-root>/openspec/config.yaml`。
+2. 在 `<repo-root>` 运行 `openspec preset add default https://github.com/gdm257/cc-plugins`，确保 `default` 作为 `presets` 列表第一项。
+<!-- rule-openspec:end -->
