@@ -39,7 +39,7 @@ left_shift = "slow"
 "q p esc" = "idle"
 
 [ui_hint]
-hint_characters = "sdfwegrta"
+hint_characters = "fwesdgrta"
 # scan_scope = "active"
 
 [recursive_grid]
