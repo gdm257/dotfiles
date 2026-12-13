@@ -1,0 +1,6 @@
+version: 1
+stores:
+  openlist:
+    backend:
+      type: git
+      local_path: C:\Users\demo\codebase\OpenList-Store
