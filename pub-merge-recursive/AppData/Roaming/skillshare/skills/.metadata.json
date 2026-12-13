@@ -1899,6 +1899,40 @@
         "TROUBLESHOOTING.md": "sha256:63cf5b30cc1d271b0bece468adab4fcae650954e412425eb815f2dcb511ddb9a"
       }
     },
+    "setup-matt-pocock-skills": {
+      "source": "https://github.com/mattpocock/skills.git/skills/engineering/setup-matt-pocock-skills",
+      "type": "github-subdir",
+      "installed_at": "2026-12-13T23:17:18.940128+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/engineering/setup-matt-pocock-skills",
+      "version": "7dd7987",
+      "tree_hash": "d14c4967adc140222e740cacb0080c1e1bad83b3",
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "file_hashes": {
+        "SKILL.md": "sha256:14c6910d9475413c7f5bc515de24d2e1534b221b0e41ef13cc3fc828b66e43f5",
+        "agents/openai.yaml": "sha256:9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939",
+        "domain.md": "sha256:593a7042218689f1d24df89df14eaf0a20e19e0d0a7d479a01947ac78f0784b9",
+        "issue-tracker-github.md": "sha256:ba87daa828db9353ba130f75a5d116a4cac77cffd0b349bf9ab10db72a9e3eb3",
+        "issue-tracker-gitlab.md": "sha256:d488d0f902b46549c6ac6818f065c6f4de910a80dfa77aaf8a87c5e3ab43cb29",
+        "issue-tracker-local.md": "sha256:53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d",
+        "triage-labels.md": "sha256:ae512af838c78b8750471c42cd2b20fa32319553e61d84c9a23d171b40ce14aa"
+      }
+    },
+    "setup-ts-deep-modules": {
+      "source": "https://github.com/mattpocock/skills.git/skills/in-progress/setup-ts-deep-modules",
+      "type": "github-subdir",
+      "installed_at": "2026-12-14T02:06:12.2964377+09:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "skills/in-progress/setup-ts-deep-modules",
+      "version": "7dd7987",
+      "tree_hash": "cf5989f7012ee8a0157a46f11062c79bd5b83f65",
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "file_hashes": {
+        "SKILL.md": "sha256:c7356ee122a8a60d9f95d08d4a73b1156387699f91147a16e21c45e55af65a29",
+        "agents/openai.yaml": "sha256:159f680217d50747702620c05fd65734a152185b3219a8ca5ee4630878a354fa",
+        "dependency-cruiser.config.cjs": "sha256:25bed905b9261590226d572fd9630877f23c9a63d53be9c61ec74cf6103e9858"
+      }
+    },
     "sharpen": {
       "source": "https://github.com/backnotprop/pstack.git/skills/sharpen",
       "type": "github-subdir",
