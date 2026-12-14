@@ -1,5 +1,6 @@
 {
   "managed": {
+    "advise-project-approach": "9f38abfb6d7bd0cac9ceafc895c51f030872825755af56c5b71b78d015843ff3",
     "browser-harness": "3458741ae8183824819e9ed265b7f6b93a9db49b7e9c2f89edcf1fae37f732d0",
     "brutalist-skill": "d915c228e1fd8ff18f9f417ddfff605f045a15acb85e15906dcb347ba6e2c941",
     "code-review": "97bec01fdc3ca47088a30f50436c4e0f46f22b20d383882297b25776f00152fd",
@@ -54,6 +55,7 @@
     "writing-shape": "993da7a7ab4f92c0746d0261165271773bc3d253ec78871a22af4e6f42272e2e"
   },
   "mtimes": {
+    "advise-project-approach": 1797267178957065900,
     "browser-harness": 1796649923771682900,
     "brutalist-skill": 1794750192441222600,
     "code-review": 1796649936266287600,
@@ -108,6 +110,7 @@
     "writing-shape": 1796573034028204600
   },
   "naming": {
+    "advise-project-approach": "flat",
     "browser-harness": "flat",
     "brutalist-skill": "flat",
     "code-review": "flat",
@@ -162,6 +165,7 @@
     "writing-shape": "flat"
   },
   "origins": {
+    "advise-project-approach": "advise-project-approach",
     "browser-harness": "browser-harness",
     "brutalist-skill": "brutalist-skill",
     "code-review": "code-review",
@@ -215,5 +219,5 @@
     "writing-fragments": "writing-fragments",
     "writing-shape": "writing-shape"
   },
-  "updated_at": "2026-12-14T02:22:29.6485651+09:00"
+  "updated_at": "2026-12-15T01:53:46.1683581+09:00"
 }

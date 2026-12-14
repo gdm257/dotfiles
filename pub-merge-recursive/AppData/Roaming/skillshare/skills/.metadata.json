@@ -1,6 +1,20 @@
 {
   "version": 1,
   "entries": {
+    "advise-project-approach": {
+      "source": "https://github.com/AaravKashyap12/advise-project-approach/skills/advise-project-approach",
+      "type": "github-subdir",
+      "installed_at": "2026-12-15T01:52:59.0630417+09:00",
+      "repo_url": "https://github.com/AaravKashyap12/advise-project-approach.git",
+      "subdir": "skills/advise-project-approach",
+      "version": "699110d",
+      "tree_hash": "f0d943c8ea4ba639800f226eec6cfbe2af35e92f",
+      "commit": "699110d5eba2e091eb243d742f83786eff35a95e",
+      "file_hashes": {
+        "SKILL.md": "sha256:351900224c087a4c0d97eb642699b1fa2dc82dee09bb83004bba1ae05cdc6484",
+        "agents/openai.yaml": "sha256:5953ba626074226db2bf2ba121d15b507e187ae0b881603549694076fc670444"
+      }
+    },
     "android-cli": {
       "source": "https://github.com/android/skills.git/devtools/android-cli",
       "type": "github-subdir",
@@ -5743,6 +5757,12 @@
         "test/fixtures/released-output/v1.16.0-claude-skills/openspec-verify-change",
         "test/fixtures/released-output/v1.9.0-agents-skills/openspec-propose",
         "test/fixtures/released-output/v1.9.0-codex-agents-skills/openspec-propose"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/AaravKashyap12/advise-project-approach.git",
+      "skills": [
+        "skills/advise-project-approach"
       ]
     }
   ]
