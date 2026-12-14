@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@dingyi222666/dsh-wakatime':
-        specifier: 0.2.10
-        version: 0.2.10(@deepseek-ai/schemastery@3.20.0)
       '@gdm257/dsh-browser-use-playwright-bundle':
         specifier: github:gdm257/cc-plugins#path:plugins/dsh-browser-use-playwright-bundle
         version: https://codeload.github.com/gdm257/cc-plugins/tar.gz/7ded9be2b972baa199af3cbf46a34ecc091df33d#path:plugins/dsh-browser-use-playwright-bundle
@@ -38,6 +35,9 @@ importers:
       dsh-token-total:
         specifier: 1.1.6
         version: 1.1.6
+      dsh-wakatime-plugin:
+        specifier: 0.6.1
+        version: 0.6.1(@deepseek-ai/schemastery@3.20.0)
       dshmarket:
         specifier: 1.88.1
         version: 1.88.1(@deepseek-ai/schemastery@3.20.0)
@@ -93,14 +93,6 @@ packages:
 
   '@deepseek-ai/schemastery@3.20.0':
     resolution: {integrity: sha512-5jjK2uORfj3SK+mcoK+4gBCIDxuoL1mI3BQ5IDoAgRBQE98Znuxg6CBsyJAebuQY5iVbRfACFzggUg7qVW9B+Q==}
-
-  '@dingyi222666/dsh-wakatime@0.2.10':
-    resolution: {integrity: sha512-hqksDmzKOqPN+BgORLhK/QcKDEPdtLFp99jU0g1BHzg9eP6cJHzFWMoc7Wur7/xAgqoZsUAU0iR++6PDvfDoRg==}
-    peerDependencies:
-      '@deepseek-ai/cordis': '>=4.0.5-alpha.1'
-      '@deepseek-ai/dsh-agent': '>=0.1.3-alpha.2'
-      '@deepseek-ai/dsh-session': '>=0.1.3-alpha.2'
-      '@deepseek-ai/schemastery': '>=3.18.5-alpha.1'
 
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
@@ -704,6 +696,24 @@ packages:
       '@deepseek-ai/dsh-storage-domain':
         optional: true
       cordis:
+        optional: true
+
+  dsh-wakatime-plugin@0.6.1:
+    resolution: {integrity: sha512-Psh23/OAfnHjorgWA5U+IUO/AcOEbQ/RNG5RhuQv+je4saQvAgqHW5voA2VQhDZ72YsR4Hm6bfL2KlMaKxIUug==}
+    engines: {dsh: '>=0.2.2-rc.0 <0.3.1-rc.0', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.4
+      '@deepseek-ai/dsh-client-locale': '>=0.2.2-rc.0 <0.3.0-rc.0 || >=0.3.0-rc.0 <0.3.1-rc.0'
+      '@deepseek-ai/dsh-client-ui-conversation': '>=0.2.2-rc.0 <0.3.0-rc.0 || >=0.3.0-rc.0 <0.3.1-rc.0'
+      '@deepseek-ai/dsh-client-ui-renderer': '>=0.2.2-rc.0 <0.3.0-rc.0 || >=0.3.0-rc.0 <0.3.1-rc.0'
+      '@deepseek-ai/dsh-client-ui-slots': '>=0.2.2-rc.0 <0.3.0-rc.0 || >=0.3.0-rc.0 <0.3.1-rc.0'
+      '@deepseek-ai/dsh-llm': '>=0.2.2-rc.0 <0.3.0-rc.0 || >=0.3.0-rc.0 <0.3.1-rc.0'
+      '@deepseek-ai/dsh-session': '>=0.2.2-rc.0 <0.3.0-rc.0 || >=0.3.0-rc.0 <0.3.1-rc.0'
+      '@deepseek-ai/dsh-tools': '>=0.2.2-rc.0 <0.3.0-rc.0 || >=0.3.0-rc.0 <0.3.1-rc.0'
+      '@deepseek-ai/schemastery': ^3.18.4
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
         optional: true
 
   dshmarket@1.88.1:
@@ -1367,10 +1377,6 @@ snapshots:
       '@deepseek-ai/cosmokit': 1.10.0
       '@standard-schema/spec': 1.1.0
 
-  '@dingyi222666/dsh-wakatime@0.2.10(@deepseek-ai/schemastery@3.20.0)':
-    dependencies:
-      '@deepseek-ai/schemastery': 3.20.0
-
   '@emnapi/runtime@1.11.3':
     dependencies:
       tslib: 2.9.1
@@ -1892,6 +1898,10 @@ snapshots:
       clsx: 2.1.1
       lucide-react: 0.454.0
       zod: 4.6.7
+
+  dsh-wakatime-plugin@0.6.1(@deepseek-ai/schemastery@3.20.0):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
 
   dshmarket@1.88.1(@deepseek-ai/schemastery@3.20.0):
     dependencies:

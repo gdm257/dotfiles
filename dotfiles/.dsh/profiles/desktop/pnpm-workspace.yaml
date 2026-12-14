@@ -14,3 +14,4 @@ minimumReleaseAgeExclude:
   - dsh-better-sidebar@0.34.0
   - dshmarket@1.88.1
   - dsh-notify-me@1.28.11
+  - dsh-wakatime-plugin@0.6.1
