@@ -170,8 +170,8 @@
             - continue
           prompts: {}
           customActions: []
-          translationLanguage: ""
-          translationModel: ""
+          translationLanguage: zh
+          translationModel: zai-coding-cn/glm-5.3-flash
 - id: action-cards
   name: "@deepseek-ai/dsh-action-cards"
   config:
