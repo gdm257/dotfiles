@@ -8,7 +8,7 @@
     "dsh-better-edit": "1.3.1",
     "dsh-better-sidebar": "0.34.0",
     "dsh-cc-ecosystem": "0.7.2",
-    "dsh-lantern": "0.1.5",
+    "dsh-lantern": "github:gdm257/cc-plugins#path:plugins/dsh-lantern",
     "dsh-notify-me": "1.28.11",
     "dsh-token-total": "1.1.6",
     "dsh-wakatime-plugin": "0.6.1",
@@ -37,7 +37,8 @@
         "dshmarket",
         "@xmanrui/dsh-im",
         "dsh-notify-me",
-        "dsh-wakatime-plugin"
+        "dsh-wakatime-plugin",
+        "dsh-lantern"
       ]
     }
   }

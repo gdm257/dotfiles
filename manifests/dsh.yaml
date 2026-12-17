@@ -2,7 +2,9 @@ groups:
   desktop:
   - { kind: dsh-plugin, profile: desktop, name: dshmarket }
   - { kind: dsh-plugin, profile: desktop, name: dsh-token-total }
-  - { kind: dsh-plugin, profile: desktop, name: dsh-lantern }
+  - { kind: dsh-plugin, profile: desktop, name: dsh-lantern, state: absent }
+  - { kind: dsh-plugin, profile: desktop, name: 'https://github.com/gdm257/cc-plugins.git#path:plugins/dsh-latern' }
+  - { kind: dsh-plugin, profile: desktop, name: '@morgan9668/dsh-llm-gateway', state: absent }
   - { kind: dsh-plugin, profile: desktop, name: dsh-notify-me }
   - { kind: dsh-plugin, profile: desktop, name: '@jiyr0119/dsh-workspace-explorer', alternatives: [dsh-better-sidebar], state: absent }
   - { kind: dsh-plugin, profile: desktop, name: dsh-better-sidebar }

@@ -5,6 +5,7 @@ telemetry.json
 
 # runtime state
 attachments/
+better-sidebar-data/
 cache/
 sessions/
 storages/

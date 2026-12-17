@@ -27,8 +27,8 @@ importers:
         specifier: 0.7.2
         version: 0.7.2(@deepseek-ai/schemastery@3.20.0)
       dsh-lantern:
-        specifier: 0.1.5
-        version: 0.1.5
+        specifier: github:gdm257/cc-plugins#path:plugins/dsh-lantern
+        version: https://codeload.github.com/gdm257/cc-plugins/tar.gz/74259387ce78d0a771746177a2d8c61cf137bbf9#path:plugins/dsh-lantern
       dsh-notify-me:
         specifier: 1.28.11
         version: 1.28.11
@@ -644,12 +644,13 @@ packages:
       '@deepseek-ai/dsh-skill':
         optional: true
 
-  dsh-lantern@0.1.5:
-    resolution: {integrity: sha512-sZZ+80X0OXpMKeAKnPAXfCgFHyHLTCu8OE4QlqSjde82CtaE3ph8gSgkjIaIc/pL9sOxVkuF24nyFBud8vv/tw==}
-    engines: {node: ^22.19.0 || >=24.0.0}
+  dsh-lantern@https://codeload.github.com/gdm257/cc-plugins/tar.gz/74259387ce78d0a771746177a2d8c61cf137bbf9#path:plugins/dsh-lantern:
+    resolution: {gitHosted: true, integrity: sha512-koMXYEyfbtRVXRTL4yil4V2RyIdpCnMDmK2ACKTLlX1M6vIUUTFvcHrDYr0o1zP9RRaGvLmOfUDXmcyF2iDypg==, path: plugins/dsh-lantern, tarball: https://codeload.github.com/gdm257/cc-plugins/tar.gz/74259387ce78d0a771746177a2d8c61cf137bbf9}
+    version: 0.1.6
+    engines: {dsh: '>=0.1.5-rc.2 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.3.0-0 <0.4.0-0', node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.2
-      '@deepseek-ai/dsh-llm': '>=0.1.5-rc.2 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0'
+      '@deepseek-ai/dsh-llm': '>=0.1.5-rc.2 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.3.0-0 <0.4.0-0'
 
   dsh-notify-me@1.28.11:
     resolution: {integrity: sha512-NLaQ2gCiHrbf4saOdhq1CNcET1XfB/tIaJqWrCFhDEfCoeKMfeUT5mhehUAR8vIpKjPocQY//DtPqVl8IF0/xg==}
@@ -1889,7 +1890,7 @@ snapshots:
       dsh-cc-loader: 0.7.2
       yaml: 2.9.1
 
-  dsh-lantern@0.1.5: {}
+  dsh-lantern@https://codeload.github.com/gdm257/cc-plugins/tar.gz/74259387ce78d0a771746177a2d8c61cf137bbf9#path:plugins/dsh-lantern: {}
 
   dsh-notify-me@1.28.11: {}
 
