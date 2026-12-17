@@ -281,6 +281,25 @@
         "scripts/hitl-loop.template.sh": "sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
       }
     },
+    "docling": {
+      "source": "https://github.com/docling-project/docling.git/docling/.agents/skills/docling",
+      "type": "github-subdir",
+      "installed_at": "2026-12-19T09:39:04.553745+09:00",
+      "repo_url": "https://github.com/docling-project/docling.git",
+      "subdir": "docling/.agents/skills/docling",
+      "version": "c45fb81",
+      "tree_hash": "7201bc33c2d689ff01e34cf6d04054417ae938d5",
+      "commit": "c45fb81d1e6d2ae927c90759a9bc6e6c31b37ce0",
+      "file_hashes": {
+        "SKILL.md": "sha256:d5e0b1c0c108850621c33dab1fa3da83bcefc52351e93028752f6df973f90998",
+        "references/cli.md": "sha256:1c1cc7ce15a1d701a82c508370ab11120557a9c8c67069387ddef3cf4959c9f7",
+        "references/extraction.md": "sha256:0b748ae995176dc2a70b7552f0b01d971206a64c37f4a2314b3d911599122102",
+        "references/python-sdk.md": "sha256:f9c7faa1111b4300f93adbc2bb04ae5e0add20b79dfb0b174ec68ea4c197c289",
+        "references/rag.md": "sha256:9e3ae88de20a44f23fd4850a8e74ca0c6220ee2aa420100b066dcdfa7be9e310",
+        "references/service-client.md": "sha256:abb63d666ba1ac59c31b46653f800c398f1e89ebbdf22c80ca10409ad7ac5711",
+        "references/slim-packaging.md": "sha256:6fe6ac697b8114e73d455f787d6ea122182885168ab82c02c505fede6d8750a1"
+      }
+    },
     "domain-modeling": {
       "source": "https://github.com/mattpocock/skills.git/skills/engineering/domain-modeling",
       "type": "github-subdir",
@@ -1214,6 +1233,19 @@
       "commit": "62a77c9b57fb8bb081c110394bce08b6ebc6e09a",
       "file_hashes": {
         "SKILL.md": "sha256:b10111fd6dc7a01de1cc046894119079f51708d7ebc15c79b05eb89b2888a8ec"
+      }
+    },
+    "mineru": {
+      "source": "https://github.com/opendatalab/MinerU.git/skills/mineru",
+      "type": "github-subdir",
+      "installed_at": "2026-12-19T07:55:16.4697064+09:00",
+      "repo_url": "https://github.com/opendatalab/MinerU.git",
+      "subdir": "skills/mineru",
+      "version": "b9dce50",
+      "tree_hash": "db626ba380e1ba20423553fee5351d78031d7588",
+      "commit": "b9dce50fb3e5abd057003d83032cc7728e776df7",
+      "file_hashes": {
+        "SKILL.md": "sha256:cc5de62009c7f22fe8f7e98b07ad3ab66e13cc7d97548f2f40c03caf63aef2c4"
       }
     },
     "minimalist-skill": {
@@ -5763,6 +5795,20 @@
       "repo_url": "https://github.com/AaravKashyap12/advise-project-approach.git",
       "skills": [
         "skills/advise-project-approach"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/opendatalab/MinerU.git",
+      "skills": [
+        "skills/mineru"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/docling-project/docling.git",
+      "skills": [
+        ".agents/skills/building-pydantic-ai-agents",
+        ".agents/skills/dignified-python",
+        ".agents/skills/review"
       ]
     }
   ]

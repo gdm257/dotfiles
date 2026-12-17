@@ -263,8 +263,18 @@ Used by `/wayfinder`. The **map** is a file with one **child** file per ticket.
 
 <!-- rule-cli:start -->
 - If `browser-harness` is not on `$PATH`, use `uvx browser-harness` in its place.
-- If `phone-harness` is not on `$PATH`, use `uvx --python 3.12 phone-harness` in its place.
+- If `docling` is not on `$PATH`, use `uvx --python 3.12 docling` in its place.
+- If `mineru` `mineru-*`(e.g. miner-kit) is not on `$PATH`, use `uvx --from mineru miner[-*]` in its place.
 - If `openspec` is not on `$PATH`, use `pnpm dlx @fission-ai/openspec` in its place.
+- If `phone-harness` is not on `$PATH`, use `uvx --python 3.12 phone-harness` in its place.
+
+Reach for the installed CLI first when it is on `$PATH`; switch to scripts and libraries once the task outgrows it:
+
+- Prefer `ffmpeg` for audio and video.
+- Prefer ImageMagick `magick` for images.
+- Prefer `officecli` for `.docx` `.xlsx` `.pptx`.
+- Prefer `pandoc` for markup and document conversion.
+- Prefer `pdfcpu` for PDF page operations and `poppler` (`pdftotext` `pdftoppm`) for PDF text and rendering.
 <!-- rule-cli:end -->
 
 <!-- rule-phone-harness:start -->
