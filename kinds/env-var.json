@@ -18,6 +18,9 @@
       },
       "type": "array"
     },
+    "mode": {
+      "type": "string"
+    },
     "name": {
       "type": "string"
     },
@@ -29,6 +32,9 @@
         "string",
         "array"
       ]
+    },
+    "scope": {
+      "type": "string"
     },
     "value": {
       "type": "string"
