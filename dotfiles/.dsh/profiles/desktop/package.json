@@ -11,7 +11,7 @@
     "dsh-lantern": "github:gdm257/cc-plugins#path:plugins/dsh-lantern",
     "dsh-notify-me": "1.28.11",
     "dsh-token-total": "1.1.6",
-    "dsh-wakatime-plugin": "0.6.1",
+    "dsh-wakatime-plugin": "github:gdm257/cc-plugins#path:plugins/dsh-wakatime-plugin",
     "dshmarket": "1.88.1"
   },
   "dsh": {
@@ -37,8 +37,8 @@
         "dshmarket",
         "@xmanrui/dsh-im",
         "dsh-notify-me",
-        "dsh-wakatime-plugin",
-        "dsh-lantern"
+        "dsh-lantern",
+        "dsh-wakatime-plugin"
       ]
     }
   }
