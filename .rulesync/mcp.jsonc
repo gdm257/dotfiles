@@ -6,6 +6,23 @@
       "command": "codebase-memory-mcp",
       "default_tools_approval_mode": "approve",  // codex
     },
+    "paddleocr": {
+      "enabled": true,
+      "command": "uvx",
+      "args": ["--python", "3.12", "--from", "paddleocr-mcp[local-cpu]", "paddleocr_mcp"],
+      "env": {
+        "PADDLEOCR_MCP_MODEL": "PP-OCRv6", // optional, fallback to PP-OCRv6
+        "PADDLEOCR_MCP_PPOCR_SOURCE": "local",
+        "PADDLEOCR_MCP_DEVICE": "cpu"
+      },
+      "default_tools_approval_mode": "approve",  // codex
+    },
+    "qmd": {
+      "enabled": true,
+      "command": "pnpm",
+      "args": ["dlx", "@tobilu/qmd", "mcp"],
+      "default_tools_approval_mode": "approve",  // codex
+    },
     "semble": {
       "enabled": true,
       "command": "uvx",

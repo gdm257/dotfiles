@@ -39,6 +39,7 @@
     "prototype": "8ce8c3f363292b5dc45b03c5e9a2ae17ff63979e49998eecc755d3d7998f1ce2",
     "proxycrab": "cc5ea42fec703811b8ce15b6827f2cc7202598243751f4a7d5da4ad9f893e751",
     "publish-release-ci": "fc381f6230a2a444ab9b0b3cd97969257152756cdd86b4d407831db350c7b19f",
+    "qmd": "a11e030d7befe51406e78cdfaab647d0e0e3a4d630e90856c987539986564de9",
     "research": "f2d6425b15cf3100d5c3eb4305a8e817174b8e5fa1fde6e06ad4b61321c32a60",
     "resolving-merge-conflicts": "9072fa5a56004c0c6abfa073dfb2629c9ac49118d38406b65f6313f0b8f45711",
     "retro": "8453fe3cad96ed9bc4914273060fb12bd8e5cce8b186db598a5d73c4271f1e30",
@@ -96,6 +97,7 @@
     "prototype": 1796649935505292900,
     "proxycrab": 1797025009097614100,
     "publish-release-ci": 1796650406393791000,
+    "qmd": 1797665425693669300,
     "research": 1794750192781262500,
     "resolving-merge-conflicts": 1794750192782195300,
     "retro": 1796649933235775900,
@@ -153,6 +155,7 @@
     "prototype": "flat",
     "proxycrab": "flat",
     "publish-release-ci": "flat",
+    "qmd": "flat",
     "research": "flat",
     "resolving-merge-conflicts": "flat",
     "retro": "flat",
@@ -210,6 +213,7 @@
     "prototype": "prototype",
     "proxycrab": "proxycrab",
     "publish-release-ci": "publish-release-ci",
+    "qmd": "qmd",
     "research": "research",
     "resolving-merge-conflicts": "resolving-merge-conflicts",
     "retro": "retro",
@@ -227,5 +231,5 @@
     "writing-fragments": "writing-fragments",
     "writing-shape": "writing-shape"
   },
-  "updated_at": "2026-12-19T09:39:10.0874302+09:00"
+  "updated_at": "2026-12-19T16:30:39.4906058+09:00"
 }

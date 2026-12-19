@@ -1,9 +1,11 @@
 <!-- rule-cli:start -->
 - If `browser-harness` is not on `$PATH`, use `uvx browser-harness` in its place.
 - If `docling` is not on `$PATH`, use `uvx --python 3.12 docling` in its place.
-- If `mineru` `mineru-*`(e.g. miner-kit) is not on `$PATH`, use `uvx --from mineru miner[-*]` in its place.
+- If `mineru` `mineru-*`(e.g. mineru-kit) is not on `$PATH`, use `uvx --from mineru miner[-*]` in its place.
 - If `openspec` is not on `$PATH`, use `pnpm dlx @fission-ai/openspec` in its place.
 - If `phone-harness` is not on `$PATH`, use `uvx --python 3.12 phone-harness` in its place.
+- If `qmd` is not on `$PATH`, use `pnpm dlx @tobilu/qmd` in its place.
+- `uvx` MUST pin the Python version; use `--python 3.12` unless told otherwise. uv takes the interpreter from the nearest `.venv`, and when it is too new for the package it silently installs an older release instead of failing.
 
 Reach for the installed CLI first when it is on `$PATH`; switch to scripts and libraries once the task outgrows it:
 

@@ -1786,6 +1786,20 @@
         "SKILL.md": "sha256:3fa1f25199472b7e9e75aeb65c36c20f0ab91c52cb8ec118363f9c3232094476"
       }
     },
+    "qmd": {
+      "source": "https://github.com/tobi/qmd.git/skills/qmd",
+      "type": "github-subdir",
+      "installed_at": "2026-12-19T16:30:25.8527766+09:00",
+      "repo_url": "https://github.com/tobi/qmd.git",
+      "subdir": "skills/qmd",
+      "version": "efce8a2",
+      "tree_hash": "80a5e51e92ea52858a3b736efc97739411fb9dfa",
+      "commit": "efce8a2f0e4a4e0a7de00757e1dd4c786691d779",
+      "file_hashes": {
+        "SKILL.md": "sha256:32e5c92c9eb2001850e38f0669157aa34ab991134ce83e9867d8789bda0ddd32",
+        "references/mcp-setup.md": "sha256:457814981a35f713021dffe3c4950b960e31b0a54327229a0293f9d979a5c430"
+      }
+    },
     "recall": {
       "source": "https://github.com/rohitg00/agentmemory.git/plugin/skills/recall",
       "type": "github-subdir",
@@ -5809,6 +5823,13 @@
         ".agents/skills/building-pydantic-ai-agents",
         ".agents/skills/dignified-python",
         ".agents/skills/review"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/tobi/qmd.git",
+      "skills": [
+        "skills/qmd",
+        "skills/release"
       ]
     }
   ]
