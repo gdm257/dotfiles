@@ -59,6 +59,7 @@
 /dotfiles/.config/opencode/agent
 /dotfiles/.config/opencode/agents
 /dotfiles/.config/opencode/plugins
+/dotfiles/.config/qmd
 
 /libraries/*
 !/libraries/Documents

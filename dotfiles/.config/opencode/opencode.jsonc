@@ -56,11 +56,27 @@
       "semble": {
         "type": "local",
         "command": [
-          "uvx",
-          "--from",
-          "semble[mcp]",
+          "mise",
+          "exec",
+          "semble[extras=mcp,python=3.12]",
+          "--",
           "semble"
         ]
+      },
+      "paddleocr": {
+        "type": "local",
+        "command": [
+          "mise",
+          "exec",
+          "pipx:paddleocr-mcp[extras=local-cpu,python=3.12]",
+          "--",
+          "paddleocr_mcp"
+        ],
+        "environment": {
+          "PADDLEOCR_MCP_MODEL": "PP-OCRv6",
+          "PADDLEOCR_MCP_PPOCR_SOURCE": "local",
+          "PADDLEOCR_MCP_DEVICE": "cpu"
+        }
       }
     }
   },

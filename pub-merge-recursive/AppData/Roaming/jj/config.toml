@@ -22,6 +22,7 @@ auto-track = '''
     | root-glob:".agents/worktrees"
     | age.key | key.txt
     | .mindfs
+    | .qmd
     | *.swp
     | ".~lock.*"
   )

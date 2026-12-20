@@ -8,34 +8,24 @@
       config:
         serverName: semble
         transport: stdio
-        command: uvx
+        command: mise
         args:
-          - --from
-          - semble[mcp]
+          - exec
+          - semble[extras=mcp,python=3.12]
+          - --
           - semble
     - id: mcp-paddleocr
       name: '@deepseek-ai/dsh-mcp-client'
       config:
         serverName: paddleocr
         transport: stdio
-        command: uvx
+        command: mise
         args:
-          - --python
-          - '3.12'
-          - --from
-          - paddleocr-mcp[local-cpu]
+          - exec
+          - pipx:paddleocr-mcp[extras=local-cpu,python=3.12]
+          - --
           - paddleocr_mcp
         env:
           PADDLEOCR_MCP_MODEL: PP-OCRv6
           PADDLEOCR_MCP_PPOCR_SOURCE: local
           PADDLEOCR_MCP_DEVICE: cpu
-    - id: mcp-qmd
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: qmd
-        transport: stdio
-        command: pnpm
-        args:
-          - dlx
-          - '@tobilu/qmd'
-          - mcp

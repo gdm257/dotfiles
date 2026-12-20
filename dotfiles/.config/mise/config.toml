@@ -7,15 +7,21 @@ jobs = 4
 github.use_git_credentials = true
 prefer_offline = true
 minimum_release_age = "1h"
-auto_install = false
+auto_install = true
 exec_auto_install = true
+not_found_auto_install = false
+task.run_auto_install = false
 npm.package_manager = "bun"
 pipx.uvx = true
 python.uv_venv_auto = true
 
 [tools]
 "npm:@fission-ai/openspec" = { version = "latest", os = ["windows"] }
+"npm:@tobilu/qmd" = { version = "latest", os = ["windows"] }
 
-"pipx:browser-harness" = { version = "latest", os = ["windows"] }
-"pipx:phone-harness" = { version = "latest", os = ["windows"] }
-"pipx:dettato" = { version = "latest", os = ["windows"] }
+"pipx:browser-harness" = { version = "latest", python = "3.12", os = ["windows"] }
+"pipx:dettato" = { version = "latest", python = "3.12", os = ["windows"] }
+"pipx:mineru" = { version = "latest", python = "3.12", os = ["windows"] }
+"pipx:paddleocr-mcp" = { version = "latest", python = "3.12", extras = ["local-cpu"], os = ["windows"] }
+"pipx:phone-harness" = { version = "latest", python = "3.12", os = ["windows"] }
+"pipx:semble" = { version = "latest", python = "3.12", extras = ["mcp"], os = ["windows"] }

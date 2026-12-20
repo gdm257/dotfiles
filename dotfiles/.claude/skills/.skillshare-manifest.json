@@ -7,7 +7,6 @@
     "codebase-design": "61f4936a45f334e894fe4c7e9b1bbaf509c1b451c2f8bddf91e563ac6ae82422",
     "design-with-taste": "d53f1b314a53d79ed56cd44c84392c023536aad63ec27b4a8250c5c86b1377da",
     "diagnosing-bugs": "29faf0d352422aa58beb0ce4666a49bdfdd5d2cc065c9dfe9be7b7e89fbdf584",
-    "docling": "632706d08aef87d797210c4f0c03483c9be60369e01c0127e652741180943dec",
     "domain-modeling": "fd1f1e289ba7222efab2ba0ca75929021acc3fa403e81921bf3a0e97c436a6b8",
     "find-skills": "b146008599c31057cef1c145774cea5d5afb30e8f43fa802e47a4b461419aaaf",
     "git-merge-upstream": "1a22c9efe89436b1184e68e9ea1a7a06ff03fe81bde78b6fde9da1402ed34d1b",
@@ -65,7 +64,6 @@
     "codebase-design": 1794750192445213900,
     "design-with-taste": 1794750192449512400,
     "diagnosing-bugs": 1794750192450731800,
-    "docling": 1797640744369316700,
     "domain-modeling": 1796649937053902100,
     "find-skills": 1794750192456256500,
     "git-merge-upstream": 1794750192458714100,
@@ -123,7 +121,6 @@
     "codebase-design": "flat",
     "design-with-taste": "flat",
     "diagnosing-bugs": "flat",
-    "docling": "flat",
     "domain-modeling": "flat",
     "find-skills": "flat",
     "git-merge-upstream": "flat",
@@ -181,7 +178,6 @@
     "codebase-design": "codebase-design",
     "design-with-taste": "design-with-taste",
     "diagnosing-bugs": "diagnosing-bugs",
-    "docling": "docling",
     "domain-modeling": "domain-modeling",
     "find-skills": "find-skills",
     "git-merge-upstream": "git-merge-upstream",
@@ -231,5 +227,5 @@
     "writing-fragments": "writing-fragments",
     "writing-shape": "writing-shape"
   },
-  "updated_at": "2026-12-19T16:30:39.4906058+09:00"
+  "updated_at": "2026-12-21T05:08:28.0887288+09:00"
 }

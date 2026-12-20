@@ -8,8 +8,8 @@
     },
     "paddleocr": {
       "enabled": true,
-      "command": "uvx",
-      "args": ["--python", "3.12", "--from", "paddleocr-mcp[local-cpu]", "paddleocr_mcp"],
+      "command": "mise",
+      "args": ["exec", "pipx:paddleocr-mcp[extras=local-cpu,python=3.12]", "--", "paddleocr_mcp"],
       "env": {
         "PADDLEOCR_MCP_MODEL": "PP-OCRv6", // optional, fallback to PP-OCRv6
         "PADDLEOCR_MCP_PPOCR_SOURCE": "local",
@@ -18,15 +18,15 @@
       "default_tools_approval_mode": "approve",  // codex
     },
     "qmd": {
-      "enabled": true,
-      "command": "pnpm",
-      "args": ["dlx", "@tobilu/qmd", "mcp"],
+      "enabled": false,
+      "command": "mise",
+      "args": ["exec", "npm:@tobilu/qmd", "--", "qmd", "mcp"],
       "default_tools_approval_mode": "approve",  // codex
     },
     "semble": {
       "enabled": true,
-      "command": "uvx",
-      "args": ["--from", "semble[mcp]", "semble"],
+      "command": "mise",
+      "args": ["exec", "semble[extras=mcp,python=3.12]", "--", "semble"],
       "default_tools_approval_mode": "approve",  // codex
     },
     "open-pencil": {

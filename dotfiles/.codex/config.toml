@@ -31,9 +31,19 @@ goals = true
 hooks = true
 memories = false
 
+[mcp_servers.paddleocr]
+command = "mise"
+args = [ "exec", "pipx:paddleocr-mcp[extras=local-cpu,python=3.12]", "--", "paddleocr_mcp" ]
+default_tools_approval_mode = "approve"
+
+[mcp_servers.paddleocr.env]
+PADDLEOCR_MCP_MODEL = "PP-OCRv6"
+PADDLEOCR_MCP_PPOCR_SOURCE = "local"
+PADDLEOCR_MCP_DEVICE = "cpu"
+
 [mcp_servers.semble]
-command = "uvx"
-args = [ "--from", "semble[mcp]", "semble" ]
+command = "mise"
+args = [ "exec", "semble[extras=mcp,python=3.12]", "--", "semble" ]
 default_tools_approval_mode = "approve"
 
 [memories]
