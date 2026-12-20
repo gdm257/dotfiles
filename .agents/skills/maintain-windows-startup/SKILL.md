@@ -1,6 +1,7 @@
 ---
 name: maintain-windows-startup
 description: 维护 Windows 登录启动项：把程序加开机自启（Startup 快捷方式或 Run/RunOnce 注册表值）、改参数、移除自启。当用户提到开机自启、启动项、startup、登录时运行某程序时触发。
+---
 
 # Maintain Windows startup
 

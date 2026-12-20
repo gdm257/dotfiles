@@ -1,6 +1,7 @@
 ---
 name: maintain-windows-tasks
 description: 维护 Windows 计划任务档位：把任务设为禁用或启用并持久化。当用户提到计划任务、任务计划程序、scheduled task、schtasks、禁用某任务时触发。
+---
 
 # Maintain Windows scheduled tasks
 

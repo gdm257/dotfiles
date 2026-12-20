@@ -1,6 +1,7 @@
 ---
 name: maintain-windows-services
 description: 维护 Windows 服务档位：把服务设为禁用、手动、自动或延迟自动并持久化。当用户提到服务、service、开机服务、禁用某服务、sc config 时触发。
+---
 
 # Maintain Windows services
 
