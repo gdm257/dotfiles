@@ -14,6 +14,6 @@ minimumReleaseAgeExclude:
   - dsh-better-sidebar@0.34.0
   - dshmarket@1.88.1
   - dsh-notify-me@1.28.11
-  - dsh-wakatime-plugin@0.6.1
+  - dsh-wakatime-plugin@0.6.1 || 0.6.2
 allowBuilds:
   dsh-wakatime-plugin@https://codeload.github.com/gdm257/cc-plugins/tar.gz/8c6f13b43d415bb79835fbee394787885a0df084#path:plugins/dsh-wakatime-plugin: true

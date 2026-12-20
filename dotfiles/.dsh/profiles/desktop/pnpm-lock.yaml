@@ -36,8 +36,8 @@ importers:
         specifier: 1.1.6
         version: 1.1.6
       dsh-wakatime-plugin:
-        specifier: github:gdm257/cc-plugins#path:plugins/dsh-wakatime-plugin
-        version: https://codeload.github.com/gdm257/cc-plugins/tar.gz/8c6f13b43d415bb79835fbee394787885a0df084#path:plugins/dsh-wakatime-plugin(@deepseek-ai/schemastery@3.20.0)
+        specifier: 0.6.2
+        version: 0.6.2(@deepseek-ai/schemastery@3.20.0)
       dshmarket:
         specifier: 1.88.1
         version: 1.88.1(@deepseek-ai/schemastery@3.20.0)
@@ -699,9 +699,8 @@ packages:
       cordis:
         optional: true
 
-  dsh-wakatime-plugin@https://codeload.github.com/gdm257/cc-plugins/tar.gz/8c6f13b43d415bb79835fbee394787885a0df084#path:plugins/dsh-wakatime-plugin:
-    resolution: {gitHosted: true, integrity: sha512-VGHN1RXaslUbyAnProZ5zz5RQxy/karYnNpsUI3nGPSqsHrzmclCtcz0YGjfsVqjU+8s1dRIMY7lycuU6j0X4A==, path: plugins/dsh-wakatime-plugin, tarball: https://codeload.github.com/gdm257/cc-plugins/tar.gz/8c6f13b43d415bb79835fbee394787885a0df084}
-    version: 0.6.1-cc.1
+  dsh-wakatime-plugin@0.6.2:
+    resolution: {integrity: sha512-xQXrRQGrJpkLwXzWfu++VMVkTpYBOZY1jNwoM6AAhxhdhAw0K74b3/dTy/wjkh6u7wgsarPt5mbOsrwa2rRYHA==}
     engines: {dsh: '>=0.2.2-rc.0 <0.3.1-rc.0', node: '>=22'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.4
@@ -1901,7 +1900,7 @@ snapshots:
       lucide-react: 0.454.0
       zod: 4.6.7
 
-  dsh-wakatime-plugin@https://codeload.github.com/gdm257/cc-plugins/tar.gz/8c6f13b43d415bb79835fbee394787885a0df084#path:plugins/dsh-wakatime-plugin(@deepseek-ai/schemastery@3.20.0):
+  dsh-wakatime-plugin@0.6.2(@deepseek-ai/schemastery@3.20.0):
     dependencies:
       '@deepseek-ai/schemastery': 3.20.0
 
