@@ -1,5 +1,5 @@
 [settings]
-trusted_config_paths = ["/"]
+trusted_config_paths = ["/", "~/"]
 experimental = true
 env_file = ".env"
 env_shell_expand = true
