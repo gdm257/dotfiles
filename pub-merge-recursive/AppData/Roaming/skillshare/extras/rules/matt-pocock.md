@@ -23,6 +23,7 @@ name: matt-pocock-user
 - Use default triage lables if `docs/agents/triage-labels.md` does not exist.
 - `.scratch/<issue>/` 是草稿，只有当前会话正在进行的 issues、及其显式引用的 other issue (files) 才能参与决策。You MUST ignore 其余未提及的 issues。否则可能会给 codebase 引入错误的或过时的决策。
 - Multi-context MAY be in any descendant directory, which generally keeps same with monorepo like `src/<context>/` `packages/<context>/`.
+- Terms live in the glossary alone: `GLOSSARY.md`, or the context glossary `GLOSSARY-MAP.md` names. A `NOTES.md` keeps a terms section that only points there; a term defined elsewhere moves into the glossary.
 - `/implement-spec` 期间 MAY commit，MUST NOT switch branch：禁止在当前 checkout 上执行 `git switch` / `git checkout` 等改变 HEAD 的操作；integration branch 放在独立 git worktree（如 `git worktree add .agents/worktrees/<spec-slug> -b <branch>`）内完成 create / commit / merge / rebase，主 checkout HEAD 保持不动，以便多个 spec 会话并发。
 - `/wayfinder` 补充纪律：
   - **先 zoom 再问**：认领票后、提问前，按 `map.md` 读完主题相关的已决票现行 Answer（有修订标注以标注为准，Comments 只作历史），只以现行结论为既定前提。
