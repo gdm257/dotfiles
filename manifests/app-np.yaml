@@ -17,9 +17,9 @@ groups:
   # - { kind: scoop-app, name: MPlus-NF-Mono }
 
   path:
-  - { kind: scoop-app, name: gdm257/path-git }
-  - { kind: scoop-app, name: gdm257/path-user-local }
-  - { kind: scoop-app, name: gdm257/path-user-mise }
+  - { kind: scoop-app, name: gdm257/path-git, state: absent }
+  - { kind: scoop-app, name: gdm257/path-user-local, state: absent }
+  - { kind: scoop-app, name: gdm257/path-user-mise, state: absent }
   - { kind: scoop-app, name: gdm257/path-globolize-user-scoop, global: true, elevated: true }
 
 items:

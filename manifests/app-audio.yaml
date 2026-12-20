@@ -72,6 +72,7 @@ groups:
   osu:
   - { kind: scoop-app, name: osulazer, labels: [dotfiles.gdm.us.ci/data-source=kopia] }
   - { kind: scoop-app, name: collection-manager, labels: [dotfiles.gdm.us.ci/data-source=git] }
+  - { kind: scoop-app, name: gdm257/beatmapexporter }
   # - { kind: scoop-app, name: osuplayer }
   # - { kind: scoop-app, name: danser-go }
   # - { kind: scoop-app, name: rewind }

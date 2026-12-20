@@ -113,7 +113,7 @@ groups:
   # - { kind: scoop-app, name: gdm257/okegui }
   - { kind: scoop-app, name: mkvtoolnix, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
   - { kind: scoop-app, name: gdm257/ffmpegfreeui, labels: [dotfiles.gdm.us.ci/data-source=lfs] }
-  - { kind: scoop-app, name: ffmpeg }
+  - { kind: scoop-app, name: main/ffmpeg }
   # - { kind: scoop-app, name: shanaencoder }
   # - { kind: scoop-app, name: qwinff }
   - { kind: scoop-app, name: videocaptioner, labels: [dotfiles.gdm.us.ci/data-source=lfs] }

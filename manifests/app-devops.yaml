@@ -73,7 +73,7 @@ groups:
   - { kind: scoop-app, name: postgresql14 }
 
   unity:
-  - { kind: scoop-app, name: unityhub}
+  - { kind: scoop-app, name: unityhub }
 
   coding-agent:
   # - { kind: scoop-app, name: main/zeroclaw }
@@ -271,6 +271,7 @@ groups:
   # - { kind: scoop-app, name: "python27 python37 python38 python39 python310 python311 micromamba_ShuguangSun micromamba" }
   - { kind: scoop-app, name: gdm257/shim-python }
   - { kind: scoop-app, name: gdm257/shim-python3 }
+  - { kind: scoop-app, name: gdm257/shim-python313 }
   # - { kind: scoop-app, name: rye }
   - { kind: scoop-app, name: uv }
   # - { kind: scoop-app, name: gdm257/uv, alternatives: [main/uv] }

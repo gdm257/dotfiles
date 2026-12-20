@@ -40,7 +40,9 @@ groups:
   # - { kind: scoop-app, name: jid }
   # - { kind: scoop-app, name: csview }
   - { kind: scoop-app, name: main/gron, state: absent }
-  - { kind: scoop-app, name: jq }
+  - { kind: scoop-app, name: jq, alternatives: [main/jaq], state: absent }
+  - { kind: scoop-app, name: main/jaq }
+  - { kind: scoop-app, name: gdm257/shim-jq }
   # - { kind: scoop-app, name: xq }
   - { kind: scoop-app, name: yq }
   # - { kind: scoop-app, name: fq }
@@ -131,6 +133,9 @@ groups:
   # - { kind: scoop-app, name: latex }
 
   text-processing:
+  - { kind: scoop-app, name: main/bat }
+  - { kind: scoop-app, name: gdm257/shim-cat }
+  - { kind: scoop-app, name: main/less }
   - { kind: scoop-app, name: grex, state: absent }
   - { kind: scoop-app, name: ripgrep }
   # - { kind: scoop-app, name: sig }
@@ -147,7 +152,6 @@ groups:
   text-viewer:
   # - { kind: scoop-app, name: tailspin }
   # - { kind: scoop-app, name: logdy }
-  - { kind: scoop-app, name: bat }
 
   text-editor:
   # - { kind: scoop-app, name: zed, alternatives: [gvim] }
@@ -192,7 +196,7 @@ items:
   - { group: tex, state: absent, hold: true }
   - { group: text-viewer, state: absent, hold: true }
   - { group: text-editor, hold: true }
-  - { group: pdf-cli, state: absent, hold: true }
+  - { group: pdf-cli, hold: true }
   - { group: pdf-viewer, hold: true }
   - { group: pdf-editor, state: absent, hold: true }
   - { group: font, state: absent, hold: true }
