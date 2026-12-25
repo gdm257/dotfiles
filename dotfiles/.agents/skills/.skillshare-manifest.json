@@ -79,14 +79,14 @@
     "loop-me": 1797181667170820700,
     "mineru": 1797634516368764100,
     "obscura": 1795963147903508500,
-    "openspec-apply-change": 1797111243339607000,
-    "openspec-archive-change": 1797111243800115000,
-    "openspec-bulk-archive-change": 1797111244186623900,
-    "openspec-continue-change": 1797111244542583300,
-    "openspec-ff-change": 1797111245281884700,
-    "openspec-new-change": 1797111245627748800,
-    "openspec-sync-specs": 1797111246050172300,
-    "openspec-update-change": 1797111246413035300,
+    "openspec-apply-change": 1798159179693749700,
+    "openspec-archive-change": 1798159183502928800,
+    "openspec-bulk-archive-change": 1798159187025912900,
+    "openspec-continue-change": 1798159190515155400,
+    "openspec-ff-change": 1798159198647725600,
+    "openspec-new-change": 1798159202611367700,
+    "openspec-sync-specs": 1798159207358953600,
+    "openspec-update-change": 1798159212554597800,
     "pavedpath-code": 1794750192766511400,
     "perfect-docs": 1797182377090599300,
     "phone-harness": 1795957257070592600,
@@ -227,5 +227,5 @@
     "writing-fragments": "writing-fragments",
     "writing-shape": "writing-shape"
   },
-  "updated_at": "2026-12-21T08:14:16.6018846+09:00"
+  "updated_at": "2026-12-25T09:41:08.2990079+09:00"
 }
