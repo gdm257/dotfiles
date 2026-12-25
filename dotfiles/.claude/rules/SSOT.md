@@ -11,5 +11,5 @@
 
 - `skillshare` is the single source of truth (SSOT) for **remote** skills only.
 - Project-scoped skills use `.agents/skills/` as their SSOT: edit the skill files there directly.
-- For remote skills, do NOT edit target agents' skill files (`SKILL.md` and bundles) directly. Change skillshare files and run `skillshare sync` to deploy to target agents.
+- For remote skills, do NOT edit target agents' skill files (`SKILL.md` and bundles) directly. Change skillshare files and run `skillshare sync [--global]` to deploy to target agents.
 <!-- rule-SSOT:end -->
