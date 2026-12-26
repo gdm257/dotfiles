@@ -1,1 +1,4 @@
-schema: spec-driven
+presets:
+  - repo: https://github.com/gdm257/cc-plugins
+    sha: 8c6f13b43d415bb79835fbee394787885a0df084
+    use: [default]
