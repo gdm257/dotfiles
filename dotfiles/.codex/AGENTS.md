@@ -270,6 +270,7 @@ Used by `/wayfinder`. The **map** is a file with one **child** file per ticket.
 - Multi-context MAY be in any descendant directory, which generally keeps same with monorepo like `src/<context>/` `packages/<context>/`.
 - Terms live in the glossary alone: `GLOSSARY.md`, or the context glossary `GLOSSARY-MAP.md` names. A `NOTES.md` keeps a terms section that only points there; a term defined elsewhere moves into the glossary.
 - `/to-spec` 写完 spec 后、进 `/to-tickets` 前，先跑 `doubt-driven-development` 证伪 spec；成立的发现回写 spec 再继续。
+- `/tdd` 内 `property-based-testing` 的两个提问预设裁决，MUST NOT 问用户：加 PBT 库仅在 dev 依赖且项目已有测试框架时直接加，否则改写 example 测试；为暴露 property 的重构仅在解锁 invariant 及以上、不改 public API、既有测试全过时直接做，否则放弃并写 example 测试。裁决一句写进票 `## Comments`，重构被采纳的再回写 spec 的 Implementation Decisions。
 - `/implement-spec` 期间 MAY commit，MUST NOT switch branch：禁止在当前 checkout 上执行 `git switch` / `git checkout` 等改变 HEAD 的操作；integration branch 放在独立 git worktree（如 `git worktree add .agents/worktrees/<spec-slug> -b <branch>`）内完成 create / commit / merge / rebase，主 checkout HEAD 保持不动，以便多个 spec 会话并发。
 - `/wayfinder` 补充纪律：
   - **先 zoom 再问**：认领票后、提问前，按 `map.md` 读完主题相关的已决票现行 Answer（有修订标注以标注为准，Comments 只作历史），只以现行结论为既定前提。
