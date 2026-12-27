@@ -14,18 +14,14 @@
           - semble[extras=mcp,python=3.12]
           - --
           - semble
-    - id: mcp-paddleocr
+    - id: mcp-visionpower
       name: '@deepseek-ai/dsh-mcp-client'
       config:
-        serverName: paddleocr
+        serverName: visionpower
         transport: stdio
         command: mise
         args:
           - exec
-          - pipx:paddleocr-mcp[extras=local-cpu,python=3.12]
+          - npm:visionpower
           - --
-          - paddleocr_mcp
-        env:
-          PADDLEOCR_MCP_MODEL: PP-OCRv6
-          PADDLEOCR_MCP_PPOCR_SOURCE: local
-          PADDLEOCR_MCP_DEVICE: cpu
+          - visionpower

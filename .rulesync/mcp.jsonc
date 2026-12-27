@@ -6,8 +6,14 @@
       "command": "codebase-memory-mcp",
       "default_tools_approval_mode": "approve",  // codex
     },
+    "open-pencil": {
+      "enabled": false,
+      "command": "bunx",
+      "args": ["-p", "@open-pencil/mcp", "openpencil-mcp"],
+      "default_tools_approval_mode": "approve",  // codex
+    },
     "paddleocr": {
-      "enabled": true,
+      "enabled": false,
       "command": "mise",
       "args": ["exec", "pipx:paddleocr-mcp[extras=local-cpu,python=3.12]", "--", "paddleocr_mcp"],
       "env": {
@@ -23,16 +29,22 @@
       "args": ["exec", "npm:@tobilu/qmd", "--", "qmd", "mcp"],
       "default_tools_approval_mode": "approve",  // codex
     },
+    "rapidocr": {
+      "enabled": false,
+      "command": "mise",
+      "args": ["exec", "pipx:rapidocr-mcp[python=3.13]", "--", "rapidocr-mcp"],
+      "default_tools_approval_mode": "approve",  // codex
+    },
     "semble": {
       "enabled": true,
       "command": "mise",
       "args": ["exec", "semble[extras=mcp,python=3.12]", "--", "semble"],
       "default_tools_approval_mode": "approve",  // codex
     },
-    "open-pencil": {
-      "enabled": false,
-      "command": "bunx",
-      "args": ["-p", "@open-pencil/mcp", "openpencil-mcp"],
+    "visionpower": {
+      "enabled": true,
+      "command": "mise",
+      "args": ["exec", "npm:visionpower", "--", "visionpower"],
       "default_tools_approval_mode": "approve",  // codex
     },
   },
