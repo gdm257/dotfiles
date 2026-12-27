@@ -1,4 +1,6 @@
-home 仓库：整棵 home 目录纳入 git，ignored 树（apps/scoop、libraries/、codebase/、state/ 等）远比被追踪内容庞大。
+dotfiles 仓库。仓库根（本文件所在目录）是一个普通目录，不是 user home：user home 是 `%USERPROFILE%`（`~`），其中的 dotfile 是 symlink，指回本仓库的 `dotfiles/`（配置）、`state/`（状态）、`apps/`（scoop 等）。程序按 `~` / `Path.home()` / `USERPROFILE` 落盘的位置一律在 user home 下，与仓库根是两个不同路径；要找程序自己写出来的文件，去 user home 找，找不到再顺着 symlink 回到本仓库。
+
+被追踪的是 `dotfiles/` 下的配置；ignored 树（apps/、libraries/、codebase/、state/ 等）远比被追踪内容庞大。
 
 ## File discovery
 
