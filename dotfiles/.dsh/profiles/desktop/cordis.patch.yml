@@ -37,29 +37,8 @@
         api: openai-responses
         baseURL: http://localhost:8080/v1
         models:
-          - id: claude-fable-5
-            name: claude-fable-5
-            contextWindow: 175000
-            reasoningEfforts:
-              low: low
-              medium: medium
-              high: high
-              xhigh: xhigh
-              max: max
           - id: claude-haiku-4-5
             name: claude-haiku-4-5
-            contextWindow: 175000
-            input:
-              - text
-              - image
-            reasoningEfforts:
-              low: low
-              medium: medium
-              high: high
-              xhigh: xhigh
-              max: max
-          - id: claude-opus-4-8
-            name: claude-opus-4-8
             contextWindow: 175000
             input:
               - text
@@ -82,19 +61,30 @@
               high: high
               xhigh: xhigh
               max: max
+          - id: claude-opus-4-8
+            name: claude-opus-4-8
+            contextWindow: 175000
+            input:
+              - text
+              - image
+            reasoningEfforts:
+              low: low
+              medium: medium
+              high: high
+              xhigh: xhigh
+              max: max
+          - id: claude-fable-5
+            name: claude-fable-5
+            contextWindow: 175000
+            reasoningEfforts:
+              low: low
+              medium: medium
+              high: high
+              xhigh: xhigh
+              max: max
       zai-coding-cn:
         apiKeyEnv: ZAI_CODING_CN_API_KEY
         models:
-          - id: glm-5.3
-            name: GLM-5.3
-            contextWindow: 320000
-            maxTokens: 131072
-            input:
-              - text
-            reasoningEfforts:
-              low: low
-              high: high
-              max: max
           - id: glm-5.3-flash
             name: GLM-5.3-Flash
             contextWindow: 390000
@@ -102,6 +92,16 @@
             input:
               - text
               - image
+            reasoningEfforts:
+              low: low
+              high: high
+              max: max
+          - id: glm-5.3
+            name: GLM-5.3
+            contextWindow: 320000
+            maxTokens: 131072
+            input:
+              - text
             reasoningEfforts:
               low: low
               high: high
@@ -175,7 +175,7 @@
 - id: action-cards
   name: "@deepseek-ai/dsh-action-cards"
   config:
-    enabled: false
+    enabled: true
 - id: permission
   name: "@deepseek-ai/dsh-permission-presets"
   config:
@@ -194,3 +194,13 @@
   name: "@deepseek-ai/dsh-cua"
   config:
     enabled: true
+- id: auxiliary-model
+  name: "@deepseek-ai/dsh-auxiliary-model"
+  config:
+    model:
+      provider: zai-coding-cn
+      model: glm-5.3-flash
+- id: auxiliary-model-auto-review
+  name: "@deepseek-ai/dsh-auxiliary-model/slot"
+  config:
+    model: auxiliary
