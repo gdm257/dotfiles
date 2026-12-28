@@ -19,7 +19,7 @@ description: 维护 Windows 服务档位：把服务设为禁用、手动、自�
 
 - `name`：服务名（`sc qc` / Get-Service 的 Name，非 DisplayName；DisplayName 会本地化改名，不用）
 - `state`：`disabled` / `manual` / `automatic` / `automatic-delayed`，必填；没有 present/absent——不想管的服务不声明
-- 不创建不删除服务本体：服务未注册时 apply fail-fast，属于安装器先装好、清单只管档位；软件卸载后把条目整行移除
+- 不创建不删除服务本体：服务未注册时 apply 告警跳过，条目保留；属于安装器先装好、清单只管档位
 - 无 `scope` 字段：服务档位是纯机器级
 - `items` 按 name 字母序排列
 

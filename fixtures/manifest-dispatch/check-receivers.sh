@@ -609,7 +609,7 @@ check test "${output#*'if ! net session'}" != "$output"
 check test "${output#*'service:apply: administrator required, rerun from an elevated terminal'}" != "$output"
 check test "${output#*'SYSTEM\CurrentControlSet\Services'}" != "$output"
 check test "${output#*'$want=4'}" != "$output"
-check test "${output#*'service:apply: service not found: $name'}" != "$output"
+check test "${output#*'service:apply: service not registered, skipped: $name'}" != "$output"
 printf 'PASS: service:apply disabled converges Start=4 with admin guard\n'
 
 capture --dry manifest:service:apply 'ITEM_JSON={"kind":"windows-service","name":"wuauserv","state":"automatic-delayed"}'
