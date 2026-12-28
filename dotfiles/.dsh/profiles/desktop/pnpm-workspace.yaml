@@ -11,7 +11,7 @@ minimumReleaseAgeExclude:
   - '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp@0.3.0-rc.1 || 0.4.0-rc.1'
   - '@deepseek-ai/dsh-experimental-browser-use-runtime@0.3.0-rc.1 || 0.4.0-rc.1'
   - '@deepseek-ai/schemastery@3.20.0 || 3.21.0'
-  - dsh-better-sidebar@0.34.0
+  - dsh-better-sidebar@0.34.0 || 0.37.0
   - dshmarket@1.88.1 || 1.89.1
   - dsh-notify-me@1.28.11
   - dsh-wakatime-plugin@0.6.1 || 0.6.2 || 0.6.3
