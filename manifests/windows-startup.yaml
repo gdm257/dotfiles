@@ -7,6 +7,9 @@ items:
     name: Ditto
     value: 'C:\Users\demo\scoop\apps\ditto\current\Ditto.exe'
   - kind: startup-run
+    name: eudic
+    value: '"C:\Users\demo\scoop\apps\eudic\current\eudic.exe" --min'
+  - kind: startup-run
     name: KeySteer
     value: '"C:\Users\demo\scoop\apps\keysteer\current\KeySteer.exe"'
   - kind: startup-run
@@ -36,3 +39,6 @@ items:
   - kind: startup-run
     name: WindInput
     value: '"C:\Users\demo\scoop\apps\windinput\current\wind_input.exe"'
+  - kind: startup-run
+    name: WirelessBattery
+    value: '"C:\Users\demo\scoop\apps\wireless-device-battery-monitor\current\BatteryHub.exe"'
