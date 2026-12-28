@@ -40,6 +40,7 @@ groups:
   - { kind: scoop-app, name: cpu-z }
   - { kind: scoop-app, name: gpu-z }
   - { kind: scoop-app, name: ssd-z }
+  - { kind: scoop-app, name: gdm257/wireless-device-battery-monitor }
 
   os-info:
   # - { kind: scoop-app, name: osquery }
