@@ -8,6 +8,7 @@ groups:
   user:
   - { kind: env-var, name: 'ANDROID_HOME', value: 'C:\Users\demo\scoop\apps\android-cli\current\Sdk' }
   - { kind: env-var, name: 'ANDROID_USER_HOME', value: 'C:\Users\demo\scoop\apps\android-cli\current\userhome' }
+  - { kind: env-var, name: 'BAT_CONFIG_DIR', value: 'C:\Users\demo\scoop\apps\bat\current' }
   - { kind: env-var, name: 'BUN_INSTALL', value: 'C:\Users\demo\scoop\persist\bun' }
   - { kind: env-var, name: 'BUN_INSTALL_BIN', value: 'C:\Users\demo\scoop\persist\bun\bin' }
   - { kind: env-var, name: 'BUN_INSTALL_GLOBAL_DIR', value: 'C:\Users\demo\scoop\persist\bun\install\global' }
