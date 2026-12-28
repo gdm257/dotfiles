@@ -10,6 +10,8 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\AliWorkbench', target: 'C:\Program Files\AliWorkbench\AliWorkbench.exe', workdir: 'C:\Program Files\AliWorkbench' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Another Redis Desktop Manager', target: 'C:\Users\demo\scoop\apps\another-redis-desktop-manager\current\Another Redis Desktop Manager.exe', workdir: 'C:\Users\demo\scoop\apps\another-redis-desktop-manager\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Audiveris', target: 'C:\Users\demo\scoop\apps\audiveris\current\Audiveris.exe', workdir: 'C:\Users\demo\scoop\apps\audiveris\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\BatteryHub', target: 'C:\Users\demo\scoop\apps\wireless-device-battery-monitor\current\BatteryHub.exe', workdir: 'C:\Users\demo\scoop\apps\wireless-device-battery-monitor\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\BeatmapExporter', target: 'C:\Users\demo\scoop\apps\beatmapexporter\current\BeatmapExporter.exe', workdir: 'C:\Users\demo\scoop\apps\beatmapexporter\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Bethini Pie', target: 'C:\Users\demo\scoop\apps\bethini-pie\current\uv-env.vbs', args: 'uv run Bethini.pyw', workdir: 'C:\Users\demo\scoop\apps\bethini-pie\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Bitwarden', target: 'C:\Users\demo\scoop\apps\bitwarden\current\Bitwarden.exe', workdir: 'C:\Users\demo\scoop\apps\bitwarden\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\BookxNote Pro', target: 'C:\Users\demo\scoop\apps\BookXNotePro\current\BookxNotePro.exe', workdir: 'C:\Users\demo\scoop\apps\BookXNotePro\current' }
