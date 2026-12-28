@@ -646,7 +646,7 @@ check test "$code" = 0
 check test "${output#*'if ! net session'}" != "$output"
 check test "${output#*'task:apply: administrator required, rerun from an elevated terminal'}" != "$output"
 check test "${output#*'Disable-ScheduledTask'}" != "$output"
-check test "${output#*'task:apply: task not found: $name'}" != "$output"
+check test "${output#*'task:apply: task not registered, skipped: $name'}" != "$output"
 check test "${output#*'$tn=$name.Substring($i+1)'}" != "$output"
 printf 'PASS: task:apply disabled disables machine task with admin guard\n'
 

@@ -20,7 +20,7 @@ description: 维护 Windows 计划任务档位：把任务设为禁用或启用�
 - `name`：完整路径名（如 `\Google\GoogleUpdateTaskMachineUA`，根任务可不带前导反斜杠）；任务计划程序里的显示树路径即此
 - `state`：`disabled` / `enabled`，必填；没有 present/absent——不想管的任务不声明
 - `scope`：`system`（默认，机器级操作，需管理员）/ `user`（以当前用户身份操作，无需提权；任务 store 无机器/用户隔离，scope 只决定身份与提权要求）
-- 不创建不删除任务本体：任务路径不存在时 apply fail-fast；任务的触发器、动作、运行身份（principal）是任务内容，收敛原样保留，不归本清单管
+- 不创建不删除任务本体：任务路径不存在时 apply 告警跳过，条目保留；任务的触发器、动作、运行身份（principal）是任务内容，收敛原样保留，不归本清单管
 - `items` 按 name 字母序排列
 
 ## 自动找 items
