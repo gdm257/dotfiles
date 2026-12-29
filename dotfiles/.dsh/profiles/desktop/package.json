@@ -4,15 +4,15 @@
   "dependencies": {
     "@gdm257/dsh-browser-use-playwright-bundle": "github:gdm257/cc-plugins#path:plugins/dsh-browser-use-playwright-bundle",
     "@gdm257/dsh-cc-prompt": "github:gdm257/cc-plugins#path:plugins/dsh-cc-prompt",
-    "@xmanrui/dsh-im": "5.16.1",
-    "dsh-better-edit": "1.9.0",
+    "@xmanrui/dsh-im": "5.16.3",
+    "dsh-better-edit": "1.10.1",
     "dsh-better-sidebar": "0.37.0",
     "dsh-cc-ecosystem": "0.9.1",
     "dsh-lantern": "github:gdm257/cc-plugins#path:plugins/dsh-lantern",
-    "dsh-notify-me": "1.28.19",
+    "dsh-notify-me": "1.29.1",
     "dsh-token-total": "1.1.6",
     "dsh-wakatime-plugin": "0.6.3",
-    "dshmarket": "1.89.1"
+    "dshmarket": "1.89.3"
   },
   "dsh": {
     "profile": {
@@ -28,16 +28,15 @@
         "@deepseek-ai/dsh-client-ui-connectors",
         "@deepseek-ai/dsh-experimental-terminal-bundle",
         "@deepseek-ai/dsh-office-frame-forwarding-bundle",
-        "@gdm257/dsh-cc-prompt",
-        "dshmarket",
         "@gdm257/dsh-browser-use-playwright-bundle",
         "dsh-lantern",
         "dsh-token-total",
         "dsh-wakatime-plugin",
-        "dsh-notify-me",
-        "@xmanrui/dsh-im",
-        "@deepseek-ai/dsh-experimental-session-titles-bundle",
         "dsh-better-sidebar",
+        "dshmarket",
+        "@xmanrui/dsh-im",
+        "@gdm257/dsh-cc-prompt",
+        "dsh-notify-me",
         "dsh-better-edit"
       ]
     }

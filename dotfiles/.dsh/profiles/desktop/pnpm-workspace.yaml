@@ -4,7 +4,7 @@ packages:
 nodeLinker: hoisted
 autoInstallPeers: false
 minimumReleaseAgeExclude:
-  - '@xmanrui/dsh-im@5.11.0 || 5.13.1 || 5.16.1'
+  - '@xmanrui/dsh-im@5.11.0 || 5.13.1 || 5.16.1 || 5.16.3'
   - '@deepseek-ai/cosmokit@1.10.0 || 1.11.0'
   - '@deepseek-ai/dsh-brand@0.3.0-rc.1 || 0.4.0-rc.1'
   - '@deepseek-ai/dsh-browser-use@0.3.0-rc.1 || 0.4.0-rc.1'
@@ -12,8 +12,9 @@ minimumReleaseAgeExclude:
   - '@deepseek-ai/dsh-experimental-browser-use-runtime@0.3.0-rc.1 || 0.4.0-rc.1'
   - '@deepseek-ai/schemastery@3.20.0 || 3.21.0'
   - dsh-better-sidebar@0.34.0 || 0.37.0
-  - dshmarket@1.88.1 || 1.89.1
-  - dsh-notify-me@1.28.11
+  - dshmarket@1.88.1 || 1.89.1 || 1.89.3
+  - dsh-notify-me@1.28.11 || 1.28.22
   - dsh-wakatime-plugin@0.6.1 || 0.6.2 || 0.6.3
+  - dsh-better-edit@1.10.1
 allowBuilds:
   dsh-wakatime-plugin@https://codeload.github.com/gdm257/cc-plugins/tar.gz/8c6f13b43d415bb79835fbee394787885a0df084#path:plugins/dsh-wakatime-plugin: true
