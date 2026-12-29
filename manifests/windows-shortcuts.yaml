@@ -51,6 +51,7 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\FastStone Image Viewer', target: 'C:\Users\demo\scoop\apps\fsviewer\current\FSViewer.exe', workdir: 'C:\Users\demo\scoop\apps\fsviewer\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Feishin', target: 'C:\Users\demo\scoop\apps\feishin\current\Feishin.exe', workdir: 'C:\Users\demo\scoop\apps\feishin\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\Flyoobe', target: 'C:\Users\demo\scoop\apps\flyoobe\current\Flyoobe.exe', workdir: 'C:\Users\demo\scoop\apps\flyoobe\current', state: absent }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Foundation Sunshine', target: 'C:\Users\demo\scoop\apps\foundation-sunshine\current\sunshine.exe', workdir: 'C:\Users\demo\scoop\apps\foundation-sunshine\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Frpc-Desktop', target: 'C:\Users\demo\scoop\apps\frpc-desktop\current\Frpc-Desktop.exe', workdir: 'C:\Users\demo\scoop\apps\frpc-desktop\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Game Cheats Manager', target: 'C:\Users\demo\scoop\apps\game-cheats-manager\current\Game Cheats Manager.exe', workdir: 'C:\Users\demo\scoop\apps\game-cheats-manager\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\GCM', target: 'C:\Users\demo\scoop\apps\git-credential-manager\current\git-credential-manager.exe', workdir: 'C:\Users\demo\scoop\apps\git-credential-manager\current' }
@@ -140,7 +141,7 @@ items:
   - { kind: menu-shortcut, path: 'Scoop Apps\Starward', target: 'C:\Users\demo\scoop\apps\starward\current\Starward.exe', workdir: 'C:\Users\demo\scoop\apps\starward\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Steam', target: 'C:\Users\demo\scoop\apps\steam\current\steam.exe', workdir: 'C:\Users\demo\scoop\apps\steam\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\SumatraPDF', target: 'C:\Users\demo\scoop\apps\sumatrapdf-stable\current\SumatraPDF.exe', workdir: 'C:\Users\demo\scoop\apps\sumatrapdf-stable\current' }
-  - { kind: menu-shortcut, path: 'Scoop Apps\Sunshine', target: 'C:\Users\demo\scoop\apps\sunshine\current\sunshine.exe', workdir: 'C:\Users\demo\scoop\apps\sunshine\current' }
+  - { kind: menu-shortcut, path: 'Scoop Apps\Sunshine', target: 'C:\Users\demo\scoop\apps\sunshine\current\sunshine.exe', workdir: 'C:\Users\demo\scoop\apps\sunshine\current', state: absent }
   - { kind: menu-shortcut, path: 'Scoop Apps\System Informer', target: 'C:\Users\demo\scoop\apps\systeminformer\current\SystemInformer.exe', workdir: 'C:\Users\demo\scoop\apps\systeminformer\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Taisei', target: 'C:\Users\demo\scoop\apps\taisei\current\taisei.exe', workdir: 'C:\Users\demo\scoop\apps\taisei\current' }
   - { kind: menu-shortcut, path: 'Scoop Apps\Telegram', target: 'C:\Users\demo\scoop\apps\telegram\current\Telegram.exe', workdir: 'C:\Users\demo\scoop\apps\telegram\current' }
