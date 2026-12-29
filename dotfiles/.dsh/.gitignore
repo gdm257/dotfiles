@@ -12,6 +12,7 @@ storages/
 im/
 dsh-market/
 dsh-runtimes/
+llm-deepseek/
 office-kit/
 speech-to-text/
 cc-ecosystem-state.json

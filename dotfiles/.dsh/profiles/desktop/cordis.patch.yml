@@ -87,7 +87,7 @@
         models:
           - id: glm-5.3-flash
             name: GLM-5.3-Flash
-            contextWindow: 390000
+            contextWindow: 232768
             maxTokens: 131072
             input:
               - text
@@ -98,7 +98,7 @@
               max: max
           - id: glm-5.3
             name: GLM-5.3
-            contextWindow: 320000
+            contextWindow: 232768
             maxTokens: 131072
             input:
               - text
@@ -108,8 +108,11 @@
               max: max
           - id: glm-5.4
             name: GLM-5.4
-            contextWindow: 390000
+            contextWindow: 232768
             maxTokens: 131072
+            input:
+              - text
+              - image
             reasoningEfforts:
               low: low
               high: high
