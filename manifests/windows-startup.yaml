@@ -34,6 +34,9 @@ items:
     name: SnowShot
     value: '"C:\Users\demo\scoop\apps\snowshot\current\snow_shot.exe" --autostart'
   - kind: startup-run
+    name: Sunshine GUI Desktop
+    value: '"C:\Users\demo\scoop\apps\foundation-sunshine\current\assets\gui\sunshine-gui.exe" --hidden'
+  - kind: startup-run
     name: top.z-tools
     value: '"C:\Users\demo\scoop\apps\ztools\current\ZTools.exe"'
   - kind: startup-run
