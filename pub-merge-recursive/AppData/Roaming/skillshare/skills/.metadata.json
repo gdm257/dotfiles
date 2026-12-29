@@ -1345,40 +1345,47 @@
     "openspec-apply-change": {
       "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-apply-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-13T06:34:03.3414608+09:00",
+      "installed_at": "2026-12-29T14:39:52.3976229+09:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-apply-change",
-      "version": "2881824",
-      "tree_hash": "a6d101c33afebfe583f2382acb0d992676e0c7f7",
-      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
+      "version": "7c853de",
+      "tree_hash": "6f9d8f6d3aeccdc649f685447b10cb6459798465",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "file_hashes": {
-        "SKILL.md": "sha256:db257a5123c9552bbc37da1c16bbfd388111d3e11c967d7b734aa05216e08e64"
+        "SKILL.md": "sha256:101f59b7b10b2947106e2872933182cc7e6f16562aec820034704b236ef8d9e5",
+        "references/context-and-guidance.md": "sha256:016c90fae937ad00f51ccb16f8e3baa2c6cd98b854f2ce6fe9526e24858bf948",
+        "references/project-recovery.md": "sha256:22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6"
       }
     },
     "openspec-archive-change": {
       "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-archive-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-13T06:34:03.8010962+09:00",
+      "installed_at": "2026-12-29T14:39:52.8405914+09:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-archive-change",
-      "version": "2881824",
-      "tree_hash": "9c820e6e8301620560e480b69289b20a9c94f93d",
-      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
+      "version": "7c853de",
+      "tree_hash": "a8a2cc2aabd05a833a989e8334efe1128cbb60fa",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "file_hashes": {
-        "SKILL.md": "sha256:f640747037f784e5efea61d85e6110339035480944513b50ff92301eb97e08c0"
+        "SKILL.md": "sha256:feca167fb3eaefae5b5f4ac47cf1009c95b26b5fd77fd579de45ca0ca6a427d9",
+        "references/context-and-guidance.md": "sha256:f18b18042145562f7dc18a1ca25753c213db87bc625fb6d198c54d6acd4d51ef",
+        "references/missing-main-spec.md": "sha256:78a5b8ed9c584f6b5b002cee5d910ab3ac265a65e7493c42bbb8d697134fe5f1",
+        "references/project-recovery.md": "sha256:22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6"
       }
     },
     "openspec-bulk-archive-change": {
       "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-bulk-archive-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-13T06:34:04.1876989+09:00",
+      "installed_at": "2026-12-29T14:39:51.2411288+09:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-bulk-archive-change",
-      "version": "2881824",
-      "tree_hash": "ed5106492e6943a4f2595561ded9f2c67d3732cc",
-      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
+      "version": "7c853de",
+      "tree_hash": "8003fa57b3a9cb710d2c1023e5531cc16e0e149e",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "file_hashes": {
-        "SKILL.md": "sha256:3c0f601b335dca8fbe2be006708d2cb5a884706a3f3f92d59b7f747c7f4dda70"
+        "SKILL.md": "sha256:d346d40b2539e1a12f62d249415c0ea87da85f607ac59d159bf203b31b41206e",
+        "references/context-and-guidance.md": "sha256:4b1dd67bf95a658327af46a07dc9b2b1aad2be74a5c4c54337fff630bd70e37e",
+        "references/project-recovery.md": "sha256:22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6"
       }
     },
     "openspec-continue-change": {
@@ -1438,27 +1445,32 @@
     "openspec-sync-specs": {
       "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-sync-specs",
       "type": "github-subdir",
-      "installed_at": "2026-12-13T06:34:06.0511698+09:00",
+      "installed_at": "2026-12-29T14:39:53.6142518+09:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-sync-specs",
-      "version": "2881824",
-      "tree_hash": "a1fee0ebcb41b64780fd7279eb71ae935bba8d12",
-      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
+      "version": "7c853de",
+      "tree_hash": "8663e9c554cddf42550d0cb05cc85ddd2d18962a",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "file_hashes": {
-        "SKILL.md": "sha256:282d66a928e6548bb70436e3dee129410a4b4a676a614934da84bda1a054a7e4"
+        "SKILL.md": "sha256:d61823f26cbdbdb5520e23f3d4860f737bf9b9efadbd803b22eb23d393d2aff0",
+        "references/named-delta-paths.md": "sha256:3af71b5d61cf93ead63ac1e38a04e57f5447b570f7cfca0e586050a0d03a06ee",
+        "references/project-recovery.md": "sha256:22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6",
+        "references/retire-capability.md": "sha256:02fe1a0c46ff00f3ca737e81bc10c75ee42977681510dbd8a5b54adb1b14213a"
       }
     },
     "openspec-update-change": {
       "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-update-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-13T06:34:06.4140337+09:00",
+      "installed_at": "2026-12-29T14:39:51.9673943+09:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-update-change",
-      "version": "2881824",
-      "tree_hash": "97f98e4e90bcdb707a73e265531bb141a8bdd726",
-      "commit": "288182470c89874d098609396b98ce129ff4d4ab",
+      "version": "7c853de",
+      "tree_hash": "cf5c9d5d43e023f1c3209ebb19a42cb8654fbb29",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "file_hashes": {
-        "SKILL.md": "sha256:1351cbf78f8662eeab888848a0f210ebddcb0bb3bbf7a94a978b4f93bff9fa6a"
+        "SKILL.md": "sha256:0daadc3ff03bd8ee4e40d8160e1ca0e080053e4bb0ef636ecb030a1e1a793bc2",
+        "references/new-glob-file.md": "sha256:773bd45a93de046cec363f4efc8c5ea01212af83667a3274ef1f5516d627f818",
+        "references/project-recovery.md": "sha256:22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6"
       }
     },
     "output-skill": {
