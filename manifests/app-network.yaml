@@ -182,7 +182,8 @@ groups:
 
   remote:
   - { kind: scoop-app, name: gdm257/moonlight }
-  - { kind: scoop-app, name: sunshine, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
+  - { kind: scoop-app, name: sunshine, labels: [dotfiles.gdm.us.ci/data-source=dotfiles], alternatives: [foundation-sunshine], state: absent }
+  - { kind: scoop-app, name: gdm257/foundation-sunshine, labels: [dotfiles.gdm.us.ci/data-source=dotfiles] }
   - { kind: scoop-app, name: gdm257/shortcut-uuremote }
   # - { kind: scoop-app, name: tencent-meeting }
   # - { kind: scoop-app, name: remoteapptool }
