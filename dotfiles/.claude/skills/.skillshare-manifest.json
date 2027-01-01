@@ -44,7 +44,7 @@
     "research": "f2d6425b15cf3100d5c3eb4305a8e817174b8e5fa1fde6e06ad4b61321c32a60",
     "resolving-merge-conflicts": "9072fa5a56004c0c6abfa073dfb2629c9ac49118d38406b65f6313f0b8f45711",
     "retro": "8453fe3cad96ed9bc4914273060fb12bd8e5cce8b186db598a5d73c4271f1e30",
-    "semble": "79d63347cba6afbd1f7e0bf615679f63657c09b2073be3f73612985704447866",
+    "semble": "ef42c1b8791ad0b9af1dda6f4a43817506e23518a0fd9fa5866f95cd6e5c042b",
     "setup-ts-deep-modules": "5b95e95e85072997a5b1eee31ae0228488eaac1727562bc450ef1f7426c53f9a",
     "software-factory": "bcb117a08fb72922b7e04a311e611d7cdee911d7566c45b08e753218c7b78e2c",
     "tdd": "aaed5857190bc8088332725c9c8deecf560744f6f7ef0bdfccf4bdf3fe678c16",
@@ -104,7 +104,7 @@
     "research": 3643053015322503011,
     "resolving-merge-conflicts": 8621788708187375299,
     "retro": 6779639337345444387,
-    "semble": 7185965925759314243,
+    "semble": 7020219979096155343,
     "setup-ts-deep-modules": 8409212845470391765,
     "software-factory": 2163916167305866415,
     "tdd": 2004327679408619177,
@@ -239,5 +239,5 @@
     "writing-fragments": "writing-fragments",
     "writing-shape": "writing-shape"
   },
-  "updated_at": "2026-12-29T20:45:00.7464557+09:00"
+  "updated_at": "2027-01-02T21:51:14.2400394+09:00"
 }

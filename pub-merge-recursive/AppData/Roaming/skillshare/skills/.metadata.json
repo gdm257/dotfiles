@@ -2017,14 +2017,14 @@
     "semble": {
       "source": "https://github.com/gdm257/cc-plugins.git/plugins/semble/skills/semble",
       "type": "github-subdir",
-      "installed_at": "2026-12-10T21:15:24.9908774+09:00",
+      "installed_at": "2027-01-02T21:51:07.7343601+09:00",
       "repo_url": "https://github.com/gdm257/cc-plugins.git",
       "subdir": "plugins/semble/skills/semble",
-      "version": "c5c91f5",
-      "tree_hash": "f538727844cbe53f244160ca013c41a6b3435885",
-      "commit": "c5c91f5a4f6316990c0ddf379b5f824b06cea7f0",
+      "version": "2d6e7a8",
+      "tree_hash": "b530d26d828556bf3a37d8ac1fdac1e174826830",
+      "commit": "2d6e7a863604c01ad2c239addaa29556f7344e5d",
       "file_hashes": {
-        "SKILL.md": "sha256:d810629a92616e61eb5b70d496906a12ea4323d01d8df79606ec2b9a4de10f0e"
+        "SKILL.md": "sha256:e9c54b6bdd316268f15518745dc262dd422b27954f5483cc326f23070c1b7466"
       }
     },
     "session-history": {
@@ -5755,18 +5755,6 @@
         "plugins/code-review-graph/skills/review-changes",
         "plugins/codebase-memory/skills/codebase-memory",
         "plugins/filelu-skills/skills/filelu-register",
-        "plugins/openspec-skills/skills/openspec-apply-change",
-        "plugins/openspec-skills/skills/openspec-archive-change",
-        "plugins/openspec-skills/skills/openspec-bulk-archive-change",
-        "plugins/openspec-skills/skills/openspec-continue-change",
-        "plugins/openspec-skills/skills/openspec-explore",
-        "plugins/openspec-skills/skills/openspec-ff-change",
-        "plugins/openspec-skills/skills/openspec-new-change",
-        "plugins/openspec-skills/skills/openspec-onboard",
-        "plugins/openspec-skills/skills/openspec-propose",
-        "plugins/openspec-skills/skills/openspec-sync-specs",
-        "plugins/openspec-skills/skills/openspec-update-change",
-        "plugins/openspec-skills/skills/openspec-verify-change",
         "plugins/semble/skills/semble",
         "plugins/steering-skills/skills/steering",
         "plugins/steering-skills/skills/steering-custom",
