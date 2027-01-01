@@ -1,3 +1,67 @@
+[[dictionaries]]
+enabled = true
+id = "cell_exthot"
+
+[[dictionaries]]
+enabled = true
+id = "cell_idiom"
+
+[[dictionaries]]
+enabled = true
+id = "cell_place"
+
+[[dictionaries]]
+enabled = true
+id = "cell_history"
+
+[[dictionaries]]
+enabled = true
+id = "cell_name"
+
+[[dictionaries]]
+enabled = true
+id = "cell_name2"
+
+[[dictionaries]]
+enabled = true
+id = "cell_sport"
+
+[[dictionaries]]
+enabled = true
+id = "cell_geography"
+
+[[dictionaries]]
+enabled = true
+id = "cell_animal"
+
+[[dictionaries]]
+enabled = false
+id = "cell_computer"
+
+[[dictionaries]]
+enabled = true
+id = "cell_music"
+
+[[dictionaries]]
+enabled = true
+id = "cell_media"
+
+[[dictionaries]]
+enabled = true
+id = "cell_industry_product"
+
+[[dictionaries]]
+enabled = true
+id = "cell_inputmethod"
+
+[[dictionaries]]
+enabled = true
+id = "cell_chess"
+
+[[dictionaries]]
+enabled = true
+id = "cell_chess2"
+
 [engine.aux_code]
 enabled = true
 
