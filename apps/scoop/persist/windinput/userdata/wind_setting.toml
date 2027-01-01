@@ -5,13 +5,14 @@ auto_start = false
 network_consent = false
 auto_check = true
 skipped_version = ""
-last_check_at = 0
 
 [ui]
 dark = true
 hide_disabled_schemas = false
-show_hidden_schemas = false
-two_level_nav = false
+show_hidden_schemas = true
+wizard_dismissed = true
+extensions_consented = false
+show_custom_hidden_settings = false
 
 [protocol]
 self_heal = true
