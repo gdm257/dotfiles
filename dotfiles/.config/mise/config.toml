@@ -1,5 +1,8 @@
 [settings]
-trusted_config_paths = ["/", "~/"]
+trusted_config_paths = [
+  # "/", # invalid on Windows
+  "~/",
+]
 experimental = true
 env_file = ".env"
 env_shell_expand = true
@@ -20,8 +23,8 @@ python.uv_venv_auto = true
 "npm:@tobilu/qmd" = { version = "latest", os = ["windows"] }
 "npm:visionpower" = { version = "latest", os = ["windows"] }
 
-"pipx:browser-harness" = { version = "latest", python = "3.12", os = ["windows"] }
-"pipx:dettato" = { version = "latest", python = "3.12", os = ["windows"] }
-"pipx:mineru" = { version = "latest", python = "3.12", os = ["windows"] }
-"pipx:phone-harness" = { version = "latest", python = "3.12", os = ["windows"] }
-"pipx:semble" = { version = "latest", python = "3.12", extras = ["mcp"], os = ["windows"] }
+"pypi:browser-harness" = { version = "latest", python = "3.12", os = ["windows"] }
+"pypi:dettato" = { version = "latest", python = "3.12", os = ["windows"] }
+"pypi:mineru" = { version = "latest", python = "3.12", os = ["windows"] }
+"pypi:phone-harness" = { version = "latest", python = "3.12", os = ["windows"] }
+"pypi:semble" = { version = "latest", python = "3.12", extras = ["mcp"], os = ["windows"] }
