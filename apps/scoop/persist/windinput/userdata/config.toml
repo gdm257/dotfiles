@@ -7,6 +7,9 @@ punct_on_empty_behavior = "commit"
 chinese_mode = false
 chinese_punct = false
 
+[input.emoji]
+enabled = true
+
 [input.emoji.modules]
 frost_chem = false
 frost_diezi = true
