@@ -1,7 +1,6 @@
 approval_policy = "on-request"
 approvals_reviewer = "auto_review"
 default_permissions = "rulesync"
-disable_response_storage = true
 hide_agent_reasoning = false
 log_dir = "~/.codex/log"
 model = "gpt-5.6-luna"
